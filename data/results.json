@@ -1,32 +1,120 @@
 {
-  "generated_at": "2026-11-27T21:31:42.591208+00:00",
+  "generated_at": "2026-12-01T02:54:18.552897+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 728.32,
-        "change_pct": 1.62,
-        "volume": 38759705,
-        "avg_volume": 50967577,
-        "volume_ratio": 0.76,
+        "price": 732.92,
+        "change_pct": 0.63,
+        "volume": 59838400,
+        "avg_volume": 51485221,
+        "volume_ratio": 1.16,
         "above_trend_ma": false,
-        "trend_ma": 733.57,
+        "trend_ma": 733.41,
         "trend_ma_days": 15,
         "candles": {
-          "open": 725.86,
-          "high": 729.15,
-          "low": 719.62,
-          "close": 728.32,
-          "prev_open": 703.2,
-          "prev_close": 716.7
+          "open": 731.83,
+          "high": 735.74,
+          "low": 728.83,
+          "close": 732.92,
+          "prev_open": 725.86,
+          "prev_close": 728.32
+        }
+      },
+      "call": {
+        "call": "sell",
+        "positive_signals": 0,
+        "negative_signals": 2,
+        "total_signals": 5,
+        "displayed_call": "sell"
+      },
+      "call_history": [
+        "sell",
+        "hold",
+        "sell"
+      ],
+      "signal_changed_this_run": false,
+      "checklist": [
+        {
+          "label": "News catalyst",
+          "detail": "20 articles in the last 2 days.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Sentiment",
+          "detail": "2 negative keyword hits vs 0 positive.",
+          "signal": "neg"
+        },
+        {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $732.92 is below its 15-day average ($733.41).",
+          "signal": "neg"
+        },
+        {
+          "label": "Volume",
+          "detail": "Volume is 1.16x the recent average -- roughly normal.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        }
+      ],
+      "headlines": [
+        {
+          "title": "White House Downplays the Security Risk of Jensen Huang",
+          "source": "Politicalwire.com",
+          "url": "https://politicalwire.com/2026/11/29/white-house-downplays-the-security-risk-of-jensen-huang/"
+        },
+        {
+          "title": "Without Jensen, it wouldn't be the same company: Trump praises Nvidia CEO",
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang Faces New Criticism from US Congressmen",
+          "source": "Slashdot.org",
+          "url": "https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen"
+        },
+        {
+          "title": "Apple-style plugin icons, made to match the San Francisco theme (light & dark)",
+          "source": "Mobileread.com",
+          "url": "https://www.mobileread.com/forums/showthread.php?s=76410a97b7fcdb41dc9015c73478205c&p=4625697#post4625697"
+        },
+        {
+          "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+          "source": "Economictimes.com",
+          "url": "https://m.economictimes.com/news/international/world-news/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill/articleshow/136278557.cms"
+        }
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "price": {
+        "price": 658.15,
+        "change_pct": 1.1,
+        "volume": 50056100,
+        "avg_volume": 49758740,
+        "volume_ratio": 1.01,
+        "above_trend_ma": false,
+        "trend_ma": 658.43,
+        "trend_ma_days": 15,
+        "candles": {
+          "open": 655.79,
+          "high": 661.76,
+          "low": 653.39,
+          "close": 658.15,
+          "prev_open": 645.72,
+          "prev_close": 650.99
         }
       },
       "call": {
         "call": "hold",
         "positive_signals": 1,
         "negative_signals": 2,
-        "total_signals": 5,
+        "total_signals": 6,
         "displayed_call": "sell"
       },
       "call_history": [
@@ -38,164 +126,66 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "20 articles in the last 2 days.",
+          "detail": "2 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "2 negative keyword hits vs 1 positive.",
-          "signal": "neg"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $728.32 is below its 15-day average ($733.57).",
-          "signal": "neg"
-        },
-        {
-          "label": "Volume",
-          "detail": "Volume is 0.76x the recent average -- roughly normal.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Candlestick: hammer",
-          "detail": "Long lower wick with a small body near the day's high -- often signals a bottom forming.",
+          "detail": "3 positive keyword hits vs 0 negative.",
           "signal": "pos"
-        }
-      ],
-      "headlines": [
-        {
-          "title": "Denny\u2019s touts renewed support for Nvidia CEO Jensen Huang following reinstatement",
-          "source": "Slashdot.org",
-          "url": "https://slashdot.org/firehose.pl?op=view&id=186878119"
-        },
-        {
-          "title": "Denny\u2019s touts renewed support for Nvidia CEO Jensen Huang following reinstatement",
-          "source": "Tom's Hardware UK",
-          "url": "https://www.tomshardware.com/tech-industry/big-tech/dennys-touts-renewed-support-for-nvidia-ceo-jensen-huang-following-reinstatement-says-some-things-you-just-dont-take-off-the-menu"
-        },
-        {
-          "title": "\u2018Some Things You Just Don\u2019t Take Off The Menu\u2019: Denny\u2019s Seems Pretty Thrilled To Have Jensen Huang Back",
-          "source": "HuffPost",
-          "url": "https://www.huffpost.com/entry/dennys-statement-jensen-huang_n_6b0878c7e4b01f494a032998"
-        },
-        {
-          "title": "California companies owned by Chinese firms are scooping up Nvidia\u2019s most advanced AI chips: report",
-          "source": "New York Post",
-          "url": "https://nypost.com/2026/11/26/us-news/chinese-owned-california-companies-buying-up-advanced-nvidia-ai-chips-report/"
-        },
-        {
-          "title": "Nvidia halts server shipments to 4 countries just weeks after Jensen Huang\u2019s affair with alleged spy was exposed",
-          "source": "New York Post",
-          "url": "https://nypost.com/2026/11/26/business/nvidia-halts-server-shipments-to-4-southeast-asian-countries-report/"
-        }
-      ]
-    },
-    {
-      "ticker": "QQQ",
-      "price": {
-        "price": 650.99,
-        "change_pct": 2.69,
-        "volume": 34995978,
-        "avg_volume": 48589794,
-        "volume_ratio": 0.72,
-        "above_trend_ma": false,
-        "trend_ma": 658.29,
-        "trend_ma_days": 15,
-        "candles": {
-          "open": 645.72,
-          "high": 651.34,
-          "low": 636.72,
-          "close": 650.99,
-          "prev_open": 617.1,
-          "prev_close": 633.93
-        }
-      },
-      "call": {
-        "call": "sell",
-        "positive_signals": 0,
-        "negative_signals": 2,
-        "total_signals": 5,
-        "displayed_call": "sell"
-      },
-      "call_history": [
-        "hold",
-        "sell",
-        "sell"
-      ],
-      "signal_changed_this_run": false,
-      "checklist": [
-        {
-          "label": "News catalyst",
-          "detail": "6 articles in the last 2 days.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Sentiment",
-          "detail": "2 negative keyword hits vs 1 positive.",
-          "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $650.99 is below its 15-day average ($658.29).",
+          "detail": "Price $658.15 is below its 15-day average ($658.43).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.72x the recent average -- roughly normal.",
+          "detail": "Volume is 1.01x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
           "label": "Candlestick",
           "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
           "signal": "neutral"
+        },
+        {
+          "label": "Conflicting signals",
+          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
+          "signal": "neg"
         }
       ],
       "headlines": [
         {
-          "title": "Michael Burry Is Mostly Long as US Stocks Reverse Off Wednesday's Lows - Invesco QQQ Trust, Series 1\u2026",
+          "title": "IHE ETF: Healthcare Is Beating Tech as Top Stocks Surge to All-Time High - Invesco QQQ Trust, Series 1\u2026",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/93ea10e87ab64fa2"
+          "url": "https://biztoc.com/x/ab0554c29ebf4fa3"
         },
         {
-          "title": "1 Surprisingly Powerful ETF for Investors Who Only Have $200 to Start",
+          "title": "Barron\u2019s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/7c366bc382d3bf36"
-        },
-        {
-          "title": "Nasdaq 100 Worst 2-Month Drop Since 2008 as AI Trade Unwinds - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/f175c428480cb5a9"
-        },
-        {
-          "title": "Applied Optoelectronics Stock Tumbles 11% As AI Optics Sell-Off Resumes After Dilution Fears Hammered Shares",
-          "source": "Ibtimes.com.au",
-          "url": "https://www.ibtimes.com.au/applied-optoelectronics-shares-ai-stock-selloff-1879395"
-        },
-        {
-          "title": "Largest borrow rate increases among liquid names",
-          "source": "Thefly.com",
-          "url": "https://www.thefly.com/qid"
+          "url": "https://biztoc.com/x/6500da26ecd9a1bc"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 79.52,
-        "change_pct": 1.92,
-        "volume": 4694200,
-        "avg_volume": 6178836,
-        "volume_ratio": 0.76,
+        "price": 80.08,
+        "change_pct": 0.7,
+        "volume": 7615100,
+        "avg_volume": 6260688,
+        "volume_ratio": 1.22,
         "above_trend_ma": false,
-        "trend_ma": 80.19,
+        "trend_ma": 80.14,
         "trend_ma_days": 15,
         "candles": {
-          "open": 79.18,
-          "high": 79.58,
-          "low": 78.86,
-          "close": 79.52,
-          "prev_open": 76.61,
-          "prev_close": 78.02
+          "open": 80.0,
+          "high": 80.27,
+          "low": 79.85,
+          "close": 80.08,
+          "prev_open": 79.18,
+          "prev_close": 79.52
         }
       },
       "call": {
@@ -224,12 +214,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $79.52 is below its 15-day average ($80.19).",
+          "detail": "Price $80.08 is below its 15-day average ($80.14).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.76x the recent average -- roughly normal.",
+          "detail": "Volume is 1.22x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -243,36 +233,36 @@
     {
       "ticker": "AMZN",
       "price": {
-        "price": 254.12,
-        "change_pct": 3.96,
-        "volume": 27148968,
-        "avg_volume": 44380306,
-        "volume_ratio": 0.61,
+        "price": 258.74,
+        "change_pct": 1.82,
+        "volume": 45621600,
+        "avg_volume": 45005452,
+        "volume_ratio": 1.01,
         "above_trend_ma": false,
-        "trend_ma": 259.41,
+        "trend_ma": 259.37,
         "trend_ma_days": 15,
         "candles": {
-          "open": 250.45,
-          "high": 255.27,
-          "low": 248.45,
-          "close": 254.12,
-          "prev_open": 243.13,
-          "prev_close": 244.43
+          "open": 256.69,
+          "high": 261.19,
+          "low": 255.63,
+          "close": 258.74,
+          "prev_open": 250.45,
+          "prev_close": 254.12
         }
       },
       "call": {
-        "call": "hold",
-        "positive_signals": 1,
+        "call": "sell",
+        "positive_signals": 0,
         "negative_signals": 2,
-        "total_signals": 6,
+        "total_signals": 5,
         "displayed_call": "hold"
       },
       "call_history": [
         "hold",
         "hold",
-        "hold"
+        "sell"
       ],
-      "signal_changed_this_run": false,
+      "signal_changed_this_run": true,
       "checklist": [
         {
           "label": "News catalyst",
@@ -281,140 +271,114 @@
         },
         {
           "label": "Sentiment",
-          "detail": "1 positive keyword hits vs 0 negative.",
-          "signal": "pos"
+          "detail": "3 negative keyword hits vs 0 positive.",
+          "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $254.12 is below its 15-day average ($259.41).",
+          "detail": "Price $258.74 is below its 15-day average ($259.37).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.61x the recent average -- roughly normal.",
+          "detail": "Volume is 1.01x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
           "label": "Candlestick",
           "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
           "signal": "neutral"
-        },
-        {
-          "label": "Conflicting signals",
-          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
-          "signal": "neg"
         }
       ],
       "headlines": [
         {
-          "title": "Os Aventureiros A Origem 2023 1080p AMZN WEB-DL H264-BiOMA",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/os-aventureiros-a-origem-2023-1080p-amzn-web-dl-h264-bioma/"
+          "title": "is Officially the #1 Stock Among Hedge Funds",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/b5db1cfdc6908b58"
         },
         {
-          "title": "Street Fighter 2026 1080p AMZN WEB-DL H264-KyoGo",
+          "title": "The Gruffalo 2009 1080p AMZN WEB-DL H264-SPWEB",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/street-fighter-2026-1080p-amzn-web-dl-h264-kyogo/"
+          "url": "https://post.rlsbb.cc/the-gruffalo-2009-1080p-amzn-web-dl-h264-spweb/"
         },
         {
-          "title": "Wheel Of Fortune S44E52 1080p AMZN WEB-DL H264-Kitsune",
+          "title": "The Gruffalos Child 2011 1080p AMZN WEB-DL H264-SPWEB",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/wheel-of-fortune-s44e52-1080p-amzn-web-dl-h264-kitsune/"
+          "url": "https://post.rlsbb.cc/the-gruffalos-child-2011-1080p-amzn-web-dl-h264-spweb/"
         },
         {
-          "title": "The Balloonists 2025 1080p AMZN WEB-DL H264-cinepth",
+          "title": "Wolf Moon Rising 2026 1080p AMZN WEB-DL H264-BobDobbs",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-balloonists-2025-1080p-amzn-web-dl-h264-cinepth/"
+          "url": "https://post.rlsbb.cc/wolf-moon-rising-2026-1080p-amzn-web-dl-h264-bobdobbs/"
         },
         {
-          "title": "Whispers Bind 2026 1080p AMZN WEB-DL H264-BobDobbs",
+          "title": "Wuthering Heights - House of the Damned 2026 1080p AMZN WEB-DL H264-BobDobbs",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/whispers-bind-2026-1080p-amzn-web-dl-h264-bobdobbs/"
+          "url": "https://post.rlsbb.cc/wuthering-heights-house-of-the-damned-2026-1080p-amzn-web-dl-h264-bobdobbs/"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 272.44,
-        "change_pct": 0.54,
-        "volume": 13872336,
-        "avg_volume": 22665439,
-        "volume_ratio": 0.61,
-        "above_trend_ma": false,
-        "trend_ma": 280.4,
+        "price": 291.78,
+        "change_pct": 7.1,
+        "volume": 44630800,
+        "avg_volume": 23570071,
+        "volume_ratio": 1.89,
+        "above_trend_ma": true,
+        "trend_ma": 280.92,
         "trend_ma_days": 15,
         "candles": {
-          "open": 277.02,
-          "high": 277.3,
-          "low": 268.2,
-          "close": 272.44,
-          "prev_open": 263.32,
-          "prev_close": 270.98
+          "open": 275.95,
+          "high": 292.46,
+          "low": 275.95,
+          "close": 291.78,
+          "prev_open": 277.02,
+          "prev_close": 272.44
         }
       },
       "call": {
-        "call": "hold",
-        "positive_signals": 1,
-        "negative_signals": 2,
-        "total_signals": 6,
+        "call": "buy",
+        "positive_signals": 3,
+        "negative_signals": 0,
+        "total_signals": 5,
         "displayed_call": "hold"
       },
       "call_history": [
         "hold",
         "hold",
-        "hold"
+        "buy"
       ],
-      "signal_changed_this_run": false,
+      "signal_changed_this_run": true,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "3 articles in the last 2 days.",
+          "detail": "No recent articles found (check API key/quota, or ticker is quiet).",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "2 positive keyword hits vs 1 negative.",
-          "signal": "pos"
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $272.44 is below its 15-day average ($280.4).",
-          "signal": "neg"
+          "detail": "Price $291.78 is above its 15-day average ($280.92).",
+          "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.61x the recent average -- roughly normal.",
-          "signal": "neutral"
+          "detail": "Volume is 1.89x the recent average -- unusually high, news is likely being acted on.",
+          "signal": "pos"
         },
         {
-          "label": "Candlestick",
-          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Conflicting signals",
-          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
-          "signal": "neg"
+          "label": "Candlestick: breakout",
+          "detail": "Up 7.1% in one day on 1.89x average volume -- a volume-confirmed breakout, the kind of single-day jump worth watching for a swing entry.",
+          "signal": "pos"
         }
       ],
-      "headlines": [
-        {
-          "title": "modelcanon-mcp added to PyPI",
-          "source": "Pypi.org",
-          "url": "https://pypi.org/project/modelcanon-mcp/"
-        },
-        {
-          "title": "The $2 trillion chip rally is unraveling. History offers a warning.",
-          "source": "Yahoo Entertainment",
-          "url": "https://finance.yahoo.com/markets/article/the-2-trillion-chip-rally-is-getting-wiped-out--heres-what-history-says-comes-next-145306996.html"
-        },
-        {
-          "title": "Alphabet Is Most Beat Down AI Company",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/f17a5064a663e81a"
-        }
-      ]
+      "headlines": []
     }
   ],
   "paper_portfolio": {
