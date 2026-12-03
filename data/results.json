@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-02T11:05:14.178910+00:00",
+  "generated_at": "2026-12-03T15:13:22.115061+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 739.05,
-        "change_pct": 0.84,
-        "volume": 42045500,
-        "avg_volume": 51352595,
-        "volume_ratio": 0.82,
+        "price": 735.36,
+        "change_pct": -0.47,
+        "volume": 6490183,
+        "avg_volume": 50032646,
+        "volume_ratio": 0.13,
         "above_trend_ma": true,
-        "trend_ma": 732.5,
+        "trend_ma": 730.14,
         "trend_ma_days": 15,
         "candles": {
-          "open": 735.52,
-          "high": 740.24,
-          "low": 733.44,
-          "close": 739.05,
-          "prev_open": 731.83,
-          "prev_close": 732.92
+          "open": 733.1,
+          "high": 736.41,
+          "low": 732.98,
+          "close": 735.36,
+          "prev_open": 737.95,
+          "prev_close": 738.86
         }
       },
       "call": {
@@ -30,8 +30,8 @@
         "displayed_call": "hold"
       },
       "call_history": [
-        "hold",
         "sell",
+        "hold",
         "hold"
       ],
       "signal_changed_this_run": false,
@@ -43,17 +43,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "5 negative keyword hits vs 2 positive.",
+          "detail": "6 negative keyword hits vs 0 positive.",
           "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $739.05 is above its 15-day average ($732.5).",
+          "detail": "Price $735.36 is above its 15-day average ($730.14).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.82x the recent average -- roughly normal.",
+          "detail": "Volume is 0.13x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -69,50 +69,50 @@
       ],
       "headlines": [
         {
-          "title": "Why Jensen Huang Should Take the Fifth",
-          "source": "New York Magazine",
-          "url": "https://nymag.com/intelligencer/article/why-jensen-huang-should-take-the-fifth.html"
+          "title": "Goodbye Michael Caine, our best ever Scrooge",
+          "source": "New Statesman",
+          "url": "https://www.newstatesman.com/appreciation/2026/12/goodbye-michael-caine-our-best-ever-scrooge"
         },
         {
-          "title": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances"
+          "title": "AI U-Turn: Jensen Huang Admits that Nvidia Chips Have Been Smuggled into China",
+          "source": "Breitbart News",
+          "url": "https://www.breitbart.com/tech/2026/12/02/jensen-huang-admits-that-nvidia-chips-have-been-smuggled-into-china/"
         },
         {
-          "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html"
+          "title": "Jensen Huang Admits Selling AI Chips to China Under Oath, After Years of Forceful Denials",
+          "source": "Futurism",
+          "url": "https://futurism.com/artificial-intelligence/jensen-huang-admits-selling-ai-chips-to-china"
         },
         {
-          "title": "Trump Nvidia Mess Suddenly Worsens Amid Kevin Hassett\u2019s On-Air Slip-Up",
-          "source": "The New Republic",
-          "url": "https://newrepublic.com/article/218436/trump-nvidia-mess-hassett-huang"
+          "title": "Nvidia vows cooperation with US probe into alleged diversion of AI chips to China: US state secretary Rubio",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/us/nvidia-vows-cooperation-with-us-probe-into-alleged-diversion-of-ai-chips-to-china-us-state-secretary-rubio/articleshow/136379750.cms"
         },
         {
-          "title": "Nvidia CEO to avoid intelligence committee scrutiny in hearing",
-          "source": "Yahoo Entertainment",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-avoid-intelligence-committee-022300238.html"
+          "title": "Nvidia VP who reportedly had affair with Jensen Huang takes leave: reports",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/02/business/nvidia-vp-who-reportedly-had-affair-with-jensen-huang-takes-leave-report/"
         }
       ]
     },
     {
       "ticker": "QQQ",
       "price": {
-        "price": 670.01,
-        "change_pct": 1.8,
-        "volume": 49751600,
-        "avg_volume": 50100864,
-        "volume_ratio": 0.99,
+        "price": 667.46,
+        "change_pct": 0.18,
+        "volume": 8716586,
+        "avg_volume": 49205311,
+        "volume_ratio": 0.18,
         "above_trend_ma": true,
-        "trend_ma": 657.81,
+        "trend_ma": 655.71,
         "trend_ma_days": 15,
         "candles": {
-          "open": 661.38,
-          "high": 671.01,
-          "low": 659.5,
-          "close": 670.01,
-          "prev_open": 655.79,
-          "prev_close": 658.15
+          "open": 663.56,
+          "high": 669.0,
+          "low": 663.42,
+          "close": 667.46,
+          "prev_open": 665.46,
+          "prev_close": 666.26
         }
       },
       "call": {
@@ -123,15 +123,15 @@
         "displayed_call": "buy"
       },
       "call_history": [
-        "sell",
         "hold",
+        "buy",
         "buy"
       ],
       "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "8 articles in the last 2 days.",
+          "detail": "4 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -141,12 +141,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $670.01 is above its 15-day average ($657.81).",
+          "detail": "Price $667.46 is above its 15-day average ($655.71).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.99x the recent average -- roughly normal.",
+          "detail": "Volume is 0.18x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -157,6 +157,16 @@
       ],
       "headlines": [
         {
+          "title": "tradingmcp added to PyPI",
+          "source": "Pypi.org",
+          "url": "https://pypi.org/project/tradingmcp/"
+        },
+        {
+          "title": "Nasdaq Worst November Since 2008, QQQ Sees Record Inflows - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/6332f62b6e39d642"
+        },
+        {
           "title": "Trump threatens SEC mandate for \u201csuper intelligence\u201d term, raising first amendment and regulatory concern",
           "source": "Naturalnews.com",
           "url": "https://www.naturalnews.com/2026-12-01-trump-threatens-sec-mandate-for-super-intelligence-term.html"
@@ -165,42 +175,27 @@
           "title": "QQQE\u2019s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years",
           "source": "Biztoc.com",
           "url": "https://biztoc.com/x/3f683ef77537eefb"
-        },
-        {
-          "title": "Steve Eisman\u2019s Advice Could Change How Gen Z Builds Wealth with ETFs - Vanguard S&P 500 ETF (ARCA:VOO)",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/a72536f9626216b1"
-        },
-        {
-          "title": "Black Friday Record Meets Record VOO, QQQ Inflows - Vanguard S&P 500 ETF (ARCA:VOO)",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/32095c39cea5d465"
-        },
-        {
-          "title": "Can Qualcomm Keep Paying More Than It Brings In?",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/955c00cfa97af3e1"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 80.76,
-        "change_pct": 0.85,
-        "volume": 6396300,
-        "avg_volume": 6257645,
-        "volume_ratio": 1.02,
+        "price": 81.0,
+        "change_pct": -0.07,
+        "volume": 778825,
+        "avg_volume": 6143075,
+        "volume_ratio": 0.13,
         "above_trend_ma": true,
-        "trend_ma": 79.97,
+        "trend_ma": 79.71,
         "trend_ma_days": 15,
         "candles": {
-          "open": 80.76,
-          "high": 80.88,
-          "low": 80.28,
-          "close": 80.76,
-          "prev_open": 80.0,
-          "prev_close": 80.08
+          "open": 80.88,
+          "high": 81.07,
+          "low": 80.85,
+          "close": 81.0,
+          "prev_open": 80.67,
+          "prev_close": 81.06
         }
       },
       "call": {
@@ -229,12 +224,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $80.76 is above its 15-day average ($79.97).",
+          "detail": "Price $81.0 is above its 15-day average ($79.71).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.02x the recent average -- roughly normal.",
+          "detail": "Volume is 0.13x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -248,21 +243,21 @@
     {
       "ticker": "AMZN",
       "price": {
-        "price": 262.48,
-        "change_pct": 1.45,
-        "volume": 56534200,
-        "avg_volume": 45563478,
-        "volume_ratio": 1.24,
-        "above_trend_ma": true,
-        "trend_ma": 259.08,
+        "price": 257.04,
+        "change_pct": -2.07,
+        "volume": 7863337,
+        "avg_volume": 45235352,
+        "volume_ratio": 0.17,
+        "above_trend_ma": false,
+        "trend_ma": 257.91,
         "trend_ma_days": 15,
         "candles": {
-          "open": 254.2,
-          "high": 262.96,
-          "low": 251.11,
-          "close": 262.48,
-          "prev_open": 256.69,
-          "prev_close": 258.74
+          "open": 258.15,
+          "high": 258.99,
+          "low": 255.18,
+          "close": 257.04,
+          "prev_open": 264.95,
+          "prev_close": 262.47
         }
       },
       "call": {
@@ -273,8 +268,8 @@
         "displayed_call": "hold"
       },
       "call_history": [
-        "hold",
         "sell",
+        "hold",
         "hold"
       ],
       "signal_changed_this_run": false,
@@ -286,17 +281,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "4 negative keyword hits vs 3 positive.",
-          "signal": "neg"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $262.48 is above its 15-day average ($259.08).",
+          "detail": "4 positive keyword hits vs 2 negative.",
           "signal": "pos"
         },
         {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $257.04 is below its 15-day average ($257.91).",
+          "signal": "neg"
+        },
+        {
           "label": "Volume",
-          "detail": "Volume is 1.24x the recent average -- roughly normal.",
+          "detail": "Volume is 0.17x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -312,50 +307,50 @@
       ],
       "headlines": [
         {
-          "title": "Acting Good S05E08 1080p AMZN WEB-DL H264-RAWR",
+          "title": "Ghosts US S06E03 1080p AMZN WEB-DL H264-FLUX",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/acting-good-s05e08-1080p-amzn-web-dl-h264-rawr/"
+          "url": "https://post.rlsbb.cc/ghosts-us-s06e03-1080p-amzn-web-dl-h264-flux/"
         },
         {
-          "title": "Homicide For The Holidays S08E03 720p AMZN WEB-DL H264-RAWR",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/homicide-for-the-holidays-s08e03-720p-amzn-web-dl-h264-rawr/"
+          "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day"
         },
         {
-          "title": "Twas The Fight Before Christmas 2026 1080p AMZN WEB-DL H264-BYNDR",
+          "title": "Moonshot 2009 1080p AMZN WEB-DL H264-IMPULSE",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/twas-the-fight-before-christmas-2026-1080p-amzn-web-dl-h264-byndr/"
+          "url": "https://post.rlsbb.cc/moonshot-2009-1080p-amzn-web-dl-h264-impulse/"
         },
         {
-          "title": "Jack And Lou A Gangster Love Story 2026 720p AMZN WEB-DL H264-KyoGo",
+          "title": "Orfeo 2025 1080p AMZN WEB-DL H264-cinepth",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/jack-and-lou-a-gangster-love-story-2026-720p-amzn-web-dl-h264-kyogo/"
+          "url": "https://post.rlsbb.cc/orfeo-2025-1080p-amzn-web-dl-h264-cinepth/"
         },
         {
-          "title": "Francesca Next Door S01 1080p AMZN WEB-DL H264-N4B1L",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/francesca-next-door-s01-1080p-amzn-web-dl-h264-n4b1l/"
+          "title": "vs. AMZN and MELI: Is the Market Undervaluing a Scaled E-Commerce Platform After Its Data Breach?",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/05ae4e80ef19b173"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 296.6,
-        "change_pct": 1.65,
-        "volume": 30400600,
-        "avg_volume": 23819604,
-        "volume_ratio": 1.28,
+        "price": 286.77,
+        "change_pct": -0.6,
+        "volume": 2819440,
+        "avg_volume": 23410756,
+        "volume_ratio": 0.12,
         "above_trend_ma": true,
-        "trend_ma": 281.63,
+        "trend_ma": 281.61,
         "trend_ma_days": 15,
         "candles": {
-          "open": 291.77,
-          "high": 298.15,
-          "low": 291.25,
-          "close": 296.6,
-          "prev_open": 275.95,
-          "prev_close": 291.78
+          "open": 286.63,
+          "high": 287.99,
+          "low": 285.41,
+          "close": 286.77,
+          "prev_open": 295.32,
+          "prev_close": 288.49
         }
       },
       "call": {
@@ -366,7 +361,7 @@
         "displayed_call": "buy"
       },
       "call_history": [
-        "hold",
+        "buy",
         "buy",
         "buy"
       ],
@@ -374,22 +369,22 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "6 articles in the last 2 days.",
+          "detail": "4 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "3 positive keyword hits vs 0 negative.",
+          "detail": "1 positive keyword hits vs 0 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $296.6 is above its 15-day average ($281.63).",
+          "detail": "Price $286.77 is above its 15-day average ($281.61).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.28x the recent average -- roughly normal.",
+          "detail": "Volume is 0.12x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -400,29 +395,24 @@
       ],
       "headlines": [
         {
+          "title": "AMD stock climbs on Waymo self-driving deal",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/d9f52fac47c84fd8"
+        },
+        {
+          "title": "The nasty combination that's hurting Google's stock",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/3b56f95167c280ff"
+        },
+        {
+          "title": "Google has an AI problem Wall Street can't ignore: Rising credit risk and falling profit estimates",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/67db94d24c0bfe32"
+        },
+        {
           "title": "ANT, BE, GOOG, SMMT, PANW: 5 Trending Stocks Today",
           "source": "Biztoc.com",
           "url": "https://biztoc.com/x/62a16fe2612e058a"
-        },
-        {
-          "title": "Alphabet Stock Rallies 6%: What's Driving the Gains?",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/ec3210403e24ecab"
-        },
-        {
-          "title": "Musk says Google wants more compute as SpaceX grows more reliant on its rivals",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/0abbf15f4375f488"
-        },
-        {
-          "title": "Google stock jumps amid plan to make Search a 'personal knowledge agent'",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/9d1cf2e7624c94ec"
-        },
-        {
-          "title": "Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/a2ea5624ce49d4c2"
         }
       ]
     }
