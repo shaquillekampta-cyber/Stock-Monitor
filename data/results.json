@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-08T02:26:45.935417+00:00",
+  "generated_at": "2026-12-08T23:41:50.099995+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 721.14,
-        "change_pct": -0.95,
-        "volume": 39909100,
-        "avg_volume": 51521978,
-        "volume_ratio": 0.77,
+        "price": 724.36,
+        "change_pct": 0.45,
+        "volume": 33194367,
+        "avg_volume": 51352820,
+        "volume_ratio": 0.65,
         "above_trend_ma": false,
-        "trend_ma": 726.24,
+        "trend_ma": 725.2,
         "trend_ma_days": 15,
         "candles": {
-          "open": 724.86,
-          "high": 725.64,
-          "low": 718.92,
-          "close": 721.14,
-          "prev_open": 734.11,
-          "prev_close": 728.08
+          "open": 722.79,
+          "high": 725.82,
+          "low": 719.36,
+          "close": 724.36,
+          "prev_open": 724.86,
+          "prev_close": 721.14
         }
       },
       "call": {
@@ -30,7 +30,7 @@
         "displayed_call": "sell"
       },
       "call_history": [
-        "hold",
+        "sell",
         "sell",
         "sell"
       ],
@@ -43,17 +43,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "6 negative keyword hits vs 0 positive.",
+          "detail": "3 negative keyword hits vs 0 positive.",
           "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $721.14 is below its 15-day average ($726.24).",
+          "detail": "Price $724.36 is below its 15-day average ($725.2).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.77x the recent average -- roughly normal.",
+          "detail": "Volume is 0.65x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -64,93 +64,118 @@
       ],
       "headlines": [
         {
-          "title": "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work",
-          "source": "Slashdot.org",
-          "url": "https://it.slashdot.org/story/26/12/07/0221239/americas-nsa-considers-requiring-security-clearances-for-ai-powered-cryptography-work"
+          "title": "First images from NASA\u2019s Roman telescope show the distant cosmos as we\u2019ve never seen it before",
+          "source": "The Conversation Africa",
+          "url": "https://theconversation.com/first-images-from-nasas-roman-telescope-show-the-distant-cosmos-as-weve-never-seen-it-before-298247"
         },
         {
-          "title": "DOJ investigating Alice Huang for potential foreign agent violations, sources say - CBS News",
-          "source": "Slashdot.org",
-          "url": "https://slashdot.org/firehose.pl?op=view&id=186987757"
+          "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/a359c49e49ac12a2"
         },
         {
-          "title": "Bills at Patriots, Week 13 analysis: Buffalo too predictable on offense",
-          "source": "Buffalo Rumblings",
-          "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147099/bills-at-patriots-week-13-analysis-buffalo-too-predictable-on-offense"
+          "title": "\u2018The Ring\u2019 Child Actor Became a Lawyer Who Questioned Jensen Huang During 12-Hour Nvidia Congressional Hearing",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/the-room-child-star-nvidia-ceo-jensen-huang-hearing-1236968281/"
         },
         {
-          "title": "Orbiting the Middle Kingdom: How Australia really has become closer to China",
-          "source": "Crikey",
-          "url": "https://www.crikey.com.au/2026/12/07/australia-china-xi-jinping-anthony-albanese-economic-relations/"
+          "title": "\u2018I Don\u2019t Understand It\u2019: Ted Cruz Says Bipartisan Grilling of Nvidia CEO Is Putting America at \u2018Greater Risk\u2019",
+          "source": "Mediaite",
+          "url": "https://www.mediaite.com/media/news/i-dont-understand-it-ted-cruz-says-bipartisan-grilling-of-nvidia-ceo-is-making-america-at-greater-risk/"
         },
         {
-          "title": "9 takeaways from Patriots upset win over Bills",
-          "source": "USA Today",
-          "url": "https://patriotswire.usatoday.com/story/sports/nfl/patriots/2026/12/06/takeaways-patriots-upset-win-over-bills/93116919007/"
+          "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
         }
       ]
     },
     {
       "ticker": "QQQ",
       "price": {
-        "price": 644.16,
-        "change_pct": -1.57,
-        "volume": 39286000,
-        "avg_volume": 51484971,
-        "volume_ratio": 0.76,
+        "price": 649.73,
+        "change_pct": 0.86,
+        "volume": 32382233,
+        "avg_volume": 51078431,
+        "volume_ratio": 0.63,
         "above_trend_ma": false,
-        "trend_ma": 651.39,
+        "trend_ma": 650.59,
         "trend_ma_days": 15,
         "candles": {
-          "open": 646.74,
-          "high": 648.66,
-          "low": 641.28,
-          "close": 644.16,
-          "prev_open": 660.76,
-          "prev_close": 654.41
+          "open": 646.23,
+          "high": 652.18,
+          "low": 643.97,
+          "close": 649.73,
+          "prev_open": 646.74,
+          "prev_close": 644.16
         }
       },
       "call": {
         "call": "hold",
-        "positive_signals": 0,
-        "negative_signals": 1,
-        "total_signals": 5,
-        "displayed_call": "buy"
+        "positive_signals": 1,
+        "negative_signals": 2,
+        "total_signals": 6,
+        "displayed_call": "hold"
       },
       "call_history": [
         "buy",
-        "buy",
+        "hold",
         "hold"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "1 articles in the last 2 days.",
+          "detail": "5 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
-          "signal": "neutral"
+          "detail": "1 positive keyword hits vs 0 negative.",
+          "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $644.16 is below its 15-day average ($651.39).",
+          "detail": "Price $649.73 is below its 15-day average ($650.59).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.76x the recent average -- roughly normal.",
+          "detail": "Volume is 0.63x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
           "label": "Candlestick",
           "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
           "signal": "neutral"
+        },
+        {
+          "label": "Conflicting signals",
+          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
+          "signal": "neg"
         }
       ],
       "headlines": [
+        {
+          "title": "The CIO at $1.6 trillion TIAA shares 4 top market opportunities to capitalize on in 2027",
+          "source": "Business Insider",
+          "url": "https://www.businessinsider.com/top-investing-opportunities-for-2027-stocks-tiaa-cio-2026-12"
+        },
+        {
+          "title": "Stock Market Liquidity Is Draining. 36 Years Of Data.",
+          "source": "Realinvestmentadvice.com",
+          "url": "https://realinvestmentadvice.com/resources/blog/stock-market-liquidity-is-draining-what-does-it-mean/"
+        },
+        {
+          "title": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/376cde8c75df11c3"
+        },
+        {
+          "title": "Is Invesco QQQ a Buy After the Tech Sell-Off? - Yahoo Finance",
+          "source": "Google News",
+          "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMilAFBVV95cUxNOEQtZ2RWak1od0dNSTVweTFNOVRKbDUyYXpmUGJrXzBjdmhLRFRONDFqbVNwdFRVZFNFRkJRdHBCMEdWb1kwOE1zbUhnSEVzcU1iakRQRHJMaXo0U1JESWp2MFQ1d0VYQ2Y2R1BiU09VZkRiOFVzeGRfX0dYYk5velRUN05lQ3BHcjNyaEJxZEZMVmJq?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDv8h5Y2avLV7i7RV-nfM6W2etFVVUxwKBqACQ4PgxplA19STttNV-wPZTIUjvP2i4OuaYPEXN-rmcPX5i2sUPNrwj-W-tY"
+        },
         {
           "title": "event-trading-system added to PyPI",
           "source": "Pypi.org",
@@ -161,21 +186,21 @@
     {
       "ticker": "VXUS",
       "price": {
-        "price": 80.06,
-        "change_pct": -0.58,
-        "volume": 6427500,
-        "avg_volume": 6371795,
-        "volume_ratio": 1.01,
+        "price": 80.28,
+        "change_pct": 0.27,
+        "volume": 5311294,
+        "avg_volume": 6382276,
+        "volume_ratio": 0.83,
         "above_trend_ma": true,
-        "trend_ma": 79.41,
+        "trend_ma": 79.36,
         "trend_ma_days": 15,
         "candles": {
-          "open": 80.02,
-          "high": 80.24,
-          "low": 79.89,
-          "close": 80.06,
-          "prev_open": 80.86,
-          "prev_close": 80.53
+          "open": 80.08,
+          "high": 80.33,
+          "low": 79.71,
+          "close": 80.28,
+          "prev_open": 80.02,
+          "prev_close": 80.06
         }
       },
       "call": {
@@ -204,12 +229,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $80.06 is above its 15-day average ($79.41).",
+          "detail": "Price $80.28 is above its 15-day average ($79.36).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.01x the recent average -- roughly normal.",
+          "detail": "Volume is 0.83x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -223,55 +248,55 @@
     {
       "ticker": "AMZN",
       "price": {
-        "price": 255.26,
-        "change_pct": 0.29,
-        "volume": 30105600,
-        "avg_volume": 45960059,
-        "volume_ratio": 0.66,
-        "above_trend_ma": false,
-        "trend_ma": 256.4,
+        "price": 259.43,
+        "change_pct": 1.63,
+        "volume": 30869670,
+        "avg_volume": 45775623,
+        "volume_ratio": 0.67,
+        "above_trend_ma": true,
+        "trend_ma": 256.52,
         "trend_ma_days": 15,
         "candles": {
-          "open": 255.83,
-          "high": 257.85,
-          "low": 254.15,
-          "close": 255.26,
-          "prev_open": 255.93,
-          "prev_close": 254.52
+          "open": 256.79,
+          "high": 261.56,
+          "low": 255.66,
+          "close": 259.43,
+          "prev_open": 255.83,
+          "prev_close": 255.26
         }
       },
       "call": {
-        "call": "hold",
-        "positive_signals": 0,
-        "negative_signals": 1,
+        "call": "buy",
+        "positive_signals": 2,
+        "negative_signals": 0,
         "total_signals": 5,
         "displayed_call": "hold"
       },
       "call_history": [
         "hold",
         "hold",
-        "hold"
+        "buy"
       ],
-      "signal_changed_this_run": false,
+      "signal_changed_this_run": true,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "17 articles in the last 2 days.",
+          "detail": "20 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
-          "signal": "neutral"
+          "detail": "6 positive keyword hits vs 1 negative.",
+          "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $255.26 is below its 15-day average ($256.4).",
-          "signal": "neg"
+          "detail": "Price $259.43 is above its 15-day average ($256.52).",
+          "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.66x the recent average -- roughly normal.",
+          "detail": "Volume is 0.67x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -282,50 +307,50 @@
       ],
       "headlines": [
         {
-          "title": "Christmas By The Book 2022 1080p AMZN WEB-DL H264-KHEZU",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/christmas-by-the-book-2022-1080p-amzn-web-dl-h264-khezu/"
+          "title": "Amazon\u2019s (AMZN) AI Business Could Earn More Than Wall Street Expects",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/ceed9285e7c06584"
         },
         {
-          "title": "Rolling 2007 720p AMZN WEB-DL H264-playWEB",
+          "title": "Sam Lovegrove Race Mechanic S01E08 720p AMZN WEB-DL H264-RAWR",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/rolling-2007-720p-amzn-web-dl-h264-playweb/"
+          "url": "https://post.rlsbb.cc/sam-lovegrove-race-mechanic-s01e08-720p-amzn-web-dl-h264-rawr/"
         },
         {
-          "title": "Nympha 2007 720p AMZN WEB-DL H264-playWEB",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/nympha-2007-720p-amzn-web-dl-h264-playweb/"
+          "title": "Amazon\u2019s (AMZN) AI Business Could Earn More Than Wall Street Expects - Yahoo Finance",
+          "source": "Google News",
+          "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMimAFBVV95cUxOV21DMGJKSUc1RWNNNXJEaXdzNHUzSFRuTXlMMWhmV012QXVzRzU3RHprS1RPU0VRUS1BNzZPQmRXaHdkZVpsUlo0R05fZ3lON3FsdlF5SVFfYUFaOG03alNTWUpRTWx0dzdiWnkzQlFYQzEtanBZTTJSNnl6UVV0N1BTa3NuYWlhVHdfV1FGY25SYkMxRjdpSg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAUEDTfyz9itNo4blsWMa75czsO9xUBAIbFoAPi3VcsqZBkLEGed8oE2OK-a7A2ESK_A1eR0qBJLmtu5Y26W162nFFWR62T"
         },
         {
-          "title": "Resurrection County 2008 720p AMZN WEB-DL H264-playWEB",
+          "title": "A Simple Soldier 2026 1080p AMZN WEB-DL H264-cinepth",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/resurrection-county-2008-720p-amzn-web-dl-h264-playweb/"
+          "url": "https://post.rlsbb.cc/a-simple-soldier-2026-1080p-amzn-web-dl-h264-cinepth/"
         },
         {
-          "title": "Yamikin Dogs 4 AKA Stray Dogz 4 2016 1080p AMZN WEB-DL H264-NGP",
+          "title": "Road To Everest 2026 1080p AMZN WEB-DL H264-AXON",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/yamikin-dogs-4-aka-stray-dogz-4-2016-1080p-amzn-web-dl-h264-ngp/"
+          "url": "https://post.rlsbb.cc/road-to-everest-2026-1080p-amzn-web-dl-h264-axon/"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 283.98,
-        "change_pct": 0.87,
-        "volume": 17746700,
-        "avg_volume": 24226621,
-        "volume_ratio": 0.73,
+        "price": 280.06,
+        "change_pct": -1.38,
+        "volume": 17431759,
+        "avg_volume": 24309489,
+        "volume_ratio": 0.72,
         "above_trend_ma": true,
-        "trend_ma": 279.99,
+        "trend_ma": 279.93,
         "trend_ma_days": 15,
         "candles": {
-          "open": 286.35,
-          "high": 287.65,
-          "low": 283.1,
-          "close": 283.98,
-          "prev_open": 285.46,
-          "prev_close": 281.53
+          "open": 286.02,
+          "high": 286.3,
+          "low": 279.84,
+          "close": 280.06,
+          "prev_open": 286.35,
+          "prev_close": 283.98
         }
       },
       "call": {
@@ -336,7 +361,7 @@
         "displayed_call": "hold"
       },
       "call_history": [
-        "buy",
+        "hold",
         "hold",
         "hold"
       ],
@@ -344,7 +369,7 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "No recent articles found (check API key/quota, or ticker is quiet).",
+          "detail": "2 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -354,12 +379,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $283.98 is above its 15-day average ($279.99).",
+          "detail": "Price $280.06 is above its 15-day average ($279.93).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.73x the recent average -- roughly normal.",
+          "detail": "Volume is 0.72x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -368,7 +393,18 @@
           "signal": "neutral"
         }
       ],
-      "headlines": []
+      "headlines": [
+        {
+          "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
+          "source": "Kdnuggets.com",
+          "url": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines"
+        },
+        {
+          "title": "Wall Street's new overnight trading helped Nvidia claw back nearly $80 billion",
+          "source": "Yahoo Entertainment",
+          "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html"
+        }
+      ]
     }
   ],
   "paper_portfolio": {
