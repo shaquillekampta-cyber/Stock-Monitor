@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-04T21:05:22.560817+00:00",
+  "generated_at": "2026-12-08T02:26:45.935417+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 728.08,
-        "change_pct": -1.5,
-        "volume": 49015993,
-        "avg_volume": 50700736,
-        "volume_ratio": 0.97,
+        "price": 721.14,
+        "change_pct": -0.95,
+        "volume": 39909100,
+        "avg_volume": 51521978,
+        "volume_ratio": 0.77,
         "above_trend_ma": false,
-        "trend_ma": 728.45,
+        "trend_ma": 726.24,
         "trend_ma_days": 15,
         "candles": {
-          "open": 734.11,
-          "high": 736.2,
-          "low": 725.66,
-          "close": 728.08,
-          "prev_open": 733.1,
-          "prev_close": 739.18
+          "open": 724.86,
+          "high": 725.64,
+          "low": 718.92,
+          "close": 721.14,
+          "prev_open": 734.11,
+          "prev_close": 728.08
         }
       },
       "call": {
@@ -27,14 +27,14 @@
         "positive_signals": 0,
         "negative_signals": 2,
         "total_signals": 5,
-        "displayed_call": "hold"
+        "displayed_call": "sell"
       },
       "call_history": [
         "hold",
-        "hold",
+        "sell",
         "sell"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
@@ -43,17 +43,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "3 negative keyword hits vs 0 positive.",
+          "detail": "6 negative keyword hits vs 0 positive.",
           "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $728.08 is below its 15-day average ($728.45).",
+          "detail": "Price $721.14 is below its 15-day average ($726.24).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.97x the recent average -- roughly normal.",
+          "detail": "Volume is 0.77x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -64,84 +64,84 @@
       ],
       "headlines": [
         {
-          "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+          "title": "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work",
+          "source": "Slashdot.org",
+          "url": "https://it.slashdot.org/story/26/12/07/0221239/americas-nsa-considers-requiring-security-clearances-for-ai-powered-cryptography-work"
         },
         {
-          "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/e40e2c68839e571a"
+          "title": "DOJ investigating Alice Huang for potential foreign agent violations, sources say - CBS News",
+          "source": "Slashdot.org",
+          "url": "https://slashdot.org/firehose.pl?op=view&id=186987757"
         },
         {
-          "title": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties"
+          "title": "Bills at Patriots, Week 13 analysis: Buffalo too predictable on offense",
+          "source": "Buffalo Rumblings",
+          "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147099/bills-at-patriots-week-13-analysis-buffalo-too-predictable-on-offense"
         },
         {
-          "title": "John Fetterman Brands Jensen Huang a \u2018Sh*tty Husband\u2019 Live on Fox News",
-          "source": "Mediaite",
-          "url": "https://www.mediaite.com/media/tv/john-fetterman-brands-jensen-huang-a-shtty-husband-live-on-fox-news/"
+          "title": "Orbiting the Middle Kingdom: How Australia really has become closer to China",
+          "source": "Crikey",
+          "url": "https://www.crikey.com.au/2026/12/07/australia-china-xi-jinping-anthony-albanese-economic-relations/"
         },
         {
-          "title": "JENSEN BOMBS IN SENATE HEARING...",
-          "source": "Politico",
-          "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031"
+          "title": "9 takeaways from Patriots upset win over Bills",
+          "source": "USA Today",
+          "url": "https://patriotswire.usatoday.com/story/sports/nfl/patriots/2026/12/06/takeaways-patriots-upset-win-over-bills/93116919007/"
         }
       ]
     },
     {
       "ticker": "QQQ",
       "price": {
-        "price": 654.41,
-        "change_pct": -2.64,
-        "volume": 48168787,
-        "avg_volume": 49897174,
-        "volume_ratio": 0.97,
-        "above_trend_ma": true,
-        "trend_ma": 653.78,
+        "price": 644.16,
+        "change_pct": -1.57,
+        "volume": 39286000,
+        "avg_volume": 51484971,
+        "volume_ratio": 0.76,
+        "above_trend_ma": false,
+        "trend_ma": 651.39,
         "trend_ma_days": 15,
         "candles": {
-          "open": 660.78,
-          "high": 663.9,
-          "low": 652.06,
-          "close": 654.41,
-          "prev_open": 663.53,
-          "prev_close": 672.16
+          "open": 646.74,
+          "high": 648.66,
+          "low": 641.28,
+          "close": 644.16,
+          "prev_open": 660.76,
+          "prev_close": 654.41
         }
       },
       "call": {
-        "call": "buy",
-        "positive_signals": 2,
-        "negative_signals": 0,
+        "call": "hold",
+        "positive_signals": 0,
+        "negative_signals": 1,
         "total_signals": 5,
         "displayed_call": "buy"
       },
       "call_history": [
         "buy",
         "buy",
-        "buy"
+        "hold"
       ],
-      "signal_changed_this_run": false,
+      "signal_changed_this_run": true,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "4 articles in the last 2 days.",
+          "detail": "1 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "3 positive keyword hits vs 0 negative.",
-          "signal": "pos"
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $654.41 is above its 15-day average ($653.78).",
-          "signal": "pos"
+          "detail": "Price $644.16 is below its 15-day average ($651.39).",
+          "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.97x the recent average -- roughly normal.",
+          "detail": "Volume is 0.76x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -152,45 +152,30 @@
       ],
       "headlines": [
         {
-          "title": "QQQ vs. SPMO: Two Different Ways to Bet Big on Tech Right Now",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/eb85d6562b32aa04"
-        },
-        {
-          "title": "QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/1917c72bf8de33f6"
-        },
-        {
-          "title": "Bitcoin can outperform stocks and still make an investment portfolio worse",
-          "source": "CryptoSlate",
-          "url": "https://cryptoslate.com/bitcoin-can-outperform-stocks-and-still-make-an-investment-portfolio-worse/"
-        },
-        {
-          "title": "tradingmcp added to PyPI",
+          "title": "event-trading-system added to PyPI",
           "source": "Pypi.org",
-          "url": "https://pypi.org/project/tradingmcp/"
+          "url": "https://pypi.org/project/event-trading-system/"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 80.53,
-        "change_pct": -0.93,
-        "volume": 7485169,
-        "avg_volume": 6278708,
-        "volume_ratio": 1.19,
+        "price": 80.06,
+        "change_pct": -0.58,
+        "volume": 6427500,
+        "avg_volume": 6371795,
+        "volume_ratio": 1.01,
         "above_trend_ma": true,
-        "trend_ma": 79.58,
+        "trend_ma": 79.41,
         "trend_ma_days": 15,
         "candles": {
-          "open": 80.85,
-          "high": 81.03,
-          "low": 80.33,
-          "close": 80.53,
-          "prev_open": 80.88,
-          "prev_close": 81.29
+          "open": 80.02,
+          "high": 80.24,
+          "low": 79.89,
+          "close": 80.06,
+          "prev_open": 80.86,
+          "prev_close": 80.53
         }
       },
       "call": {
@@ -219,12 +204,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $80.53 is above its 15-day average ($79.58).",
+          "detail": "Price $80.06 is above its 15-day average ($79.41).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.19x the recent average -- roughly normal.",
+          "detail": "Volume is 1.01x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -238,21 +223,21 @@
     {
       "ticker": "AMZN",
       "price": {
-        "price": 254.52,
-        "change_pct": -1.65,
-        "volume": 35108066,
-        "avg_volume": 45617967,
-        "volume_ratio": 0.77,
+        "price": 255.26,
+        "change_pct": 0.29,
+        "volume": 30105600,
+        "avg_volume": 45960059,
+        "volume_ratio": 0.66,
         "above_trend_ma": false,
-        "trend_ma": 257.16,
+        "trend_ma": 256.4,
         "trend_ma_days": 15,
         "candles": {
-          "open": 255.74,
-          "high": 259.42,
-          "low": 252.33,
-          "close": 254.52,
-          "prev_open": 258.13,
-          "prev_close": 258.78
+          "open": 255.83,
+          "high": 257.85,
+          "low": 254.15,
+          "close": 255.26,
+          "prev_open": 255.93,
+          "prev_close": 254.52
         }
       },
       "call": {
@@ -271,7 +256,7 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "20 articles in the last 2 days.",
+          "detail": "17 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -281,12 +266,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $254.52 is below its 15-day average ($257.16).",
+          "detail": "Price $255.26 is below its 15-day average ($256.4).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.77x the recent average -- roughly normal.",
+          "detail": "Volume is 0.66x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -297,114 +282,93 @@
       ],
       "headlines": [
         {
-          "title": "Road to Bali 1952 1080p AMZN WEB-DL H264-BiOMA",
+          "title": "Christmas By The Book 2022 1080p AMZN WEB-DL H264-KHEZU",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/road-to-bali-1952-1080p-amzn-web-dl-h264-bioma/"
+          "url": "https://post.rlsbb.cc/christmas-by-the-book-2022-1080p-amzn-web-dl-h264-khezu/"
         },
         {
-          "title": "Why fears over quantum computing are tanking crypto token prices",
-          "source": "Yahoo Entertainment",
-          "url": "https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html"
-        },
-        {
-          "title": "Citi says Amazon's AWS could hit $1 trillion by 2032",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/4caa72cc8d75805e"
-        },
-        {
-          "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/9ebdedb7923dd486"
-        },
-        {
-          "title": "Unholy Night 2026 1080p AMZN WEB-DL H264-CHORTLE",
+          "title": "Rolling 2007 720p AMZN WEB-DL H264-playWEB",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/unholy-night-2026-1080p-amzn-web-dl-h264-chortle/"
+          "url": "https://post.rlsbb.cc/rolling-2007-720p-amzn-web-dl-h264-playweb/"
+        },
+        {
+          "title": "Nympha 2007 720p AMZN WEB-DL H264-playWEB",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/nympha-2007-720p-amzn-web-dl-h264-playweb/"
+        },
+        {
+          "title": "Resurrection County 2008 720p AMZN WEB-DL H264-playWEB",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/resurrection-county-2008-720p-amzn-web-dl-h264-playweb/"
+        },
+        {
+          "title": "Yamikin Dogs 4 AKA Stray Dogz 4 2016 1080p AMZN WEB-DL H264-NGP",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/yamikin-dogs-4-aka-stray-dogz-4-2016-1080p-amzn-web-dl-h264-ngp/"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 281.75,
-        "change_pct": -2.08,
-        "volume": 18469836,
-        "avg_volume": 23567907,
-        "volume_ratio": 0.78,
+        "price": 283.98,
+        "change_pct": 0.87,
+        "volume": 17746700,
+        "avg_volume": 24226621,
+        "volume_ratio": 0.73,
         "above_trend_ma": true,
-        "trend_ma": 280.77,
+        "trend_ma": 279.99,
         "trend_ma_days": 15,
         "candles": {
-          "open": 285.91,
-          "high": 290.54,
-          "low": 279.71,
-          "close": 281.75,
-          "prev_open": 286.81,
-          "prev_close": 287.74
+          "open": 286.35,
+          "high": 287.65,
+          "low": 283.1,
+          "close": 283.98,
+          "prev_open": 285.46,
+          "prev_close": 281.53
         }
       },
       "call": {
         "call": "hold",
         "positive_signals": 1,
-        "negative_signals": 2,
-        "total_signals": 6,
-        "displayed_call": "buy"
+        "negative_signals": 0,
+        "total_signals": 5,
+        "displayed_call": "hold"
       },
       "call_history": [
         "buy",
-        "buy",
+        "hold",
         "hold"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "3 articles in the last 2 days.",
+          "detail": "No recent articles found (check API key/quota, or ticker is quiet).",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "1 negative keyword hits vs 0 positive.",
-          "signal": "neg"
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $281.75 is above its 15-day average ($280.77).",
+          "detail": "Price $283.98 is above its 15-day average ($279.99).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.78x the recent average -- roughly normal.",
+          "detail": "Volume is 0.73x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
           "label": "Candlestick",
           "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
           "signal": "neutral"
-        },
-        {
-          "label": "Conflicting signals",
-          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
-          "signal": "neg"
         }
       ],
-      "headlines": [
-        {
-          "title": "Why fears over quantum computing are tanking crypto token prices",
-          "source": "Yahoo Entertainment",
-          "url": "https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html"
-        },
-        {
-          "title": "log-redaction added to PyPI",
-          "source": "Pypi.org",
-          "url": "https://pypi.org/project/log-redaction/"
-        },
-        {
-          "title": "Do enterprises need to have the latest AI models?",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/5f949ec6f740b0d5"
-        }
-      ]
+      "headlines": []
     }
   ],
   "paper_portfolio": {
