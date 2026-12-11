@@ -1,25 +1,113 @@
 {
-  "generated_at": "2026-12-10T03:27:42.541666+00:00",
+  "generated_at": "2026-12-11T06:02:06.023008+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 724.75,
-        "change_pct": 0.05,
-        "volume": 46348000,
-        "avg_volume": 51932528,
-        "volume_ratio": 0.89,
-        "above_trend_ma": true,
-        "trend_ma": 724.69,
+        "price": 703.5,
+        "change_pct": -2.93,
+        "volume": 69569000,
+        "avg_volume": 52348046,
+        "volume_ratio": 1.33,
+        "above_trend_ma": false,
+        "trend_ma": 722.91,
         "trend_ma_days": 15,
         "candles": {
-          "open": 722.22,
-          "high": 727.64,
-          "low": 714.55,
-          "close": 724.75,
-          "prev_open": 722.79,
-          "prev_close": 724.36
+          "open": 717.96,
+          "high": 725.58,
+          "low": 702.75,
+          "close": 703.5,
+          "prev_open": 722.22,
+          "prev_close": 724.75
+        }
+      },
+      "call": {
+        "call": "sell",
+        "positive_signals": 0,
+        "negative_signals": 2,
+        "total_signals": 5,
+        "displayed_call": "sell"
+      },
+      "call_history": [
+        "sell",
+        "hold",
+        "sell"
+      ],
+      "signal_changed_this_run": false,
+      "checklist": [
+        {
+          "label": "News catalyst",
+          "detail": "20 articles in the last 2 days.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Sentiment",
+          "detail": "6 negative keyword hits vs 1 positive.",
+          "signal": "neg"
+        },
+        {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $703.5 is below its 15-day average ($722.91).",
+          "signal": "neg"
+        },
+        {
+          "label": "Volume",
+          "detail": "Volume is 1.33x the recent average -- roughly normal.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        }
+      ],
+      "headlines": [
+        {
+          "title": "Microsoft\u2019s Cloud Infrastructure Linked to Israeli Surveillance of Palestinians Through Dutch Data Center, Report States",
+          "source": "Naturalnews.com",
+          "url": "https://www.naturalnews.com/2026-12-10-microsoft-cloud-infrastructure-linked-israeli-surveillance-palestinians.html"
+        },
+        {
+          "title": "Canada warns Pakistan on harassment of citizens after spy agency's red flag - India Today",
+          "source": "Google News",
+          "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc29NZGxOZ2VsOTF3c2VtTjBmQ2JScWV3OVYya3M1REhvNGx5ZnNNb29ENWxWUVYtYkMtZXlFbl9qQjhaOUdDLUdBMDhseDZxalB6LTJOTEJVcjlTMGw4LU5ENEJ5Mko0T3hVWTA0YnJZRmlBVXB1N3hrcTF6QW5KUWZXYTNGS3lESFpubEo1akstbnBxUFE1bDk5QzI5cUQxejVuOWpjQnFwRmhpdENjcEdMWldBdmxxU2FfR0ZJembSAcYBQVVfeXFMUGwxYUw0N3czZkZoY3FMVHBGcm5CVFNuR2F3NnZyeEtVSE5EVmxXNEtOWV9CaHhqdDZUWTRKYnpMNDY0bjV1QlRWMUNReWdjRU40aVQ2MVFQM0xPTU00QjJQOWRpUlZ0MVdSNXBIV0Y2T2dMdTlKdVFfNVcyR1AybG9YcFppU1pkQ3BpampobDk3Tjh1MzRqQXp1WlRtbWxmazZjMVFVbmo2WjY1R1FxYXlLbnBBaFVnS0RLTFZiRWxrbkVPWFJB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBdXX_qhVhFAsB5V97iSvO1Kwntcbtu0JKqyRR4_GydrL6OS68ylHDonRjO5wV_csEThee7vpday5B25SInjq9Jgiys0EH2"
+        },
+        {
+          "title": "Canada warns Pakistan on harassment of citizens after spy agency's red flag - India Today",
+          "source": "Google News",
+          "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc29NZGxOZ2VsOTF3c2VtTjBmQ2JScWV3OVYya3M1REhvNGx5ZnNNb29ENWxWUVYtYkMtZXlFbl9qQjhaOUdDLUdBMDhseDZxalB6LTJOTEJVcjlTMGw4LU5ENEJ5Mko0T3hVWTA0YnJZRmlBVXB1N3hrcTF6QW5KUWZXYTNGS3lESFpubEo1akstbnBxUFE1bDk5QzI5cUQxejVuOWpjQnFwRmhpdENjcEdMWldBdmxxU2FfR0ZJemY?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC1HjkyydSdhgk4S6X-pUIvLcTUN6_3-wKVhqWzg7C83QNf9tS1VF3sw2iB1NUVFMByxBLOTsnh-XWbrQUXyFYG6LR88V-a"
+        },
+        {
+          "title": "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!' - Reuters",
+          "source": "Google News",
+          "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMif0FVX3lxTE5HeW14ZkJ6MXRxc3JHVE1FdkVZN1YwWTRrYjlRelkxemFmOU1SUnRhX1RzS0M4aEVQNWRrdVVNNFhhTkZMTFlCWmhtWFR2bEdkMkNrajFuY2RYSXVTQWtCdnRfeDNPZXk5b241emQ1RUxxUEJHRm81akl0UTBYaG8?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAaTbImFLmORMP9poK_-ca_T-PHZkCkvyW7ODzluDOUjirJx9vh7RNzRPvQlJfpOdE02M_iJLySqE_9_QwP0JMWpN06NTbg"
+        },
+        {
+          "title": "US House passes ban on government officials buying stocks",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-house-passes-ban-government-officials-buying-stocks-6660316"
+        }
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "price": {
+        "price": 632.6,
+        "change_pct": -3.23,
+        "volume": 57969800,
+        "avg_volume": 51805330,
+        "volume_ratio": 1.12,
+        "above_trend_ma": false,
+        "trend_ma": 648.58,
+        "trend_ma_days": 15,
+        "candles": {
+          "open": 646.71,
+          "high": 657.43,
+          "low": 631.66,
+          "close": 632.6,
+          "prev_open": 646.68,
+          "prev_close": 653.69
         }
       },
       "call": {
@@ -27,33 +115,33 @@
         "positive_signals": 1,
         "negative_signals": 2,
         "total_signals": 6,
-        "displayed_call": "sell"
+        "displayed_call": "hold"
       },
       "call_history": [
-        "sell",
-        "sell",
+        "hold",
+        "buy",
         "hold"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "18 articles in the last 2 days.",
+          "detail": "4 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "1 negative keyword hits vs 0 positive.",
-          "signal": "neg"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $724.75 is above its 15-day average ($724.69).",
+          "detail": "2 positive keyword hits vs 0 negative.",
           "signal": "pos"
         },
         {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $632.6 is below its 15-day average ($648.58).",
+          "signal": "neg"
+        },
+        {
           "label": "Volume",
-          "detail": "Volume is 0.89x the recent average -- roughly normal.",
+          "detail": "Volume is 1.12x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -69,134 +157,51 @@
       ],
       "headlines": [
         {
-          "title": "Daily Nvidia revelations expose Jensen Huang\u2019s deep failure",
-          "source": "Economictimes.com",
-          "url": "https://m.economictimes.com/news/international/business/daily-nvidia-revelations-expose-jensen-huangs-deep-failure-nvidia-china-chip-smuggling-megaspeed-ai-chips-10-q/articleshow/136578875.cms"
-        },
-        {
-          "title": "Hunter Biden laptop update",
-          "source": "Lawyersgunsmoneyblog.com",
-          "url": "https://www.lawyersgunsmoneyblog.com/2026/12/hunter-biden-laptop-update-15"
-        },
-        {
-          "title": "Executive who worked with Megaspeed charged with diverting Nvidia tech to China - CBS News",
-          "source": "Slashdot.org",
-          "url": "https://slashdot.org/firehose.pl?op=view&id=187009950"
-        },
-        {
-          "title": "Trump's bizarre new Kennedy Center claim gets scoffed at by Jen Psaki: 'Defend that one!'",
-          "source": "Raw Story",
-          "url": "https://www.rawstory.com/jen-psaki-2678665570/"
-        },
-        {
-          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed - TechCrunch",
-          "source": "Slashdot.org",
-          "url": "https://slashdot.org/firehose.pl?op=view&id=187009726"
-        }
-      ]
-    },
-    {
-      "ticker": "QQQ",
-      "price": {
-        "price": 653.69,
-        "change_pct": 0.61,
-        "volume": 44451600,
-        "avg_volume": 51650442,
-        "volume_ratio": 0.86,
-        "above_trend_ma": true,
-        "trend_ma": 650.37,
-        "trend_ma_days": 15,
-        "candles": {
-          "open": 646.68,
-          "high": 655.39,
-          "low": 641.4,
-          "close": 653.69,
-          "prev_open": 646.23,
-          "prev_close": 649.73
-        }
-      },
-      "call": {
-        "call": "buy",
-        "positive_signals": 2,
-        "negative_signals": 0,
-        "total_signals": 5,
-        "displayed_call": "hold"
-      },
-      "call_history": [
-        "hold",
-        "hold",
-        "buy"
-      ],
-      "signal_changed_this_run": true,
-      "checklist": [
-        {
-          "label": "News catalyst",
-          "detail": "3 articles in the last 2 days.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Sentiment",
-          "detail": "2 positive keyword hits vs 0 negative.",
-          "signal": "pos"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $653.69 is above its 15-day average ($650.37).",
-          "signal": "pos"
-        },
-        {
-          "label": "Volume",
-          "detail": "Volume is 0.86x the recent average -- roughly normal.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Candlestick",
-          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
-          "signal": "neutral"
-        }
-      ],
-      "headlines": [
-        {
-          "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
-          "source": "newsBTC",
-          "url": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/"
-        },
-        {
-          "title": "QQQ At $644: Back In Weeks Or 14 Years?",
+          "title": "Trump Says Fed Is Out to Kill the Economy as It Hikes Interest Rates - Invesco QQQ Trust, Series 1 (NASDA",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/5b27839eb5347e74"
+          "url": "https://biztoc.com/x/178b50863ce304e9"
         },
         {
-          "title": "QQQ vs. SPY: Which ETF Could Turn $10,000 Into More by 2030?",
+          "title": "New Nasdaq-100 ETF CAGQ Promises Tax-Efficient Growth, But Risks Remain",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/01e258c4ccda4487"
+          "url": "https://biztoc.com/x/94a4914cd3cde175"
+        },
+        {
+          "title": "HTX Releases November Performance Report: New Users Rise Over 30% MoM as Tokenized Stocks Spot Trading Volume Tops 600 Million USDT in 22 Days",
+          "source": "Meditationaffinity.com",
+          "url": "https://meditationaffinity.com/health/htx-releases-november-performance-report-new-users-rise-over-30-mom-as-tokenized-stocks-spot-trading-volume-tops-600-million-usdt-in-22-days/"
+        },
+        {
+          "title": "Off-shell Higgs boson measurements: Yukawa couplings, self-coupling, compositeness, and width",
+          "source": "Aps.org",
+          "url": "https://link.aps.org/doi/10.1103/bpgj-ddf9"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 80.69,
-        "change_pct": 0.51,
-        "volume": 5487300,
-        "avg_volume": 6416323,
-        "volume_ratio": 0.86,
-        "above_trend_ma": true,
-        "trend_ma": 79.4,
+        "price": 78.13,
+        "change_pct": -3.17,
+        "volume": 7893800,
+        "avg_volume": 6450683,
+        "volume_ratio": 1.22,
+        "above_trend_ma": false,
+        "trend_ma": 79.33,
         "trend_ma_days": 15,
         "candles": {
-          "open": 80.27,
-          "high": 80.77,
-          "low": 79.61,
-          "close": 80.69,
-          "prev_open": 80.09,
-          "prev_close": 80.28
+          "open": 79.85,
+          "high": 80.08,
+          "low": 78.1,
+          "close": 78.13,
+          "prev_open": 80.27,
+          "prev_close": 80.69
         }
       },
       "call": {
         "call": "hold",
-        "positive_signals": 1,
-        "negative_signals": 0,
+        "positive_signals": 0,
+        "negative_signals": 1,
         "total_signals": 5,
         "displayed_call": "hold"
       },
@@ -219,12 +224,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $80.69 is above its 15-day average ($79.4).",
-          "signal": "pos"
+          "detail": "Price $78.13 is below its 15-day average ($79.33).",
+          "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.86x the recent average -- roughly normal.",
+          "detail": "Volume is 1.22x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -238,36 +243,36 @@
     {
       "ticker": "AMZN",
       "price": {
-        "price": 257.55,
-        "change_pct": -0.72,
-        "volume": 28674300,
-        "avg_volume": 45632952,
-        "volume_ratio": 0.63,
-        "above_trend_ma": true,
-        "trend_ma": 256.49,
+        "price": 249.89,
+        "change_pct": -2.97,
+        "volume": 35268900,
+        "avg_volume": 45393848,
+        "volume_ratio": 0.78,
+        "above_trend_ma": false,
+        "trend_ma": 255.3,
         "trend_ma_days": 15,
         "candles": {
-          "open": 259.67,
-          "high": 260.8,
-          "low": 254.09,
-          "close": 257.55,
-          "prev_open": 256.85,
-          "prev_close": 259.43
+          "open": 254.77,
+          "high": 258.53,
+          "low": 249.19,
+          "close": 249.89,
+          "prev_open": 259.67,
+          "prev_close": 257.55
         }
       },
       "call": {
-        "call": "buy",
-        "positive_signals": 2,
-        "negative_signals": 0,
+        "call": "sell",
+        "positive_signals": 0,
+        "negative_signals": 2,
         "total_signals": 5,
         "displayed_call": "buy"
       },
       "call_history": [
-        "hold",
         "buy",
-        "buy"
+        "buy",
+        "sell"
       ],
-      "signal_changed_this_run": false,
+      "signal_changed_this_run": true,
       "checklist": [
         {
           "label": "News catalyst",
@@ -276,17 +281,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "4 positive keyword hits vs 0 negative.",
-          "signal": "pos"
+          "detail": "3 negative keyword hits vs 0 positive.",
+          "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $257.55 is above its 15-day average ($256.49).",
-          "signal": "pos"
+          "detail": "Price $249.89 is below its 15-day average ($255.3).",
+          "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.63x the recent average -- roughly normal.",
+          "detail": "Volume is 0.78x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -297,57 +302,57 @@
       ],
       "headlines": [
         {
-          "title": "The Advent Calendar S01E08 1080p AMZN WEB-DL H264-Kitsune",
+          "title": "Disturbed 2026 1080p AMZN WEB-DL H264-BobDobbs",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-advent-calendar-s01e08-1080p-amzn-web-dl-h264-kitsune/"
+          "url": "https://post.rlsbb.cc/disturbed-2026-1080p-amzn-web-dl-h264-bobdobbs/"
         },
         {
-          "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
-          "source": "Amazon.com",
-          "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+          "title": "The Iron Door 2026 1080p AMZN WEB-DL H264-BobDobbs",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/the-iron-door-2026-1080p-amzn-web-dl-h264-bobdobbs/"
         },
         {
-          "title": "Illusion 2004 1080p AMZN WEB-DL H264-IMPULSE",
+          "title": "Death Before Dawn 2026 1080p AMZN WEB-DL H264-BobDobbs",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/illusion-2004-1080p-amzn-web-dl-h264-impulse/"
+          "url": "https://post.rlsbb.cc/death-before-dawn-2026-1080p-amzn-web-dl-h264-bobdobbs/"
         },
         {
-          "title": "The Substitute S01E06 1080p AMZN WEB-DL H264-N4B1L",
+          "title": "Dead Giveaway 2025 1080p AMZN WEB-DL H264-BobDobbs",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-substitute-s01e06-1080p-amzn-web-dl-h264-n4b1l/"
+          "url": "https://post.rlsbb.cc/dead-giveaway-2025-1080p-amzn-web-dl-h264-bobdobbs/"
         },
         {
-          "title": "The Substitute S01E05 1080p AMZN WEB-DL H264-N4B1L",
+          "title": "Sketch 2026 1080p AMZN-WEB-DL H264-BobDobbs",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-substitute-s01e05-1080p-amzn-web-dl-h264-n4b1l/"
+          "url": "https://post.rlsbb.cc/sketch-2026-1080p-amzn-web-dl-h264-bobdobbs/"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 278.59,
-        "change_pct": -0.52,
-        "volume": 19807100,
-        "avg_volume": 24544485,
-        "volume_ratio": 0.81,
+        "price": 268.34,
+        "change_pct": -3.68,
+        "volume": 24427100,
+        "avg_volume": 24544234,
+        "volume_ratio": 1.0,
         "above_trend_ma": false,
-        "trend_ma": 280.01,
+        "trend_ma": 279.3,
         "trend_ma_days": 15,
         "candles": {
-          "open": 280.04,
-          "high": 280.96,
-          "low": 274.45,
-          "close": 278.59,
-          "prev_open": 286.39,
-          "prev_close": 280.06
+          "open": 275.5,
+          "high": 278.45,
+          "low": 267.1,
+          "close": 268.34,
+          "prev_open": 280.04,
+          "prev_close": 278.59
         }
       },
       "call": {
         "call": "hold",
-        "positive_signals": 1,
-        "negative_signals": 2,
-        "total_signals": 6,
+        "positive_signals": 0,
+        "negative_signals": 1,
+        "total_signals": 5,
         "displayed_call": "hold"
       },
       "call_history": [
@@ -359,55 +364,45 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "4 articles in the last 2 days.",
+          "detail": "3 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "1 positive keyword hits vs 0 negative.",
-          "signal": "pos"
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $278.59 is below its 15-day average ($280.01).",
+          "detail": "Price $268.34 is below its 15-day average ($279.3).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.81x the recent average -- roughly normal.",
+          "detail": "Volume is 1.0x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
           "label": "Candlestick",
           "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
           "signal": "neutral"
-        },
-        {
-          "label": "Conflicting signals",
-          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
-          "signal": "neg"
         }
       ],
       "headlines": [
         {
-          "title": "Trump's stocks are up in 2026 \u2014 but crypto and Truth Social cost him $3 billion",
+          "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/fe828194b7c68456"
+        },
+        {
+          "title": "Big Tech's AI spending boom carries a lesson from the dot-com crash",
           "source": "Yahoo Entertainment",
-          "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_e6550281-42f7-424a-87f7-7f91d327b209"
+          "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html"
         },
         {
-          "title": "Prediction: This Growth Stock Could Have More Upside Than Investors Expect",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/4cfc69fec71b8b5d"
-        },
-        {
-          "title": "Americans are increasingly getting their news from AI chatbots",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/71f147ab3f59d249"
-        },
-        {
-          "title": "Discolology: Bj\u00f6rk I",
-          "source": "Freethoughtblogs.com",
-          "url": "https://freethoughtblogs.com/gas/2026/12/08/discolology-bjork-i/"
+          "title": "gevanni added to PyPI",
+          "source": "Pypi.org",
+          "url": "https://pypi.org/project/gevanni/"
         }
       ]
     }
