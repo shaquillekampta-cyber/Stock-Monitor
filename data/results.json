@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-11T06:02:06.023008+00:00",
+  "generated_at": "2026-12-12T06:00:38.219770+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 703.5,
-        "change_pct": -2.93,
-        "volume": 69569000,
-        "avg_volume": 52348046,
-        "volume_ratio": 1.33,
+        "price": 705.29,
+        "change_pct": 0.25,
+        "volume": 61104900,
+        "avg_volume": 52553259,
+        "volume_ratio": 1.16,
         "above_trend_ma": false,
-        "trend_ma": 722.91,
+        "trend_ma": 722.2,
         "trend_ma_days": 15,
         "candles": {
-          "open": 717.96,
-          "high": 725.58,
-          "low": 702.75,
-          "close": 703.5,
-          "prev_open": 722.22,
-          "prev_close": 724.75
+          "open": 702.84,
+          "high": 711.43,
+          "low": 701.79,
+          "close": 705.29,
+          "prev_open": 717.96,
+          "prev_close": 703.5
         }
       },
       "call": {
@@ -30,8 +30,8 @@
         "displayed_call": "sell"
       },
       "call_history": [
-        "sell",
         "hold",
+        "sell",
         "sell"
       ],
       "signal_changed_this_run": false,
@@ -43,17 +43,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "6 negative keyword hits vs 1 positive.",
+          "detail": "4 negative keyword hits vs 0 positive.",
           "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $703.5 is below its 15-day average ($722.91).",
+          "detail": "Price $705.29 is below its 15-day average ($722.2).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.33x the recent average -- roughly normal.",
+          "detail": "Volume is 1.16x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -64,50 +64,50 @@
       ],
       "headlines": [
         {
-          "title": "Microsoft\u2019s Cloud Infrastructure Linked to Israeli Surveillance of Palestinians Through Dutch Data Center, Report States",
+          "title": "CIA Reportedly Sharing Classified Intelligence With Leading AI Companies in Effort to Counter China",
           "source": "Naturalnews.com",
-          "url": "https://www.naturalnews.com/2026-12-10-microsoft-cloud-infrastructure-linked-israeli-surveillance-palestinians.html"
+          "url": "https://www.naturalnews.com/2026-12-11-cia-reportedly-sharing-classified-intelligence-ai-companies.html"
         },
         {
-          "title": "Canada warns Pakistan on harassment of citizens after spy agency's red flag - India Today",
-          "source": "Google News",
-          "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc29NZGxOZ2VsOTF3c2VtTjBmQ2JScWV3OVYya3M1REhvNGx5ZnNNb29ENWxWUVYtYkMtZXlFbl9qQjhaOUdDLUdBMDhseDZxalB6LTJOTEJVcjlTMGw4LU5ENEJ5Mko0T3hVWTA0YnJZRmlBVXB1N3hrcTF6QW5KUWZXYTNGS3lESFpubEo1akstbnBxUFE1bDk5QzI5cUQxejVuOWpjQnFwRmhpdENjcEdMWldBdmxxU2FfR0ZJembSAcYBQVVfeXFMUGwxYUw0N3czZkZoY3FMVHBGcm5CVFNuR2F3NnZyeEtVSE5EVmxXNEtOWV9CaHhqdDZUWTRKYnpMNDY0bjV1QlRWMUNReWdjRU40aVQ2MVFQM0xPTU00QjJQOWRpUlZ0MVdSNXBIV0Y2T2dMdTlKdVFfNVcyR1AybG9YcFppU1pkQ3BpampobDk3Tjh1MzRqQXp1WlRtbWxmazZjMVFVbmo2WjY1R1FxYXlLbnBBaFVnS0RLTFZiRWxrbkVPWFJB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBdXX_qhVhFAsB5V97iSvO1Kwntcbtu0JKqyRR4_GydrL6OS68ylHDonRjO5wV_csEThee7vpday5B25SInjq9Jgiys0EH2"
+          "title": "School recognition scam: Madras HC grants conditional bail to former DMK minister",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/chennai/school-recognition-scam-madras-hc-grants-conditional-bail-to-former-dmk-minister/articleshow/136644284.cms"
         },
         {
-          "title": "Canada warns Pakistan on harassment of citizens after spy agency's red flag - India Today",
-          "source": "Google News",
-          "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc29NZGxOZ2VsOTF3c2VtTjBmQ2JScWV3OVYya3M1REhvNGx5ZnNNb29ENWxWUVYtYkMtZXlFbl9qQjhaOUdDLUdBMDhseDZxalB6LTJOTEJVcjlTMGw4LU5ENEJ5Mko0T3hVWTA0YnJZRmlBVXB1N3hrcTF6QW5KUWZXYTNGS3lESFpubEo1akstbnBxUFE1bDk5QzI5cUQxejVuOWpjQnFwRmhpdENjcEdMWldBdmxxU2FfR0ZJemY?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC1HjkyydSdhgk4S6X-pUIvLcTUN6_3-wKVhqWzg7C83QNf9tS1VF3sw2iB1NUVFMByxBLOTsnh-XWbrQUXyFYG6LR88V-a"
+          "title": "Gurgaon farmer loses three milch animals to a snapped power wire, wiping out 30 litres of daily milk supply; six years later, consumer commission holds UHBVN liable and orders Rs 2.5 lakh compensation with 9% interest",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/gurgaon/gurgaon-farmer-loses-three-milch-animals-to-a-snapped-power-wire-wiping-out-30-litres-of-daily-milk-supply-six-years-later-consumer-commission-holds-uhbvn-liable-and-orders-rs-2-5-lakh-compensation-with-9-interest/articleshow/136644048.cms"
         },
         {
-          "title": "Morning Bid - Nvidia to Jensen Huang: 'Bah, humbug!' - Reuters",
-          "source": "Google News",
-          "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMif0FVX3lxTE5HeW14ZkJ6MXRxc3JHVE1FdkVZN1YwWTRrYjlRelkxemFmOU1SUnRhX1RzS0M4aEVQNWRrdVVNNFhhTkZMTFlCWmhtWFR2bEdkMkNrajFuY2RYSXVTQWtCdnRfeDNPZXk5b241emQ1RUxxUEJHRm81akl0UTBYaG8?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAaTbImFLmORMP9poK_-ca_T-PHZkCkvyW7ODzluDOUjirJx9vh7RNzRPvQlJfpOdE02M_iJLySqE_9_QwP0JMWpN06NTbg"
+          "title": "6 killed, 2 injured after SUV crashes into bridge after tyre burst in Madhya Pradesh",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/indore/6-killed-2-injured-after-suv-crashes-into-bridge-after-tyre-burst-in-madhya-pradesh/articleshow/136643971.cms"
         },
         {
-          "title": "US House passes ban on government officials buying stocks",
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/us-house-passes-ban-government-officials-buying-stocks-6660316"
+          "title": "Weather tomorrow: IMD warns of dense fog across Delhi-NCR, north India; cold day conditions in hills",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/weather-tomorrow-imd-warns-of-dense-fog-across-delhi-ncr-north-india-cold-day-conditions-in-hills/articleshow/136643522.cms"
         }
       ]
     },
     {
       "ticker": "QQQ",
       "price": {
-        "price": 632.6,
-        "change_pct": -3.23,
-        "volume": 57969800,
-        "avg_volume": 51805330,
-        "volume_ratio": 1.12,
+        "price": 640.57,
+        "change_pct": 1.26,
+        "volume": 54839500,
+        "avg_volume": 51891643,
+        "volume_ratio": 1.06,
         "above_trend_ma": false,
-        "trend_ma": 648.58,
+        "trend_ma": 648.28,
         "trend_ma_days": 15,
         "candles": {
-          "open": 646.71,
-          "high": 657.43,
-          "low": 631.66,
-          "close": 632.6,
-          "prev_open": 646.68,
-          "prev_close": 653.69
+          "open": 633.65,
+          "high": 645.28,
+          "low": 631.68,
+          "close": 640.57,
+          "prev_open": 646.71,
+          "prev_close": 632.6
         }
       },
       "call": {
@@ -118,8 +118,8 @@
         "displayed_call": "hold"
       },
       "call_history": [
-        "hold",
         "buy",
+        "hold",
         "hold"
       ],
       "signal_changed_this_run": false,
@@ -131,17 +131,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "2 positive keyword hits vs 0 negative.",
+          "detail": "1 positive keyword hits vs 0 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $632.6 is below its 15-day average ($648.58).",
+          "detail": "Price $640.57 is below its 15-day average ($648.28).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.12x the recent average -- roughly normal.",
+          "detail": "Volume is 1.06x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -157,45 +157,45 @@
       ],
       "headlines": [
         {
+          "title": "Jim Cramer Says Aggression Will Crush Investors After Fed Rate Hike - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/d1c847088302e105"
+        },
+        {
+          "title": "If You'd Invested $10,000 in QQQ 10 Years Ago, Here's How Much You'd Have Today",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/2521edb7635df1b2"
+        },
+        {
+          "title": "Nasdaq 100 Melts Down as Wall of Worry Builds \u2014 Only These 6 Stocks Are Green",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/a15bb4bcfba7c21a"
+        },
+        {
           "title": "Trump Says Fed Is Out to Kill the Economy as It Hikes Interest Rates - Invesco QQQ Trust, Series 1 (NASDA",
           "source": "Biztoc.com",
           "url": "https://biztoc.com/x/178b50863ce304e9"
-        },
-        {
-          "title": "New Nasdaq-100 ETF CAGQ Promises Tax-Efficient Growth, But Risks Remain",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/94a4914cd3cde175"
-        },
-        {
-          "title": "HTX Releases November Performance Report: New Users Rise Over 30% MoM as Tokenized Stocks Spot Trading Volume Tops 600 Million USDT in 22 Days",
-          "source": "Meditationaffinity.com",
-          "url": "https://meditationaffinity.com/health/htx-releases-november-performance-report-new-users-rise-over-30-mom-as-tokenized-stocks-spot-trading-volume-tops-600-million-usdt-in-22-days/"
-        },
-        {
-          "title": "Off-shell Higgs boson measurements: Yukawa couplings, self-coupling, compositeness, and width",
-          "source": "Aps.org",
-          "url": "https://link.aps.org/doi/10.1103/bpgj-ddf9"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 78.13,
-        "change_pct": -3.17,
-        "volume": 7893800,
-        "avg_volume": 6450683,
-        "volume_ratio": 1.22,
+        "price": 78.26,
+        "change_pct": 0.17,
+        "volume": 8533000,
+        "avg_volume": 6498009,
+        "volume_ratio": 1.31,
         "above_trend_ma": false,
-        "trend_ma": 79.33,
+        "trend_ma": 79.35,
         "trend_ma_days": 15,
         "candles": {
-          "open": 79.85,
-          "high": 80.08,
-          "low": 78.1,
-          "close": 78.13,
-          "prev_open": 80.27,
-          "prev_close": 80.69
+          "open": 78.04,
+          "high": 78.57,
+          "low": 77.8,
+          "close": 78.26,
+          "prev_open": 79.85,
+          "prev_close": 78.13
         }
       },
       "call": {
@@ -224,12 +224,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $78.13 is below its 15-day average ($79.33).",
+          "detail": "Price $78.26 is below its 15-day average ($79.35).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.22x the recent average -- roughly normal.",
+          "detail": "Volume is 1.31x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -243,21 +243,21 @@
     {
       "ticker": "AMZN",
       "price": {
-        "price": 249.89,
-        "change_pct": -2.97,
-        "volume": 35268900,
-        "avg_volume": 45393848,
-        "volume_ratio": 0.78,
+        "price": 252.39,
+        "change_pct": 1.0,
+        "volume": 36189700,
+        "avg_volume": 45188520,
+        "volume_ratio": 0.8,
         "above_trend_ma": false,
-        "trend_ma": 255.3,
+        "trend_ma": 254.97,
         "trend_ma_days": 15,
         "candles": {
-          "open": 254.77,
-          "high": 258.53,
-          "low": 249.19,
-          "close": 249.89,
-          "prev_open": 259.67,
-          "prev_close": 257.55
+          "open": 251.09,
+          "high": 255.9,
+          "low": 250.6,
+          "close": 252.39,
+          "prev_open": 254.77,
+          "prev_close": 249.89
         }
       },
       "call": {
@@ -265,14 +265,14 @@
         "positive_signals": 0,
         "negative_signals": 2,
         "total_signals": 5,
-        "displayed_call": "buy"
+        "displayed_call": "sell"
       },
       "call_history": [
         "buy",
-        "buy",
+        "sell",
         "sell"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
@@ -281,17 +281,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "3 negative keyword hits vs 0 positive.",
+          "detail": "2 negative keyword hits vs 0 positive.",
           "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $249.89 is below its 15-day average ($255.3).",
+          "detail": "Price $252.39 is below its 15-day average ($254.97).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.78x the recent average -- roughly normal.",
+          "detail": "Volume is 0.8x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -302,50 +302,50 @@
       ],
       "headlines": [
         {
-          "title": "Disturbed 2026 1080p AMZN WEB-DL H264-BobDobbs",
+          "title": "I Kill The Bear S01E06 1080p AMZN WEB-DL H264-RAWR",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/disturbed-2026-1080p-amzn-web-dl-h264-bobdobbs/"
+          "url": "https://post.rlsbb.cc/i-kill-the-bear-s01e06-1080p-amzn-web-dl-h264-rawr/"
         },
         {
-          "title": "The Iron Door 2026 1080p AMZN WEB-DL H264-BobDobbs",
+          "title": "Red Snow 2026 720p AMZN WEB-DL H264-CHORTLE",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-iron-door-2026-1080p-amzn-web-dl-h264-bobdobbs/"
+          "url": "https://post.rlsbb.cc/red-snow-2026-720p-amzn-web-dl-h264-chortle/"
         },
         {
-          "title": "Death Before Dawn 2026 1080p AMZN WEB-DL H264-BobDobbs",
+          "title": "Alice 2026 S01E06 1080p AMZN WEB-DL H264-playWEB",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/death-before-dawn-2026-1080p-amzn-web-dl-h264-bobdobbs/"
+          "url": "https://post.rlsbb.cc/alice-2026-s01e06-1080p-amzn-web-dl-h264-playweb/"
         },
         {
-          "title": "Dead Giveaway 2025 1080p AMZN WEB-DL H264-BobDobbs",
+          "title": "Alice 2026 S01E05 1080p AMZN WEB-DL H264-playWEB",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/dead-giveaway-2025-1080p-amzn-web-dl-h264-bobdobbs/"
+          "url": "https://post.rlsbb.cc/alice-2026-s01e05-1080p-amzn-web-dl-h264-playweb/"
         },
         {
-          "title": "Sketch 2026 1080p AMZN-WEB-DL H264-BobDobbs",
+          "title": "Alice 2026 S01E04 1080p AMZN WEB-DL H264-playWEB",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/sketch-2026-1080p-amzn-web-dl-h264-bobdobbs/"
+          "url": "https://post.rlsbb.cc/alice-2026-s01e04-1080p-amzn-web-dl-h264-playweb/"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 268.34,
-        "change_pct": -3.68,
-        "volume": 24427100,
-        "avg_volume": 24544234,
-        "volume_ratio": 1.0,
+        "price": 264.8,
+        "change_pct": -1.32,
+        "volume": 29632700,
+        "avg_volume": 24664236,
+        "volume_ratio": 1.2,
         "above_trend_ma": false,
-        "trend_ma": 279.3,
+        "trend_ma": 278.9,
         "trend_ma_days": 15,
         "candles": {
-          "open": 275.5,
-          "high": 278.45,
-          "low": 267.1,
-          "close": 268.34,
-          "prev_open": 280.04,
-          "prev_close": 278.59
+          "open": 262.97,
+          "high": 266.09,
+          "low": 259.08,
+          "close": 264.8,
+          "prev_open": 275.5,
+          "prev_close": 268.34
         }
       },
       "call": {
@@ -364,7 +364,7 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "3 articles in the last 2 days.",
+          "detail": "1 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -374,12 +374,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $268.34 is below its 15-day average ($279.3).",
+          "detail": "Price $264.8 is below its 15-day average ($278.9).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.0x the recent average -- roughly normal.",
+          "detail": "Volume is 1.2x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -390,19 +390,9 @@
       ],
       "headlines": [
         {
-          "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/fe828194b7c68456"
-        },
-        {
-          "title": "Big Tech's AI spending boom carries a lesson from the dot-com crash",
-          "source": "Yahoo Entertainment",
-          "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html"
-        },
-        {
-          "title": "gevanni added to PyPI",
+          "title": "llm-rosetta-gateway added to PyPI",
           "source": "Pypi.org",
-          "url": "https://pypi.org/project/gevanni/"
+          "url": "https://pypi.org/project/llm-rosetta-gateway/"
         }
       ]
     }
