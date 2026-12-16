@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-15T10:14:26.215754+00:00",
+  "generated_at": "2026-12-16T06:03:06.716141+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 697.43,
-        "change_pct": -1.11,
-        "volume": 51128800,
-        "avg_volume": 53888280,
-        "volume_ratio": 0.95,
+        "price": NaN,
+        "change_pct": NaN,
+        "volume": 74816897,
+        "avg_volume": 54655283,
+        "volume_ratio": 1.37,
         "above_trend_ma": false,
-        "trend_ma": 722.71,
+        "trend_ma": 722.74,
         "trend_ma_days": 15,
         "candles": {
-          "open": 707.55,
-          "high": 711.64,
-          "low": 697.33,
-          "close": 697.43,
-          "prev_open": 702.84,
-          "prev_close": 705.29
+          "open": NaN,
+          "high": NaN,
+          "low": NaN,
+          "close": NaN,
+          "prev_open": 707.55,
+          "prev_close": 697.43
         }
       },
       "call": {
         "call": "sell",
         "positive_signals": 0,
-        "negative_signals": 3,
+        "negative_signals": 2,
         "total_signals": 5,
         "displayed_call": "sell"
       },
@@ -38,91 +38,91 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "19 articles in the last 2 days.",
+          "detail": "20 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "3 negative keyword hits vs 1 positive.",
+          "detail": "2 negative keyword hits vs 1 positive.",
           "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $697.43 is below its 15-day average ($722.71).",
+          "detail": "Price $nan is below its 15-day average ($722.74).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.95x the recent average -- roughly normal.",
+          "detail": "Volume is 1.37x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
-          "label": "Candlestick: bearish engulfing",
-          "detail": "Today's decline fully engulfs yesterday's gain -- a common bearish reversal signal.",
-          "signal": "neg"
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
         }
       ],
       "headlines": [
         {
-          "title": "Arvind Kejriwal, Bhagwant Mann inaugurate renovated Kali Devi temple in Patiala",
-          "source": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/city/chandigarh/arvind-kejriwal-bhagwant-mann-inaugurate-renovated-kali-devi-temple-in-patiala/articleshow/136721382.cms"
+          "title": "Nineteenth Century Courtship: The Reign of Romance",
+          "source": "Hhhistory.com",
+          "url": "https://www.hhhistory.com/2026/12/nineteenth-century-courtship-reign-of.html"
         },
         {
-          "title": "Delhi lane turns into a maze of exposed water pipes, leaving residents of Arya Pura struggling to walk safely",
-          "source": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-lane-turns-into-a-maze-of-exposed-water-pipes-leaving-residents-of-arya-pura-struggling-to-walk-safely/articleshow/136723030.cms"
+          "title": "Racing the holiday clock: Trump fights to save surveillance tool he once blasted",
+          "source": "Naturalnews.com",
+          "url": "https://www.naturalnews.com/2026-12-15-trump-fights-to-save-surveillance-tool.html"
         },
         {
-          "title": "Maya Jama works up a sweat in a swimsuit and heels as she poses for sizzling shoot",
-          "source": "Dailymail.com",
-          "url": "https://www.dailymail.com/tvshowbiz/article-16367637/Maya-Jama-works-sweat-swimsuit-heels-poses-sizzling-shoot.html"
+          "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html"
         },
         {
-          "title": "Hyderabad insurer rejects couple's Rs 74,284 medical claims citing hidden thyroid, BP and diabetes conditions; consumer commission finds no link to emergencies, orders Rs 74,284 payout with 9% interest and Rs 15,000 compensation",
-          "source": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/city/hyderabad/hyderabad-insurer-rejects-couples-rs-74284-medical-claims-citing-hidden-thyroid-bp-and-diabetes-conditions-consumer-commission-finds-no-link-to-emergencies-orders-rs-74284-payout-with-9-interest-and-rs-15000-compensation/articleshow/136717000.cms"
+          "title": "Why does Jessica Drew ride a motorcycle?",
+          "source": "Lifesciencesworld.com",
+          "url": "https://www.lifesciencesworld.com/why-does-jessica-drew-ride-a-motorcycle/"
         },
         {
-          "title": "From magic mushrooms to meth: Kodaikanal's drug trade diversifies as police raids on 30 lodges and resorts lead to 13 arrests and the seizure of ganja, cannabis oil and LSD across four hill villages",
-          "source": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/city/madurai/from-magic-mushrooms-to-meth-kodaikanals-drug-trade-diversifies-as-police-raids-on-30-lodges-and-resorts-lead-to-13-arrests-and-the-seizure-of-ganja-cannabis-oil-and-lsd-across-four-hill-villages/articleshow/136722420.cms"
+          "title": "CROSS YOUR ENTHUSIASM (22)",
+          "source": "Hilobrow.com",
+          "url": "https://www.hilobrow.com/2026/12/15/cross-enthusiasm-22/"
         }
       ]
     },
     {
       "ticker": "QQQ",
       "price": {
-        "price": 631.8,
-        "change_pct": -1.37,
-        "volume": 38231400,
-        "avg_volume": 52745473,
-        "volume_ratio": 0.72,
+        "price": NaN,
+        "change_pct": NaN,
+        "volume": 41433752,
+        "avg_volume": 52562772,
+        "volume_ratio": 0.79,
         "above_trend_ma": false,
-        "trend_ma": 649.84,
+        "trend_ma": 649.75,
         "trend_ma_days": 15,
         "candles": {
-          "open": 641.58,
-          "high": 650.16,
-          "low": 631.74,
-          "close": 631.8,
-          "prev_open": 633.65,
-          "prev_close": 640.57
+          "open": NaN,
+          "high": NaN,
+          "low": NaN,
+          "close": NaN,
+          "prev_open": 641.58,
+          "prev_close": 631.8
         }
       },
       "call": {
-        "call": "sell",
-        "positive_signals": 0,
-        "negative_signals": 3,
-        "total_signals": 5,
+        "call": "hold",
+        "positive_signals": 1,
+        "negative_signals": 2,
+        "total_signals": 6,
         "displayed_call": "hold"
       },
       "call_history": [
         "hold",
-        "hold",
-        "sell"
+        "sell",
+        "hold"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
@@ -131,61 +131,66 @@
         },
         {
           "label": "Sentiment",
-          "detail": "1 negative keyword hits vs 0 positive.",
-          "signal": "neg"
+          "detail": "1 positive keyword hits vs 0 negative.",
+          "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $631.8 is below its 15-day average ($649.84).",
+          "detail": "Price $nan is below its 15-day average ($649.75).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.72x the recent average -- roughly normal.",
+          "detail": "Volume is 0.79x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
-          "label": "Candlestick: bearish engulfing",
-          "detail": "Today's decline fully engulfs yesterday's gain -- a common bearish reversal signal.",
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Conflicting signals",
+          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
           "signal": "neg"
         }
       ],
       "headlines": [
         {
-          "title": "Anthropic\u5c07\u7d0d\u5165\u90a3\u65af\u9054\u514b100\uff01QQQ\u80fd\u8ffd\u55ce\uff1f",
-          "source": "Yahoo Entertainment",
-          "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_5d49ef99-1208-45a6-8ba6-14a9d8a7c8df"
+          "title": "Dow Drops 494 Points After Early Gains Evaporate",
+          "source": "Newser",
+          "url": "https://www.newser.com/story/401652/dow-drops-494-points-after-early-gains-evaporate.html"
         },
         {
-          "title": "CoreWeave's Nasdaq-100 exit, $65 billion market value wipeout: What's going wrong at the AI cloud firm?",
-          "source": "Livemint",
-          "url": "https://www.livemint.com/companies/news/coreweaves-nasdaq-100-exit-65-billion-market-value-wipeout-whats-going-wrong-at-the-ai-cloud-firm-11797127318407.html"
+          "title": "Oracle Earnings: Will ORCL Stock Pop Or Drop? The Probabilities",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/3735dd0672c97d7d"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 77.42,
-        "change_pct": -1.07,
-        "volume": 6618200,
-        "avg_volume": 6627802,
-        "volume_ratio": 1.0,
+        "price": NaN,
+        "change_pct": NaN,
+        "volume": 10206525,
+        "avg_volume": 6680512,
+        "volume_ratio": 1.53,
         "above_trend_ma": false,
-        "trend_ma": 79.49,
+        "trend_ma": 79.57,
         "trend_ma_days": 15,
         "candles": {
-          "open": 78.18,
-          "high": 78.42,
-          "low": 77.4,
-          "close": 77.42,
-          "prev_open": 78.04,
-          "prev_close": 78.26
+          "open": NaN,
+          "high": NaN,
+          "low": NaN,
+          "close": NaN,
+          "prev_open": 78.18,
+          "prev_close": 77.42
         }
       },
       "call": {
         "call": "hold",
-        "positive_signals": 0,
+        "positive_signals": 1,
         "negative_signals": 1,
         "total_signals": 5,
         "displayed_call": "hold"
@@ -209,13 +214,13 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $77.42 is below its 15-day average ($79.49).",
+          "detail": "Price $nan is below its 15-day average ($79.57).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.0x the recent average -- roughly normal.",
-          "signal": "neutral"
+          "detail": "Volume is 1.53x the recent average -- unusually high, news is likely being acted on.",
+          "signal": "pos"
         },
         {
           "label": "Candlestick",
@@ -228,21 +233,21 @@
     {
       "ticker": "AMZN",
       "price": {
-        "price": 253.28,
-        "change_pct": 0.35,
-        "volume": 38298400,
-        "avg_volume": 46188916,
-        "volume_ratio": 0.83,
+        "price": NaN,
+        "change_pct": NaN,
+        "volume": 37150929,
+        "avg_volume": 46252826,
+        "volume_ratio": 0.8,
         "above_trend_ma": false,
         "trend_ma": 255.4,
         "trend_ma_days": 15,
         "candles": {
-          "open": 253.02,
-          "high": 256.49,
-          "low": 250.69,
-          "close": 253.28,
-          "prev_open": 251.09,
-          "prev_close": 252.39
+          "open": NaN,
+          "high": NaN,
+          "low": NaN,
+          "close": NaN,
+          "prev_open": 253.02,
+          "prev_close": 253.28
         }
       },
       "call": {
@@ -261,22 +266,22 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "19 articles in the last 2 days.",
+          "detail": "20 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "1 negative keyword hits vs 0 positive.",
+          "detail": "4 negative keyword hits vs 2 positive.",
           "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $253.28 is below its 15-day average ($255.4).",
+          "detail": "Price $nan is below its 15-day average ($255.4).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.83x the recent average -- roughly normal.",
+          "detail": "Volume is 0.8x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -287,57 +292,57 @@
       ],
       "headlines": [
         {
-          "title": "Derek Vs Derek 2026 1080p AMZN WEB-DL H264-cinepth",
+          "title": "Hershey 2026 720p AMZN WEB-DL H264-GTM",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/derek-vs-derek-2026-1080p-amzn-web-dl-h264-cinepth/"
+          "url": "https://post.rlsbb.cc/hershey-2026-720p-amzn-web-dl-h264-gtm/"
         },
         {
-          "title": "The Act 2020 1080p AMZN WEB-DL H264-DST",
+          "title": "Aar Paar 1985 1080p AMZN WEB-DL H264-KHN",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-act-2020-1080p-amzn-web-dl-h264-dst/"
+          "url": "https://post.rlsbb.cc/aar-paar-1985-1080p-amzn-web-dl-h264-khn/"
         },
         {
-          "title": "Tournament of Champions All-Star Christmas S02E06 1080p AMZN WEB-DL H264-RAWR",
+          "title": "You Cant Leave 2026 1080p AMZN WEB-DL H264-N4B1L",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/tournament-of-champions-all-star-christmas-s02e06-1080p-amzn-web-dl-h264-rawr/"
+          "url": "https://post.rlsbb.cc/you-cant-leave-2026-1080p-amzn-web-dl-h264-n4b1l/"
         },
         {
-          "title": "The Enforcer 1951 1080p AMZN WEB-DL H264-BiOMA",
+          "title": "The Only Living Pickpocket In New York 2026 1080p AMZN WEB-DL H264-playWEB",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-enforcer-1951-1080p-amzn-web-dl-h264-bioma/"
+          "url": "https://post.rlsbb.cc/the-only-living-pickpocket-in-new-york-2026-1080p-amzn-web-dl-h264-playweb/"
         },
         {
-          "title": "Art Detectives S02E02 1080p AMZN WEB-DL H264-RAWR",
+          "title": "Paper Tiger 2026 1080p AMZN WEB-DL H264-BYNDR",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/art-detectives-s02e02-1080p-amzn-web-dl-h264-rawr/"
+          "url": "https://post.rlsbb.cc/paper-tiger-2026-1080p-amzn-web-dl-h264-byndr/"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 263.04,
-        "change_pct": -0.66,
-        "volume": 19639700,
-        "avg_volume": 25202766,
+        "price": NaN,
+        "change_pct": NaN,
+        "volume": 19760845,
+        "avg_volume": 25283684,
         "volume_ratio": 0.78,
         "above_trend_ma": false,
-        "trend_ma": 278.85,
+        "trend_ma": 278.81,
         "trend_ma_days": 15,
         "candles": {
-          "open": 266.09,
-          "high": 271.56,
-          "low": 262.99,
-          "close": 263.04,
-          "prev_open": 262.97,
-          "prev_close": 264.8
+          "open": NaN,
+          "high": NaN,
+          "low": NaN,
+          "close": NaN,
+          "prev_open": 266.09,
+          "prev_close": 263.04
         }
       },
       "call": {
         "call": "hold",
-        "positive_signals": 0,
-        "negative_signals": 1,
-        "total_signals": 5,
+        "positive_signals": 1,
+        "negative_signals": 2,
+        "total_signals": 6,
         "displayed_call": "hold"
       },
       "call_history": [
@@ -349,17 +354,17 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "1 articles in the last 2 days.",
+          "detail": "4 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
-          "signal": "neutral"
+          "detail": "1 positive keyword hits vs 0 negative.",
+          "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $263.04 is below its 15-day average ($278.85).",
+          "detail": "Price $nan is below its 15-day average ($278.81).",
           "signal": "neg"
         },
         {
@@ -371,9 +376,29 @@
           "label": "Candlestick",
           "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
           "signal": "neutral"
+        },
+        {
+          "label": "Conflicting signals",
+          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
+          "signal": "neg"
         }
       ],
       "headlines": [
+        {
+          "title": "Alphabet Stock Moves Higher: What's Going On?",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/c725a52fa299b3c2"
+        },
+        {
+          "title": "This Could Be the Most Important Growth Catalyst for Alphabet Stock in 2027",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/51e6517ea992243a"
+        },
+        {
+          "title": "The AI winners and losers of 2026 \u2013 from useful to just plain evil",
+          "source": "ZDNet",
+          "url": "https://www.zdnet.com/innovation/ai-winners-losers-2026/"
+        },
         {
           "title": "\u201cAbout a 70% Increase in Hyperscaler CapEx\u201d Means $1.6 Trillion, per Morgan Stanley. That\u2019s Still Great News for Nvidia",
           "source": "Biztoc.com",
