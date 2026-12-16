@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-16T06:03:06.716141+00:00",
+  "generated_at": "2026-12-16T21:18:36.512534+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": NaN,
-        "change_pct": NaN,
-        "volume": 74816897,
-        "avg_volume": 54655283,
-        "volume_ratio": 1.37,
+        "price": 696.15,
+        "change_pct": 1.1,
+        "volume": 59825810,
+        "avg_volume": 54571135,
+        "volume_ratio": 1.1,
         "above_trend_ma": false,
-        "trend_ma": 722.74,
+        "trend_ma": 718.95,
         "trend_ma_days": 15,
         "candles": {
-          "open": NaN,
-          "high": NaN,
-          "low": NaN,
-          "close": NaN,
-          "prev_open": 707.55,
-          "prev_close": 697.43
+          "open": 691.9,
+          "high": 698.62,
+          "low": 687.77,
+          "close": 696.15,
+          "prev_open": 701.15,
+          "prev_close": 688.57
         }
       },
       "call": {
@@ -48,12 +48,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $nan is below its 15-day average ($722.74).",
+          "detail": "Price $696.15 is below its 15-day average ($718.95).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.37x the recent average -- roughly normal.",
+          "detail": "Volume is 1.1x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -64,50 +64,50 @@
       ],
       "headlines": [
         {
-          "title": "Nineteenth Century Courtship: The Reign of Romance",
-          "source": "Hhhistory.com",
-          "url": "https://www.hhhistory.com/2026/12/nineteenth-century-courtship-reign-of.html"
+          "title": "MSI EdgeMesa N AI+ mini PC review: I discovered how Nvidia RTX Spark brings serious local AI power",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/pro/msi-edgemesa-n-ai-mini-pc-review"
         },
         {
-          "title": "Racing the holiday clock: Trump fights to save surveillance tool he once blasted",
-          "source": "Naturalnews.com",
-          "url": "https://www.naturalnews.com/2026-12-15-trump-fights-to-save-surveillance-tool.html"
+          "title": "I spy with my little AI",
+          "source": "Theregister.com",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838"
         },
         {
-          "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html"
+          "title": "NVIDIA CEO Jensen To Attend CES 2027 As \u201cFeatured Guest\u201d, To Address Business & Technology Ventures Moving Forward",
+          "source": "Wccftech",
+          "url": "https://wccftech.com/nvidia-ceo-jensen-attend-ces-2027-featured-guest-attends-trumps-mar-a-lago-dinner/"
         },
         {
-          "title": "Why does Jessica Drew ride a motorcycle?",
-          "source": "Lifesciencesworld.com",
-          "url": "https://www.lifesciencesworld.com/why-does-jessica-drew-ride-a-motorcycle/"
+          "title": "The Best Documentaries of 2026",
+          "source": "IndieWire",
+          "url": "https://www.indiewire.com/lists/best-documentaries-2026-movies-series/"
         },
         {
-          "title": "CROSS YOUR ENTHUSIASM (22)",
-          "source": "Hilobrow.com",
-          "url": "https://www.hilobrow.com/2026/12/15/cross-enthusiasm-22/"
+          "title": "CORTIS, NCT WISH, PLAVE, IVE, SEVENTEEN\u2019s JxJ, AND2BLE, ILLIT, NMIXX, MONSTA X, And More Earn Circle Million And Platinum Certifications",
+          "source": "soompi",
+          "url": "https://www.soompi.com/article/1897640wpp/cortis-nct-wish-plave-ive-seventeens-jxj-and2ble-illit-nmixx-monsta-x-and-more-earn-circle-million-and-platinum-certifications"
         }
       ]
     },
     {
       "ticker": "QQQ",
       "price": {
-        "price": NaN,
-        "change_pct": NaN,
-        "volume": 41433752,
-        "avg_volume": 52562772,
-        "volume_ratio": 0.79,
+        "price": 638.94,
+        "change_pct": 1.98,
+        "volume": 46476373,
+        "avg_volume": 52111175,
+        "volume_ratio": 0.89,
         "above_trend_ma": false,
-        "trend_ma": 649.75,
+        "trend_ma": 648.26,
         "trend_ma_days": 15,
         "candles": {
-          "open": NaN,
-          "high": NaN,
-          "low": NaN,
-          "close": NaN,
-          "prev_open": 641.58,
-          "prev_close": 631.8
+          "open": 635.41,
+          "high": 641.92,
+          "low": 627.83,
+          "close": 638.94,
+          "prev_open": 637.32,
+          "prev_close": 626.53
         }
       },
       "call": {
@@ -118,15 +118,15 @@
         "displayed_call": "hold"
       },
       "call_history": [
-        "hold",
         "sell",
+        "hold",
         "hold"
       ],
       "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "2 articles in the last 2 days.",
+          "detail": "7 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -136,12 +136,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $nan is below its 15-day average ($649.75).",
+          "detail": "Price $638.94 is below its 15-day average ($648.26).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.79x the recent average -- roughly normal.",
+          "detail": "Volume is 0.89x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -157,70 +157,85 @@
       ],
       "headlines": [
         {
-          "title": "Dow Drops 494 Points After Early Gains Evaporate",
-          "source": "Newser",
-          "url": "https://www.newser.com/story/401652/dow-drops-494-points-after-early-gains-evaporate.html"
+          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html"
         },
         {
-          "title": "Oracle Earnings: Will ORCL Stock Pop Or Drop? The Probabilities",
+          "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
+          "source": "newsBTC",
+          "url": "https://www.newsbtc.com/crypto-news/coinbase-stock-perpetuals-us-launch/"
+        },
+        {
+          "title": "Show HN: Trading rules, 30 tickers, 10 years: none survive a luck check",
+          "source": "Estockes.com",
+          "url": "https://estockes.com/rules/scoreboard"
+        },
+        {
+          "title": "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn\u2019t Diversify. You Doubled Down",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/3735dd0672c97d7d"
+          "url": "https://biztoc.com/x/8fbee42c1c22f849"
+        },
+        {
+          "title": "Vanguard\u2019s Top Economist Told the WSJ You May Be \u201cSitting on Too Much Risk.\u201d Here\u2019s the 5-Minute Check",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/a1d4033d6cf3fa13"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": NaN,
-        "change_pct": NaN,
-        "volume": 10206525,
-        "avg_volume": 6680512,
-        "volume_ratio": 1.53,
+        "price": 76.91,
+        "change_pct": 0.42,
+        "volume": 9684586,
+        "avg_volume": 6799940,
+        "volume_ratio": 1.42,
         "above_trend_ma": false,
-        "trend_ma": 79.57,
+        "trend_ma": 79.31,
         "trend_ma_days": 15,
         "candles": {
-          "open": NaN,
-          "high": NaN,
-          "low": NaN,
-          "close": NaN,
-          "prev_open": 78.18,
-          "prev_close": 77.42
+          "open": 76.65,
+          "high": 77.02,
+          "low": 76.14,
+          "close": 76.91,
+          "prev_open": 77.08,
+          "prev_close": 76.59
         }
       },
       "call": {
-        "call": "hold",
-        "positive_signals": 1,
-        "negative_signals": 1,
+        "call": "sell",
+        "positive_signals": 0,
+        "negative_signals": 2,
         "total_signals": 5,
         "displayed_call": "hold"
       },
       "call_history": [
         "hold",
         "hold",
-        "hold"
+        "sell"
       ],
-      "signal_changed_this_run": false,
+      "signal_changed_this_run": true,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "No recent articles found (check API key/quota, or ticker is quiet).",
+          "detail": "2 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
-          "signal": "neutral"
+          "detail": "2 negative keyword hits vs 0 positive.",
+          "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $nan is below its 15-day average ($79.57).",
+          "detail": "Price $76.91 is below its 15-day average ($79.31).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.53x the recent average -- unusually high, news is likely being acted on.",
-          "signal": "pos"
+          "detail": "Volume is 1.42x the recent average -- roughly normal.",
+          "signal": "neutral"
         },
         {
           "label": "Candlestick",
@@ -228,26 +243,37 @@
           "signal": "neutral"
         }
       ],
-      "headlines": []
+      "headlines": [
+        {
+          "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/b103f62e2410779a"
+        },
+        {
+          "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html"
+        }
+      ]
     },
     {
       "ticker": "AMZN",
       "price": {
-        "price": NaN,
-        "change_pct": NaN,
-        "volume": 37150929,
-        "avg_volume": 46252826,
-        "volume_ratio": 0.8,
+        "price": 250.29,
+        "change_pct": -0.23,
+        "volume": 49315272,
+        "avg_volume": 46471089,
+        "volume_ratio": 1.06,
         "above_trend_ma": false,
-        "trend_ma": 255.4,
+        "trend_ma": 254.97,
         "trend_ma_days": 15,
         "candles": {
-          "open": NaN,
-          "high": NaN,
-          "low": NaN,
-          "close": NaN,
-          "prev_open": 253.02,
-          "prev_close": 253.28
+          "open": 249.81,
+          "high": 250.88,
+          "low": 245.56,
+          "close": 250.29,
+          "prev_open": 257.91,
+          "prev_close": 250.87
         }
       },
       "call": {
@@ -271,17 +297,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "4 negative keyword hits vs 2 positive.",
+          "detail": "3 negative keyword hits vs 2 positive.",
           "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $nan is below its 15-day average ($255.4).",
+          "detail": "Price $250.29 is below its 15-day average ($254.97).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.8x the recent average -- roughly normal.",
+          "detail": "Volume is 1.06x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -292,50 +318,50 @@
       ],
       "headlines": [
         {
-          "title": "Hershey 2026 720p AMZN WEB-DL H264-GTM",
+          "title": "Kikuyu Land 2026 1080p AMZN WEB-DL H264-cinepth",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/hershey-2026-720p-amzn-web-dl-h264-gtm/"
+          "url": "https://post.rlsbb.cc/kikuyu-land-2026-1080p-amzn-web-dl-h264-cinepth/"
         },
         {
-          "title": "Aar Paar 1985 1080p AMZN WEB-DL H264-KHN",
+          "title": "Soul Patrol 2026 1080p AMZN WEB-DL H264-cinepth",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/aar-paar-1985-1080p-amzn-web-dl-h264-khn/"
+          "url": "https://post.rlsbb.cc/soul-patrol-2026-1080p-amzn-web-dl-h264-cinepth/"
         },
         {
-          "title": "You Cant Leave 2026 1080p AMZN WEB-DL H264-N4B1L",
+          "title": "DOC Nelle tue mani S01-S03 720p AMZN WEB-DL H264-playWEB",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/you-cant-leave-2026-1080p-amzn-web-dl-h264-n4b1l/"
+          "url": "https://post.rlsbb.cc/doc-nelle-tue-mani-s01-s03-720p-amzn-web-dl-h264-playweb/"
         },
         {
-          "title": "The Only Living Pickpocket In New York 2026 1080p AMZN WEB-DL H264-playWEB",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-only-living-pickpocket-in-new-york-2026-1080p-amzn-web-dl-h264-playweb/"
+          "title": "Harness engineering in practice: moving Deep Insight from development to production",
+          "source": "Amazon.com",
+          "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/"
         },
         {
-          "title": "Paper Tiger 2026 1080p AMZN WEB-DL H264-BYNDR",
+          "title": "Mouse 2026 720p AMZN WEB-DL H264-cinepth",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/paper-tiger-2026-1080p-amzn-web-dl-h264-byndr/"
+          "url": "https://post.rlsbb.cc/mouse-2026-720p-amzn-web-dl-h264-cinepth/"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": NaN,
-        "change_pct": NaN,
-        "volume": 19760845,
-        "avg_volume": 25283684,
-        "volume_ratio": 0.78,
+        "price": 261.96,
+        "change_pct": 1.17,
+        "volume": 20369127,
+        "avg_volume": 25370138,
+        "volume_ratio": 0.8,
         "above_trend_ma": false,
-        "trend_ma": 278.81,
+        "trend_ma": 276.53,
         "trend_ma_days": 15,
         "candles": {
-          "open": NaN,
-          "high": NaN,
-          "low": NaN,
-          "close": NaN,
-          "prev_open": 266.09,
-          "prev_close": 263.04
+          "open": 259.88,
+          "high": 262.82,
+          "low": 255.83,
+          "close": 261.96,
+          "prev_open": 264.8,
+          "prev_close": 258.92
         }
       },
       "call": {
@@ -354,22 +380,22 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "4 articles in the last 2 days.",
+          "detail": "7 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "1 positive keyword hits vs 0 negative.",
+          "detail": "3 positive keyword hits vs 0 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $nan is below its 15-day average ($278.81).",
+          "detail": "Price $261.96 is below its 15-day average ($276.53).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.78x the recent average -- roughly normal.",
+          "detail": "Volume is 0.8x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -385,6 +411,21 @@
       ],
       "headlines": [
         {
+          "title": "Wells Fargo Is More Comfortable With Alphabet (GOOG). Here\u2019s Why",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/8d02210b89b4aa48"
+        },
+        {
+          "title": "Alphabet Has 53 Buy Ratings and No Sells. So Why Is the Stock Down 15% This Year?",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/ccae84a973607342"
+        },
+        {
+          "title": "agent-search-gateway added to PyPI",
+          "source": "Pypi.org",
+          "url": "https://pypi.org/project/agent-search-gateway/"
+        },
+        {
           "title": "Alphabet Stock Moves Higher: What's Going On?",
           "source": "Biztoc.com",
           "url": "https://biztoc.com/x/c725a52fa299b3c2"
@@ -393,16 +434,6 @@
           "title": "This Could Be the Most Important Growth Catalyst for Alphabet Stock in 2027",
           "source": "Biztoc.com",
           "url": "https://biztoc.com/x/51e6517ea992243a"
-        },
-        {
-          "title": "The AI winners and losers of 2026 \u2013 from useful to just plain evil",
-          "source": "ZDNet",
-          "url": "https://www.zdnet.com/innovation/ai-winners-losers-2026/"
-        },
-        {
-          "title": "\u201cAbout a 70% Increase in Hyperscaler CapEx\u201d Means $1.6 Trillion, per Morgan Stanley. That\u2019s Still Great News for Nvidia",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/71fc0724825d1f0e"
         }
       ]
     }
