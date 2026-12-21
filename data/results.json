@@ -1,118 +1,25 @@
 {
-  "generated_at": "2026-12-18T17:48:09.692583+00:00",
+  "generated_at": "2026-12-21T21:13:51.936017+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 726.2,
-        "change_pct": 0.98,
-        "volume": 45458396,
-        "avg_volume": 54958104,
-        "volume_ratio": 0.83,
+        "price": 731.55,
+        "change_pct": 0.57,
+        "volume": 36649733,
+        "avg_volume": 57283984,
+        "volume_ratio": 0.64,
         "above_trend_ma": true,
-        "trend_ma": 718.97,
+        "trend_ma": 716.94,
         "trend_ma_days": 15,
         "candles": {
-          "open": 716.97,
-          "high": 728.45,
-          "low": 714.7,
-          "close": 726.2,
-          "prev_open": 704.91,
-          "prev_close": 719.14
-        }
-      },
-      "call": {
-        "call": "hold",
-        "positive_signals": 1,
-        "negative_signals": 2,
-        "total_signals": 6,
-        "displayed_call": "sell"
-      },
-      "call_history": [
-        "sell",
-        "sell",
-        "hold"
-      ],
-      "signal_changed_this_run": true,
-      "checklist": [
-        {
-          "label": "News catalyst",
-          "detail": "18 articles in the last 2 days.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Sentiment",
-          "detail": "2 negative keyword hits vs 0 positive.",
-          "signal": "neg"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $726.2 is above its 15-day average ($718.97).",
-          "signal": "pos"
-        },
-        {
-          "label": "Volume",
-          "detail": "Volume is 0.83x the recent average -- roughly normal.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Candlestick",
-          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Conflicting signals",
-          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
-          "signal": "neg"
-        }
-      ],
-      "headlines": [
-        {
-          "title": "\"Sir, Please Get Me Out Of This NATO Unit\": Army Officer Who Begged Trump Allegedly Mailed Moscow A Spy Offer",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/553f741ae349816d"
-        },
-        {
-          "title": "AG Blanche says he has no knowledge on Alice Huang indictment",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/053ce4427d65b505"
-        },
-        {
-          "title": "\u2018Avengers: Doomsday\u2019 Comes to Fortnite (Gaming News Roundup)",
-          "source": "Variety",
-          "url": "https://variety.com/2026/digital/news/gaming-news-roundup-week-december-14-1236976812/"
-        },
-        {
-          "title": "'This is going to be peak': Fans hail PBKS' 'GOATED' IPL 2027 squad reveal video with Hardik Pandya and Trent Boult",
-          "source": "Cricketnews.com",
-          "url": "https://www.cricketnews.com/en/cricket/news/pbks-ipl-2027-squad-reveal-video-hardik-pandya-trent-boult/fdaf631c9af40c9918444707"
-        },
-        {
-          "title": "\"Sir, Please Get Me Out Of This NATO Unit\": Army Officer Who Begged Trump Allegedly Mailed Moscow A Spy Offer",
-          "source": "Zerohedge.com",
-          "url": "https://www.zerohedge.com/geopolitical/sir-please-get-me-out-nato-unit-army-officer-who-begged-trump-allegedly-mailed-moscow"
-        }
-      ]
-    },
-    {
-      "ticker": "QQQ",
-      "price": {
-        "price": 675.0,
-        "change_pct": 1.14,
-        "volume": 33681348,
-        "avg_volume": 51931355,
-        "volume_ratio": 0.65,
-        "above_trend_ma": true,
-        "trend_ma": 652.09,
-        "trend_ma_days": 15,
-        "candles": {
-          "open": 664.88,
-          "high": 676.98,
-          "low": 663.34,
-          "close": 675.0,
-          "prev_open": 650.66,
-          "prev_close": 667.39
+          "open": 731.34,
+          "high": 733.45,
+          "low": 728.35,
+          "close": 731.55,
+          "prev_open": 716.97,
+          "prev_close": 727.39
         }
       },
       "call": {
@@ -123,30 +30,30 @@
         "displayed_call": "buy"
       },
       "call_history": [
+        "sell",
         "hold",
-        "buy",
         "buy"
       ],
       "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "10 articles in the last 2 days.",
+          "detail": "20 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "5 positive keyword hits vs 2 negative.",
+          "detail": "1 positive keyword hits vs 0 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $675.0 is above its 15-day average ($652.09).",
+          "detail": "Price $731.55 is above its 15-day average ($716.94).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.65x the recent average -- roughly normal.",
+          "detail": "Volume is 0.64x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -157,65 +64,138 @@
       ],
       "headlines": [
         {
-          "title": "Superheroes or Super Marketing",
-          "source": "Beehiiv.com",
-          "url": "https://thebarbellletter.beehiiv.com/p/this-is-the-first-one-fe69948176a155b6"
+          "title": "3 Forgotten 1990s TV Shows That Sound Totally Made Up, Including 1 That Featured A Future Hollywood Megastar",
+          "source": "ComicBook.com",
+          "url": "https://comicbook.com/tv-shows/list/3-forgotten-1990s-tv-shows-that-sound-totally-made-up-including-1-that-featured-a-future-hollywood-megastar/"
         },
         {
-          "title": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall",
+          "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/"
+        },
+        {
+          "title": "Russia Reportedly Behind Massive Blast At European Explosives Factory",
+          "source": "The Daily Caller",
+          "url": "https://dailycaller.com/2026/12/20/us-intelligence-russia-gru-serbia-explosives-factory-blastsrussia-reportedly-behind-massive-blast-at-european-explosives-factory/"
+        },
+        {
+          "title": "David Tennant\u2019s Unmade Doctor Who Story Was Reworked 20 Years Later Into A Hit Crime Series",
+          "source": "Screen Rant",
+          "url": "https://screenrant.com/doctor-who-bookish-christmas-special-inspiration/"
+        },
+        {
+          "title": "Senate sends Trump bill to extend contentious foreign surveillance program through June",
+          "source": "Nextgov",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/senate-sends-trump-bill-extend-contentious-foreign-surveillance-program-through-june/417914/"
+        }
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "price": {
+        "price": 677.99,
+        "change_pct": 0.01,
+        "volume": 40161334,
+        "avg_volume": 53715853,
+        "volume_ratio": 0.75,
+        "above_trend_ma": true,
+        "trend_ma": 653.61,
+        "trend_ma_days": 15,
+        "candles": {
+          "open": 679.97,
+          "high": 681.6,
+          "low": 672.93,
+          "close": 677.99,
+          "prev_open": 664.88,
+          "prev_close": 677.9
+        }
+      },
+      "call": {
+        "call": "buy",
+        "positive_signals": 2,
+        "negative_signals": 0,
+        "total_signals": 5,
+        "displayed_call": "buy"
+      },
+      "call_history": [
+        "buy",
+        "buy",
+        "buy"
+      ],
+      "signal_changed_this_run": false,
+      "checklist": [
+        {
+          "label": "News catalyst",
+          "detail": "2 articles in the last 2 days.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Sentiment",
+          "detail": "1 positive keyword hits vs 0 negative.",
+          "signal": "pos"
+        },
+        {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $677.99 is above its 15-day average ($653.61).",
+          "signal": "pos"
+        },
+        {
+          "label": "Volume",
+          "detail": "Volume is 0.75x the recent average -- roughly normal.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        }
+      ],
+      "headlines": [
+        {
+          "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity\u2019s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/39477f4500420793"
+          "url": "https://biztoc.com/x/db9b3871e3704698"
         },
         {
-          "title": "Retirees Have a 1,400% Micron Problem to Solve Before They\u2019re Safe",
+          "title": "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026 - State Street SPDR S&P 500\u2026",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/507dea220a522408"
-        },
-        {
-          "title": "Jim Cramer says he\u2019s eyeing Anthropic \u2014 but wouldn\u2019t pull the trigger just yet",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html"
-        },
-        {
-          "title": "QQQ Holders Start Owning Anthropic on Dec. 21, After the Stock Already Ran 62.2% Above Its $83 IPO Price",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/0742c767708eba83"
+          "url": "https://biztoc.com/x/99acdfc7b732de08"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 77.07,
-        "change_pct": -1.85,
-        "volume": 6024506,
-        "avg_volume": 6785150,
-        "volume_ratio": 0.89,
+        "price": 77.59,
+        "change_pct": 0.87,
+        "volume": 13246301,
+        "avg_volume": 7225788,
+        "volume_ratio": 1.83,
         "above_trend_ma": false,
-        "trend_ma": 79.18,
+        "trend_ma": 77.66,
         "trend_ma_days": 15,
         "candles": {
-          "open": 76.64,
-          "high": 77.16,
-          "low": 76.5,
-          "close": 77.07,
-          "prev_open": 77.55,
-          "prev_close": 78.53
+          "open": 77.51,
+          "high": 77.67,
+          "low": 77.15,
+          "close": 77.59,
+          "prev_open": 76.61,
+          "prev_close": 76.92
         }
       },
       "call": {
         "call": "hold",
-        "positive_signals": 0,
+        "positive_signals": 1,
         "negative_signals": 1,
         "total_signals": 5,
-        "displayed_call": "sell"
+        "displayed_call": "hold"
       },
       "call_history": [
         "sell",
-        "sell",
+        "hold",
         "hold"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
@@ -229,13 +209,13 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $77.07 is below its 15-day average ($79.18).",
+          "detail": "Price $77.59 is below its 15-day average ($77.66).",
           "signal": "neg"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.89x the recent average -- roughly normal.",
-          "signal": "neutral"
+          "detail": "Volume is 1.83x the recent average -- unusually high, news is likely being acted on.",
+          "signal": "pos"
         },
         {
           "label": "Candlestick",
@@ -248,21 +228,21 @@
     {
       "ticker": "AMZN",
       "price": {
-        "price": 264.97,
-        "change_pct": 2.14,
-        "volume": 28522273,
-        "avg_volume": 46093424,
-        "volume_ratio": 0.62,
+        "price": 269.62,
+        "change_pct": 1.98,
+        "volume": 37318236,
+        "avg_volume": 47721988,
+        "volume_ratio": 0.78,
         "above_trend_ma": true,
-        "trend_ma": 256.69,
+        "trend_ma": 257.38,
         "trend_ma_days": 15,
         "candles": {
-          "open": 260.82,
-          "high": 266.34,
-          "low": 258.89,
-          "close": 264.97,
-          "prev_open": 254.8,
-          "prev_close": 259.43
+          "open": 268.06,
+          "high": 270.2,
+          "low": 267.03,
+          "close": 269.62,
+          "prev_open": 260.9,
+          "prev_close": 264.38
         }
       },
       "call": {
@@ -273,7 +253,7 @@
         "displayed_call": "buy"
       },
       "call_history": [
-        "sell",
+        "buy",
         "buy",
         "buy"
       ],
@@ -286,17 +266,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "3 positive keyword hits vs 0 negative.",
+          "detail": "1 positive keyword hits vs 0 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $264.97 is above its 15-day average ($256.69).",
+          "detail": "Price $269.62 is above its 15-day average ($257.38).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.62x the recent average -- roughly normal.",
+          "detail": "Volume is 0.78x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -307,50 +287,50 @@
       ],
       "headlines": [
         {
-          "title": "Triggermen 2002 1080p AMZN WEB-DL H264-IMPULSE",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/triggermen-2002-1080p-amzn-web-dl-h264-impulse/"
-        },
-        {
-          "title": "The Outwaters 2022 1080p AMZN WEB-DL H264-IMPULSE",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-outwaters-2022-1080p-amzn-web-dl-h264-impulse/"
-        },
-        {
-          "title": "Frontline S2026E15 Outbreak In Pennsylvania 1080p AMZN WEB-DL H264-RAWR",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/frontline-s2026e15-outbreak-in-pennsylvania-1080p-amzn-web-dl-h264-rawr/"
-        },
-        {
-          "title": "Frontline S2026E14 One In A Million 1080p AMZN WEB-DL H264-RAWR",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/frontline-s2026e14-one-in-a-million-1080p-amzn-web-dl-h264-rawr/"
-        },
-        {
-          "title": "Futures Surge On AI Deal Blitz Ahead Of Lutnick Grilling And Micron Earnings; BOE Surprises With Hold",
+          "title": "$658 Billion And Counting: AI's 2026 Debt Machine Has Moved From Microsoft To Junk-Rated Bitcoin Miners Paying 10%",
           "source": "Zerohedge.com",
-          "url": "https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold"
+          "url": "https://www.zerohedge.com/markets/658-billion-and-counting-ais-2026-debt-machine-has-moved-microsoft-junk-rated-bitcoin"
+        },
+        {
+          "title": "Goat 2016 1080p AMZN WEB-DL x264-NTG",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/goat-2016-1080p-amzn-web-dl-x264-ntg/"
+        },
+        {
+          "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/475f59c33547fca3"
+        },
+        {
+          "title": "The Watcher 2026 1080p AMZN WEB-DL H264-N4B1L",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/the-watcher-2026-1080p-amzn-web-dl-h264-n4b1l/"
+        },
+        {
+          "title": "The Book Of Eli 2010 1080p AMZN WEB-DL H264-HariBhakt",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/the-book-of-eli-2010-1080p-amzn-web-dl-h264-haribhakt/"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 278.08,
-        "change_pct": 1.02,
-        "volume": 11642752,
-        "avg_volume": 25132992,
-        "volume_ratio": 0.46,
+        "price": 285.87,
+        "change_pct": 2.61,
+        "volume": 22442218,
+        "avg_volume": 26685886,
+        "volume_ratio": 0.84,
         "above_trend_ma": true,
-        "trend_ma": 277.22,
+        "trend_ma": 276.88,
         "trend_ma_days": 15,
         "candles": {
-          "open": 274.8,
-          "high": 278.68,
-          "low": 271.6,
-          "close": 278.08,
-          "prev_open": 267.02,
-          "prev_close": 275.29
+          "open": 290.24,
+          "high": 292.66,
+          "low": 284.36,
+          "close": 285.87,
+          "prev_open": 274.77,
+          "prev_close": 278.61
         }
       },
       "call": {
@@ -369,7 +349,7 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "1 articles in the last 2 days.",
+          "detail": "No recent articles found (check API key/quota, or ticker is quiet).",
           "signal": "neutral"
         },
         {
@@ -379,12 +359,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $278.08 is above its 15-day average ($277.22).",
+          "detail": "Price $285.87 is above its 15-day average ($276.88).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.46x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.84x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -393,13 +373,7 @@
           "signal": "neutral"
         }
       ],
-      "headlines": [
-        {
-          "title": "This AI Stock Could Double by 2030. Here\u2019s What Needs to Go Right",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/e7223bb8c53162a3"
-        }
-      ]
+      "headlines": []
     }
   ],
   "paper_portfolio": {
