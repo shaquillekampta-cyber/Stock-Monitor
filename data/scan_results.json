@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-22T19:32:53.420472+00:00",
+  "generated_at": "2026-12-23T19:13:46.466464+00:00",
   "universe_size": 25,
   "opportunities": [
     {
-      "ticker": "AMD",
+      "ticker": "AAPL",
       "price": {
-        "price": 474.12,
-        "change_pct": -6.1,
-        "volume": 15959332,
-        "avg_volume": 34994798,
-        "volume_ratio": 0.46,
+        "price": 342.95,
+        "change_pct": 0.27,
+        "volume": 9203899,
+        "avg_volume": 47417228,
+        "volume_ratio": 0.19,
         "above_trend_ma": true,
-        "trend_ma": 452.69,
+        "trend_ma": 341.19,
         "trend_ma_days": 15,
         "candles": {
-          "open": 479.3,
-          "high": 479.75,
-          "low": 463.0,
-          "close": 474.12,
-          "prev_open": 506.34,
-          "prev_close": 504.94
+          "open": 342.46,
+          "high": 343.09,
+          "low": 340.38,
+          "close": 342.95,
+          "prev_open": 336.2,
+          "prev_close": 342.01
         }
       },
       "call": {
@@ -32,22 +32,22 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "20 articles in the last 2 days.",
+          "detail": "13 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "1 positive keyword hits vs 0 negative.",
+          "detail": "2 positive keyword hits vs 1 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $474.12 is above its 15-day average ($452.69).",
+          "detail": "Price $342.95 is above its 15-day average ($341.19).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.46x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.19x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -58,23 +58,23 @@
       ]
     },
     {
-      "ticker": "NVDA",
+      "ticker": "MSFT",
       "price": {
-        "price": 135.45,
-        "change_pct": -4.24,
-        "volume": 143825028,
-        "avg_volume": 287759375,
-        "volume_ratio": 0.5,
+        "price": 458.79,
+        "change_pct": 0.01,
+        "volume": 5775819,
+        "avg_volume": 28665364,
+        "volume_ratio": 0.2,
         "above_trend_ma": true,
-        "trend_ma": 133.98,
+        "trend_ma": 450.01,
         "trend_ma_days": 15,
         "candles": {
-          "open": 134.91,
-          "high": 136.45,
-          "low": 133.89,
-          "close": 135.45,
-          "prev_open": 145.02,
-          "prev_close": 141.44
+          "open": 458.28,
+          "high": 460.32,
+          "low": 454.6,
+          "close": 458.79,
+          "prev_open": 460.55,
+          "prev_close": 458.76
         }
       },
       "call": {
@@ -83,7 +83,62 @@
         "negative_signals": 0,
         "total_signals": 5
       },
-      "headline_reason": "5 positive keyword hits vs 1 negative.",
+      "headline_reason": "3 positive keyword hits vs 2 negative.",
+      "checklist": [
+        {
+          "label": "News catalyst",
+          "detail": "10 articles in the last 2 days.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Sentiment",
+          "detail": "3 positive keyword hits vs 2 negative.",
+          "signal": "pos"
+        },
+        {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $458.79 is above its 15-day average ($450.01).",
+          "signal": "pos"
+        },
+        {
+          "label": "Volume",
+          "detail": "Volume is 0.2x the recent average -- unusually light conviction.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        }
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "price": {
+        "price": 478.1,
+        "change_pct": -5.32,
+        "volume": 8863803,
+        "avg_volume": 34993357,
+        "volume_ratio": 0.25,
+        "above_trend_ma": true,
+        "trend_ma": 452.96,
+        "trend_ma_days": 15,
+        "candles": {
+          "open": 470.0,
+          "high": 480.0,
+          "low": 467.4,
+          "close": 478.1,
+          "prev_open": 506.34,
+          "prev_close": 504.94
+        }
+      },
+      "call": {
+        "call": "buy",
+        "positive_signals": 2,
+        "negative_signals": 0,
+        "total_signals": 5
+      },
+      "headline_reason": "4 positive keyword hits vs 1 negative.",
       "checklist": [
         {
           "label": "News catalyst",
@@ -92,17 +147,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "5 positive keyword hits vs 1 negative.",
+          "detail": "4 positive keyword hits vs 1 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $135.45 is above its 15-day average ($133.98).",
+          "detail": "Price $478.1 is above its 15-day average ($452.96).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.5x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.25x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -115,19 +170,19 @@
     {
       "ticker": "AVGO",
       "price": {
-        "price": 388.08,
-        "change_pct": -2.93,
-        "volume": 12893730,
-        "avg_volume": 32405686,
-        "volume_ratio": 0.4,
+        "price": 395.7,
+        "change_pct": -1.02,
+        "volume": 9649602,
+        "avg_volume": 32431552,
+        "volume_ratio": 0.3,
         "above_trend_ma": true,
-        "trend_ma": 348.82,
+        "trend_ma": 349.32,
         "trend_ma_days": 15,
         "candles": {
-          "open": 384.85,
-          "high": 388.12,
-          "low": 378.66,
-          "close": 388.08,
+          "open": 384.74,
+          "high": 398.02,
+          "low": 384.0,
+          "close": 395.7,
           "prev_open": 393.81,
           "prev_close": 399.79
         }
@@ -138,191 +193,26 @@
         "negative_signals": 0,
         "total_signals": 5
       },
-      "headline_reason": "1 positive keyword hits vs 0 negative.",
+      "headline_reason": "3 positive keyword hits vs 0 negative.",
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "7 articles in the last 2 days.",
+          "detail": "11 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "1 positive keyword hits vs 0 negative.",
+          "detail": "3 positive keyword hits vs 0 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $388.08 is above its 15-day average ($348.82).",
+          "detail": "Price $395.7 is above its 15-day average ($349.32).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.4x the recent average -- unusually light conviction.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Candlestick",
-          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
-          "signal": "neutral"
-        }
-      ]
-    },
-    {
-      "ticker": "UNH",
-      "price": {
-        "price": 344.86,
-        "change_pct": -1.11,
-        "volume": 2780713,
-        "avg_volume": 6612058,
-        "volume_ratio": 0.42,
-        "above_trend_ma": false,
-        "trend_ma": 350.1,
-        "trend_ma_days": 15,
-        "candles": {
-          "open": 351.48,
-          "high": 352.14,
-          "low": 344.06,
-          "close": 344.86,
-          "prev_open": 347.0,
-          "prev_close": 348.73
-        }
-      },
-      "call": {
-        "call": "sell",
-        "positive_signals": 0,
-        "negative_signals": 2,
-        "total_signals": 5
-      },
-      "headline_reason": "Today's decline fully engulfs yesterday's gain -- a common bearish reversal signal.",
-      "checklist": [
-        {
-          "label": "News catalyst",
-          "detail": "2 articles in the last 2 days.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Sentiment",
-          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $344.86 is below its 15-day average ($350.1).",
-          "signal": "neg"
-        },
-        {
-          "label": "Volume",
-          "detail": "Volume is 0.42x the recent average -- unusually light conviction.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Candlestick: bearish engulfing",
-          "detail": "Today's decline fully engulfs yesterday's gain -- a common bearish reversal signal.",
-          "signal": "neg"
-        }
-      ]
-    },
-    {
-      "ticker": "COST",
-      "price": {
-        "price": 1042.04,
-        "change_pct": 1.11,
-        "volume": 728273,
-        "avg_volume": 2505173,
-        "volume_ratio": 0.29,
-        "above_trend_ma": false,
-        "trend_ma": 1057.66,
-        "trend_ma_days": 15,
-        "candles": {
-          "open": 1045.09,
-          "high": 1049.51,
-          "low": 1038.97,
-          "close": 1042.04,
-          "prev_open": 1034.45,
-          "prev_close": 1030.56
-        }
-      },
-      "call": {
-        "call": "sell",
-        "positive_signals": 0,
-        "negative_signals": 2,
-        "total_signals": 5
-      },
-      "headline_reason": "3 negative keyword hits vs 1 positive.",
-      "checklist": [
-        {
-          "label": "News catalyst",
-          "detail": "20 articles in the last 2 days.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Sentiment",
-          "detail": "3 negative keyword hits vs 1 positive.",
-          "signal": "neg"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $1042.04 is below its 15-day average ($1057.66).",
-          "signal": "neg"
-        },
-        {
-          "label": "Volume",
-          "detail": "Volume is 0.29x the recent average -- unusually light conviction.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Candlestick",
-          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
-          "signal": "neutral"
-        }
-      ]
-    },
-    {
-      "ticker": "HD",
-      "price": {
-        "price": 329.31,
-        "change_pct": 0.53,
-        "volume": 1122105,
-        "avg_volume": 4768130,
-        "volume_ratio": 0.24,
-        "above_trend_ma": false,
-        "trend_ma": 341.72,
-        "trend_ma_days": 15,
-        "candles": {
-          "open": 329.98,
-          "high": 330.48,
-          "low": 327.1,
-          "close": 329.31,
-          "prev_open": 330.67,
-          "prev_close": 327.56
-        }
-      },
-      "call": {
-        "call": "sell",
-        "positive_signals": 0,
-        "negative_signals": 2,
-        "total_signals": 5
-      },
-      "headline_reason": "2 negative keyword hits vs 1 positive.",
-      "checklist": [
-        {
-          "label": "News catalyst",
-          "detail": "20 articles in the last 2 days.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Sentiment",
-          "detail": "2 negative keyword hits vs 1 positive.",
-          "signal": "neg"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $329.31 is below its 15-day average ($341.72).",
-          "signal": "neg"
-        },
-        {
-          "label": "Volume",
-          "detail": "Volume is 0.24x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.3x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -335,19 +225,19 @@
     {
       "ticker": "CAT",
       "price": {
-        "price": 574.07,
-        "change_pct": -1.27,
-        "volume": 1373285,
-        "avg_volume": 3682964,
-        "volume_ratio": 0.37,
+        "price": 584.47,
+        "change_pct": 0.52,
+        "volume": 1127930,
+        "avg_volume": 3691205,
+        "volume_ratio": 0.31,
         "above_trend_ma": true,
-        "trend_ma": 562.16,
+        "trend_ma": 562.86,
         "trend_ma_days": 15,
         "candles": {
-          "open": 568.0,
-          "high": 574.54,
-          "low": 563.42,
-          "close": 574.07,
+          "open": 572.0,
+          "high": 584.92,
+          "low": 569.8,
+          "close": 584.47,
           "prev_open": 575.0,
           "prev_close": 581.44
         }
@@ -372,12 +262,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $574.07 is above its 15-day average ($562.16).",
+          "detail": "Price $584.47 is above its 15-day average ($562.86).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.37x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.31x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -388,23 +278,23 @@
       ]
     },
     {
-      "ticker": "BA",
+      "ticker": "META",
       "price": {
-        "price": 161.24,
-        "change_pct": 0.04,
-        "volume": 3201742,
-        "avg_volume": 9173298,
-        "volume_ratio": 0.35,
+        "price": 731.09,
+        "change_pct": 1.19,
+        "volume": 5112024,
+        "avg_volume": 18085048,
+        "volume_ratio": 0.28,
         "above_trend_ma": true,
-        "trend_ma": 160.53,
+        "trend_ma": 670.61,
         "trend_ma_days": 15,
         "candles": {
-          "open": 160.72,
-          "high": 161.76,
-          "low": 159.71,
-          "close": 161.24,
-          "prev_open": 157.15,
-          "prev_close": 161.18
+          "open": 735.02,
+          "high": 736.98,
+          "low": 722.78,
+          "close": 731.09,
+          "prev_open": 725.08,
+          "prev_close": 722.49
         }
       },
       "call": {
@@ -413,7 +303,7 @@
         "negative_signals": 0,
         "total_signals": 5
       },
-      "headline_reason": "3 positive keyword hits vs 0 negative.",
+      "headline_reason": "Long lower wick with a small body near the day's high -- often signals a bottom forming.",
       "checklist": [
         {
           "label": "News catalyst",
@@ -422,42 +312,42 @@
         },
         {
           "label": "Sentiment",
-          "detail": "3 positive keyword hits vs 0 negative.",
-          "signal": "pos"
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $161.24 is above its 15-day average ($160.53).",
+          "detail": "Price $731.09 is above its 15-day average ($670.61).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.35x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.28x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
-          "label": "Candlestick",
-          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
-          "signal": "neutral"
+          "label": "Candlestick: hammer",
+          "detail": "Long lower wick with a small body near the day's high -- often signals a bottom forming.",
+          "signal": "pos"
         }
       ]
     },
     {
       "ticker": "TSLA",
       "price": {
-        "price": 392.28,
-        "change_pct": 0.19,
-        "volume": 13498638,
-        "avg_volume": 36453124,
-        "volume_ratio": 0.37,
+        "price": 393.69,
+        "change_pct": 0.55,
+        "volume": 14425668,
+        "avg_volume": 36115973,
+        "volume_ratio": 0.4,
         "above_trend_ma": true,
-        "trend_ma": 378.96,
+        "trend_ma": 379.05,
         "trend_ma_days": 15,
         "candles": {
-          "open": 387.3,
-          "high": 392.84,
-          "low": 382.68,
-          "close": 392.28,
+          "open": 391.62,
+          "high": 394.8,
+          "low": 385.18,
+          "close": 393.69,
           "prev_open": 401.61,
           "prev_close": 391.54
         }
@@ -468,26 +358,136 @@
         "negative_signals": 0,
         "total_signals": 5
       },
-      "headline_reason": "6 positive keyword hits vs 1 negative.",
+      "headline_reason": "5 positive keyword hits vs 2 negative.",
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "13 articles in the last 2 days.",
+          "detail": "12 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "6 positive keyword hits vs 1 negative.",
+          "detail": "5 positive keyword hits vs 2 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $392.28 is above its 15-day average ($378.96).",
+          "detail": "Price $393.69 is above its 15-day average ($379.05).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.37x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.4x the recent average -- unusually light conviction.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        }
+      ]
+    },
+    {
+      "ticker": "KO",
+      "price": {
+        "price": 93.54,
+        "change_pct": 0.82,
+        "volume": 3893970,
+        "avg_volume": 19605251,
+        "volume_ratio": 0.2,
+        "above_trend_ma": false,
+        "trend_ma": 94.42,
+        "trend_ma_days": 15,
+        "candles": {
+          "open": 93.54,
+          "high": 93.9,
+          "low": 93.4,
+          "close": 93.54,
+          "prev_open": 93.0,
+          "prev_close": 92.78
+        }
+      },
+      "call": {
+        "call": "sell",
+        "positive_signals": 0,
+        "negative_signals": 2,
+        "total_signals": 5
+      },
+      "headline_reason": "3 negative keyword hits vs 1 positive.",
+      "checklist": [
+        {
+          "label": "News catalyst",
+          "detail": "18 articles in the last 2 days.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Sentiment",
+          "detail": "3 negative keyword hits vs 1 positive.",
+          "signal": "neg"
+        },
+        {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $93.54 is below its 15-day average ($94.42).",
+          "signal": "neg"
+        },
+        {
+          "label": "Volume",
+          "detail": "Volume is 0.2x the recent average -- unusually light conviction.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        }
+      ]
+    },
+    {
+      "ticker": "PG",
+      "price": {
+        "price": 175.09,
+        "change_pct": 1.17,
+        "volume": 2695254,
+        "avg_volume": 9442887,
+        "volume_ratio": 0.29,
+        "above_trend_ma": true,
+        "trend_ma": 174.28,
+        "trend_ma_days": 15,
+        "candles": {
+          "open": 174.88,
+          "high": 175.65,
+          "low": 174.8,
+          "close": 175.09,
+          "prev_open": 174.05,
+          "prev_close": 173.06
+        }
+      },
+      "call": {
+        "call": "buy",
+        "positive_signals": 2,
+        "negative_signals": 0,
+        "total_signals": 5
+      },
+      "headline_reason": "2 positive keyword hits vs 1 negative.",
+      "checklist": [
+        {
+          "label": "News catalyst",
+          "detail": "20 articles in the last 2 days.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Sentiment",
+          "detail": "2 positive keyword hits vs 1 negative.",
+          "signal": "pos"
+        },
+        {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $175.09 is above its 15-day average ($174.28).",
+          "signal": "pos"
+        },
+        {
+          "label": "Volume",
+          "detail": "Volume is 0.29x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
