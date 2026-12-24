@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-23T19:13:35.321579+00:00",
+  "generated_at": "2026-12-24T19:05:49.835597+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 732.7,
-        "change_pct": 0.17,
-        "volume": 17212461,
-        "avg_volume": 56725765,
-        "volume_ratio": 0.3,
+        "price": 740.23,
+        "change_pct": 0.79,
+        "volume": 27672854,
+        "avg_volume": 56656805,
+        "volume_ratio": 0.49,
         "above_trend_ma": true,
-        "trend_ma": 716.67,
+        "trend_ma": 716.5,
         "trend_ma_days": 15,
         "candles": {
-          "open": 728.51,
-          "high": 733.07,
-          "low": 726.95,
-          "close": 732.7,
-          "prev_open": 731.34,
-          "prev_close": 731.48
+          "open": 736.62,
+          "high": 740.47,
+          "low": 736.28,
+          "close": 740.23,
+          "prev_open": 728.51,
+          "prev_close": 734.44
         }
       },
       "call": {
@@ -30,7 +30,7 @@
         "displayed_call": "hold"
       },
       "call_history": [
-        "buy",
+        "hold",
         "hold",
         "hold"
       ],
@@ -43,17 +43,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "3 negative keyword hits vs 1 positive.",
+          "detail": "4 negative keyword hits vs 2 positive.",
           "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $732.7 is above its 15-day average ($716.67).",
+          "detail": "Price $740.23 is above its 15-day average ($716.5).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.3x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.49x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -69,50 +69,50 @@
       ],
       "headlines": [
         {
-          "title": "Scandal-ridden Nvidia CEO Jensen Huang claims he's '100 percent' back in softball interview and promises to prevent chip smuggling after affair with alleged Chinese spy",
-          "source": "Dailymail.com",
-          "url": "https://www.dailymail.com/news/article-16388331/jensen-huang-nvidia-ceo-affair-alleged-chinese-spy.html"
+          "title": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
         },
         {
-          "title": "Scandal-ridden Nvidia CEO Jensen Huang claims he's '100 percent' back in softball interview and promises to prevent chip smuggling after affair with alleged Chinese spy",
-          "source": "Dailymail.com",
-          "url": "https://www.dailymail.com/news/article-16388331/jensen-huang-nvidia-ceo-affair-alleged-chinese-spy.html"
+          "title": "The Year in Art-World Collaborations, From a Global Tri-Museum Partnership to an Auction Wagering\u00a0Platform",
+          "source": "ARTnews",
+          "url": "https://www.artnews.com/art-news/market/the-year-in-art-world-collaborations-museums-galleries-1234806959/"
         },
         {
-          "title": "Trump's secret AI memo delivers terrifying verdict on the technology threatening America's children, jobs, and security",
-          "source": "Dailymail.com",
-          "url": "https://www.dailymail.com/news/article-16388449/Trumps-secret-AI-memo-delivers-terrifying-verdict-technology.html"
+          "title": "10 TSA SECRETS FREQUENT FLYERS USE TO SMUGGLE HOLIDAY BOOZE PAST SECURITY",
+          "source": "Egotastictravels.com",
+          "url": "https://egotastictravels.com/10-tsa-secrets-frequent-flyers-use-to-smuggle-holiday-booze-past-security/"
         },
         {
-          "title": "Here are my nominations for Asshole of the Year",
-          "source": "TheJournal.ie",
-          "url": "https://www.thejournal.ie/readme/assholes-of-the-year-marion-mckeone-us-politics-7267367-Dec2026/"
+          "title": "Democrats Push Impeachments Over Nvidia Spy Scandal, but the Rule Closing a China Chip Loophole Is Still Suspended",
+          "source": "Thegatewaypundit.com",
+          "url": "https://www.thegatewaypundit.com/2026/12/democrats-push-impeachments-nvidia-spy-scandal-rule-closing/"
         },
         {
-          "title": "U.S. Blacklists 3 Japanese AI Firms over Nvidia Chip Diversion",
-          "source": "Breitbart News",
-          "url": "https://www.breitbart.com/tech/2026/12/22/u-s-blacklists-3-japanese-ai-firms-over-nvidia-chip-diversion/"
+          "title": "PwC boss downed whiskey with Jensen Huang, appeared to slur during speech \u2014 sparking concern over Nvidia auditing process",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/23/business/pwc-boss-downed-whiskey-with-jensen-huang-appeared-to-slur-speech-at-fireside-chat-report/"
         }
       ]
     },
     {
       "ticker": "QQQ",
       "price": {
-        "price": 674.67,
-        "change_pct": -0.49,
-        "volume": 19079787,
-        "avg_volume": 52724306,
-        "volume_ratio": 0.36,
+        "price": 680.84,
+        "change_pct": 0.53,
+        "volume": 18104718,
+        "avg_volume": 52363423,
+        "volume_ratio": 0.35,
         "above_trend_ma": true,
-        "trend_ma": 652.94,
+        "trend_ma": 654.04,
         "trend_ma_days": 15,
         "candles": {
-          "open": 667.98,
-          "high": 675.05,
-          "low": 666.4,
-          "close": 674.67,
-          "prev_open": 679.91,
-          "prev_close": 677.99
+          "open": 679.05,
+          "high": 683.47,
+          "low": 678.54,
+          "close": 680.84,
+          "prev_open": 668.0,
+          "prev_close": 677.26
         }
       },
       "call": {
@@ -131,22 +131,22 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "8 articles in the last 2 days.",
+          "detail": "2 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "10 positive keyword hits vs 1 negative.",
+          "detail": "2 positive keyword hits vs 1 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $674.67 is above its 15-day average ($652.94).",
+          "detail": "Price $680.84 is above its 15-day average ($654.04).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.36x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.35x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -157,50 +157,35 @@
       ],
       "headlines": [
         {
+          "title": "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/6da6b7ae96771c9a"
+        },
+        {
           "title": "Why Anthropic has crushed the broader AI trade since its November IPO",
           "source": "Business Insider",
           "url": "https://www.businessinsider.com/anthropic-stock-crushed-ai-trade-nadsaq-100-inclusion-2026-12"
-        },
-        {
-          "title": "Anthropic Stock Has Worst Day Since IPO On First Day In Nasdaq 100",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/8e03e6e6b1ad3c5d"
-        },
-        {
-          "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/business/anthropic-slumps-first-day-in-nasdaq-100-index-driven-support-put-test-6729646"
-        },
-        {
-          "title": "QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/b4f3c8d83ea1ea67"
-        },
-        {
-          "title": "Anthropic slumps on first day in Nasdaq 100",
-          "source": "RTE",
-          "url": "https://www.rte.ie/news/business/2026/1221/1603698-anthropic-slumps-on-first-day-in-nasdaq-100/"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 77.76,
-        "change_pct": 0.23,
-        "volume": 7954880,
-        "avg_volume": 7293647,
-        "volume_ratio": 1.09,
+        "price": 78.5,
+        "change_pct": 0.69,
+        "volume": 4439892,
+        "avg_volume": 7730620,
+        "volume_ratio": 0.57,
         "above_trend_ma": true,
-        "trend_ma": 77.57,
+        "trend_ma": 77.37,
         "trend_ma_days": 15,
         "candles": {
-          "open": 77.47,
-          "high": 77.79,
-          "low": 77.37,
-          "close": 77.76,
+          "open": 78.22,
+          "high": 78.57,
+          "low": 78.11,
+          "close": 78.5,
           "prev_open": 77.47,
-          "prev_close": 77.59
+          "prev_close": 77.96
         }
       },
       "call": {
@@ -219,7 +204,7 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "No recent articles found (check API key/quota, or ticker is quiet).",
+          "detail": "1 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -229,12 +214,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $77.76 is above its 15-day average ($77.57).",
+          "detail": "Price $78.5 is above its 15-day average ($77.37).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.09x the recent average -- roughly normal.",
+          "detail": "Volume is 0.57x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -243,114 +228,32 @@
           "signal": "neutral"
         }
       ],
-      "headlines": []
-    },
-    {
-      "ticker": "AMZN",
-      "price": {
-        "price": 272.19,
-        "change_pct": 0.95,
-        "volume": 11439093,
-        "avg_volume": 46947652,
-        "volume_ratio": 0.24,
-        "above_trend_ma": true,
-        "trend_ma": 258.02,
-        "trend_ma_days": 15,
-        "candles": {
-          "open": 273.1,
-          "high": 273.2,
-          "low": 270.01,
-          "close": 272.19,
-          "prev_open": 267.86,
-          "prev_close": 269.62
-        }
-      },
-      "call": {
-        "call": "buy",
-        "positive_signals": 3,
-        "negative_signals": 0,
-        "total_signals": 5,
-        "displayed_call": "buy"
-      },
-      "call_history": [
-        "buy",
-        "hold",
-        "buy"
-      ],
-      "signal_changed_this_run": false,
-      "checklist": [
-        {
-          "label": "News catalyst",
-          "detail": "20 articles in the last 2 days.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Sentiment",
-          "detail": "4 positive keyword hits vs 0 negative.",
-          "signal": "pos"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $272.19 is above its 15-day average ($258.02).",
-          "signal": "pos"
-        },
-        {
-          "label": "Volume",
-          "detail": "Volume is 0.24x the recent average -- unusually light conviction.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Candlestick: hammer",
-          "detail": "Long lower wick with a small body near the day's high -- often signals a bottom forming.",
-          "signal": "pos"
-        }
-      ],
       "headlines": [
         {
-          "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
+          "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/a1af2dfff1df9452"
-        },
-        {
-          "title": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps",
-          "source": "Zerohedge.com",
-          "url": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps"
-        },
-        {
-          "title": "Big Tech's AI spending kept growing this year: Chart",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/f7fdddb77fb9e4d3"
-        },
-        {
-          "title": "The Rose Come Back To Me 2025 1080p AMZN WEB-DL H264-N4B1L",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-rose-come-back-to-me-2025-1080p-amzn-web-dl-h264-n4b1l/"
-        },
-        {
-          "title": "The Advent Calendar S01E22 1080p AMZN WEB-DL H264-Kitsune",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-advent-calendar-s01e22-1080p-amzn-web-dl-h264-kitsune/"
+          "url": "https://biztoc.com/x/eeda60315a6832ac"
         }
       ]
     },
     {
-      "ticker": "GOOG",
+      "ticker": "AMZN",
       "price": {
-        "price": 284.78,
-        "change_pct": -0.38,
-        "volume": 5490595,
-        "avg_volume": 26354047,
-        "volume_ratio": 0.21,
+        "price": 274.21,
+        "change_pct": 0.35,
+        "volume": 13888584,
+        "avg_volume": 46780481,
+        "volume_ratio": 0.3,
         "above_trend_ma": true,
-        "trend_ma": 276.1,
+        "trend_ma": 259.81,
         "trend_ma_days": 15,
         "candles": {
-          "open": 285.68,
-          "high": 286.5,
-          "low": 283.08,
-          "close": 284.78,
-          "prev_open": 290.15,
-          "prev_close": 285.87
+          "open": 274.83,
+          "high": 275.58,
+          "low": 273.16,
+          "close": 274.21,
+          "prev_open": 273.1,
+          "prev_close": 273.24
         }
       },
       "call": {
@@ -369,22 +272,22 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "9 articles in the last 2 days.",
+          "detail": "20 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "13 positive keyword hits vs 0 negative.",
+          "detail": "3 positive keyword hits vs 0 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $284.78 is above its 15-day average ($276.1).",
+          "detail": "Price $274.21 is above its 15-day average ($259.81).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.21x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.3x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -394,6 +297,104 @@
         }
       ],
       "headlines": [
+        {
+          "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/1d2ca9eb90ad62cb"
+        },
+        {
+          "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/835e642198a6abad"
+        },
+        {
+          "title": "A Matter Of Life And Death 2025 720p AMZN WEB-DL H264-Kitsune",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/a-matter-of-life-and-death-2025-720p-amzn-web-dl-h264-kitsune-2/"
+        },
+        {
+          "title": "After Selling Amazon Stock, This Congressman Bought Anthropic and SpaceX",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/b0712e0da95e8aa4"
+        },
+        {
+          "title": "Spinners S01-S02 1080p AMZN WEB-DL H264-BurCyg",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/spinners-s01-s02-1080p-amzn-web-dl-h264-burcyg/"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "price": {
+        "price": 289.2,
+        "change_pct": 1.3,
+        "volume": 7267023,
+        "avg_volume": 26122221,
+        "volume_ratio": 0.28,
+        "above_trend_ma": true,
+        "trend_ma": 276.11,
+        "trend_ma_days": 15,
+        "candles": {
+          "open": 287.38,
+          "high": 289.38,
+          "low": 286.98,
+          "close": 289.2,
+          "prev_open": 285.85,
+          "prev_close": 285.5
+        }
+      },
+      "call": {
+        "call": "buy",
+        "positive_signals": 2,
+        "negative_signals": 0,
+        "total_signals": 5,
+        "displayed_call": "buy"
+      },
+      "call_history": [
+        "buy",
+        "buy",
+        "buy"
+      ],
+      "signal_changed_this_run": false,
+      "checklist": [
+        {
+          "label": "News catalyst",
+          "detail": "7 articles in the last 2 days.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Sentiment",
+          "detail": "8 positive keyword hits vs 0 negative.",
+          "signal": "pos"
+        },
+        {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $289.2 is above its 15-day average ($276.11).",
+          "signal": "pos"
+        },
+        {
+          "label": "Volume",
+          "detail": "Volume is 0.28x the recent average -- unusually light conviction.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        }
+      ],
+      "headlines": [
+        {
+          "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/42fa8b130cc97ea2"
+        },
+        {
+          "title": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet\u2019s Price Cuts Are Working",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/9fb9c1d8d46311b3"
+        },
         {
           "title": "3 things pushing Alphabet higher, potential for a 2026 Santa Claus rally, Huang interview takeaways",
           "source": "Biztoc.com",
@@ -408,16 +409,6 @@
           "title": "Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day",
           "source": "Biztoc.com",
           "url": "https://biztoc.com/x/33ad046cedc04526"
-        },
-        {
-          "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/0e761f94691a742d"
-        },
-        {
-          "title": "Big Tech's AI spending kept growing this year: Chart",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/f7fdddb77fb9e4d3"
         }
       ]
     }
