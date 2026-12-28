@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-25T18:55:07.711928+00:00",
+  "generated_at": "2026-12-28T22:51:31.813667+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 740.23,
-        "change_pct": 0.79,
-        "volume": 27997500,
-        "avg_volume": 56666772,
-        "volume_ratio": 0.49,
+        "price": 738.58,
+        "change_pct": -0.22,
+        "volume": 37379774,
+        "avg_volume": 58135309,
+        "volume_ratio": 0.64,
         "above_trend_ma": true,
-        "trend_ma": 716.5,
+        "trend_ma": 717.36,
         "trend_ma_days": 15,
         "candles": {
-          "open": 736.62,
-          "high": 740.47,
-          "low": 736.27,
-          "close": 740.23,
-          "prev_open": 728.51,
-          "prev_close": 734.44
+          "open": 736.55,
+          "high": 739.12,
+          "low": 734.78,
+          "close": 738.58,
+          "prev_open": 736.62,
+          "prev_close": 740.23
         }
       },
       "call": {
         "call": "hold",
         "positive_signals": 1,
-        "negative_signals": 2,
-        "total_signals": 6,
+        "negative_signals": 0,
+        "total_signals": 5,
         "displayed_call": "hold"
       },
       "call_history": [
@@ -43,76 +43,71 @@
         },
         {
           "label": "Sentiment",
-          "detail": "3 negative keyword hits vs 1 positive.",
-          "signal": "neg"
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $740.23 is above its 15-day average ($716.5).",
+          "detail": "Price $738.58 is above its 15-day average ($717.36).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.49x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.64x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
           "label": "Candlestick",
           "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
           "signal": "neutral"
-        },
-        {
-          "label": "Conflicting signals",
-          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
-          "signal": "neg"
         }
       ],
       "headlines": [
         {
-          "title": "Citadel Canceled At Prime Video After 2 Seasons",
-          "source": "TVLine",
-          "url": "https://www.tvline.com/2356368/citadel-canceled-prime-video-season-3/"
+          "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/f7c1c680b2143a31"
         },
         {
-          "title": "Jensen Huang Was Pounding \u201cLarge Glasses\u201d of Whiskey Onstage Right Before Scandal Broke",
-          "source": "Futurism",
-          "url": "https://futurism.com/artificial-intelligence/jensen-huang-whiskey-scandal"
+          "title": "Mario Cristobal Labels Utah\u2019s Dampier A Different Level",
+          "source": "Sportswiremiami.com",
+          "url": "https://sportswiremiami.com/mario-cristobal-labels-utahs-dampier-a-different-level/"
         },
         {
-          "title": "Technology@2026: AI breakthroughs, humanoid robots, space milestones",
-          "source": "Business Standard",
-          "url": "https://www.business-standard.com/technology/tech-news/technology-2026-ai-breakthroughs-humanoid-robots-space-milestones-126122401319_1.html"
+          "title": "EXCLUSIVE: Radar Reveals the Richard Burton Affair That Left Elizabeth Taylor 'Devastated'",
+          "source": "Radaronline.com",
+          "url": "https://radaronline.com/p/elizabeth-taylor-richard-burton-genevieve-bujold-affair-claims/"
         },
         {
-          "title": "Former UK lawmaker says he was left in the dark over alleged China-Russia spy plot",
-          "source": "VOA News",
-          "url": "https://www.voanews.com/a/former-uk-lawmaker-says-he-was-left-in-the-dark-over-alleged-china-russia-spy-plot-20261224/8239717.html"
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
         },
         {
-          "title": "'Squealing' Todd Blanche turns on Fox News over FBI story and gets burned by his own claim",
-          "source": "Raw Story",
-          "url": "https://www.rawstory.com/todd-blanche-2678840258/"
+          "title": "A Tale of Two Cities: murky, slow-moving BBC costume drama of the old school",
+          "source": "The Irish Times",
+          "url": "https://www.irishtimes.com/culture/tv-radio/2026/12/27/a-tale-of-two-cities-murky-slow-moving-bbc-costume-drama-of-the-old-school/"
         }
       ]
     },
     {
       "ticker": "QQQ",
       "price": {
-        "price": 680.84,
-        "change_pct": 0.53,
-        "volume": 18437100,
-        "avg_volume": 52378588,
-        "volume_ratio": 0.35,
+        "price": 678.67,
+        "change_pct": -0.32,
+        "volume": 27203225,
+        "avg_volume": 53290768,
+        "volume_ratio": 0.51,
         "above_trend_ma": true,
-        "trend_ma": 654.04,
+        "trend_ma": 655.73,
         "trend_ma_days": 15,
         "candles": {
-          "open": 679.05,
-          "high": 683.49,
-          "low": 678.54,
-          "close": 680.84,
-          "prev_open": 668.0,
-          "prev_close": 677.26
+          "open": 676.04,
+          "high": 679.38,
+          "low": 672.19,
+          "close": 678.67,
+          "prev_open": 679.05,
+          "prev_close": 680.84
         }
       },
       "call": {
@@ -131,22 +126,22 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "5 articles in the last 2 days.",
+          "detail": "3 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "3 positive keyword hits vs 0 negative.",
+          "detail": "2 positive keyword hits vs 1 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $680.84 is above its 15-day average ($654.04).",
+          "detail": "Price $678.67 is above its 15-day average ($655.73).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.35x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.51x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -157,50 +152,40 @@
       ],
       "headlines": [
         {
-          "title": "Show HN: EdgeForager is a free open-source AI agent for market research",
-          "source": "Github.com",
-          "url": "https://github.com/weijianzhg/edgeforager"
+          "title": "Academy Securities 2027 Outlook Part I: Geopolitics, Trade, & Cyber",
+          "source": "Zerohedge.com",
+          "url": "https://www.zerohedge.com/markets/academy-securities-2027-outlook-part-i-geopolitics-trade-and-cyber"
         },
         {
-          "title": "Santa Rally: Small Caps Beat the Nasdaq in Midterm Years - iShares Russell 2000 Index Fund (ARCA:IWM)",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/492cb252cd00d38b"
+          "title": "tapewatch added to PyPI",
+          "source": "Pypi.org",
+          "url": "https://pypi.org/project/tapewatch/"
         },
         {
-          "title": "2026 Crypto vs. Stocks Scorecard: What $1,000 in BTC, ETH, XRP, DOGE, SPY, QQQ, Gold Is Worth Now",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/bcefc446bff0546a"
-        },
-        {
-          "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/2bd2670f295aebfd"
-        },
-        {
-          "title": "Index Funds Buy On A Known Date. Should You Get There First? - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/1a752e51ebf2bbd6"
+          "title": "Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight",
+          "source": "Observer",
+          "url": "https://observer.com/2026/12/coinbase-ceo-brian-armstrong-takes-on-stock-exchanges-with-trades-that-stay-open-overnight/"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 78.5,
-        "change_pct": 0.69,
-        "volume": 4453500,
-        "avg_volume": 7730937,
-        "volume_ratio": 0.58,
+        "price": 78.11,
+        "change_pct": -0.5,
+        "volume": 8827979,
+        "avg_volume": 7931728,
+        "volume_ratio": 1.11,
         "above_trend_ma": true,
-        "trend_ma": 77.37,
+        "trend_ma": 77.32,
         "trend_ma_days": 15,
         "candles": {
-          "open": 78.22,
-          "high": 78.57,
-          "low": 78.11,
-          "close": 78.5,
-          "prev_open": 77.47,
-          "prev_close": 77.96
+          "open": 77.71,
+          "high": 78.14,
+          "low": 77.62,
+          "close": 78.11,
+          "prev_open": 78.22,
+          "prev_close": 78.5
         }
       },
       "call": {
@@ -219,7 +204,7 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "1 articles in the last 2 days.",
+          "detail": "No recent articles found (check API key/quota, or ticker is quiet).",
           "signal": "neutral"
         },
         {
@@ -229,12 +214,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $78.5 is above its 15-day average ($77.37).",
+          "detail": "Price $78.11 is above its 15-day average ($77.32).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.58x the recent average -- unusually light conviction.",
+          "detail": "Volume is 1.11x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -243,37 +228,31 @@
           "signal": "neutral"
         }
       ],
-      "headlines": [
-        {
-          "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/eeda60315a6832ac"
-        }
-      ]
+      "headlines": []
     },
     {
       "ticker": "AMZN",
       "price": {
-        "price": 274.21,
-        "change_pct": 0.35,
-        "volume": 13949800,
-        "avg_volume": 46783695,
-        "volume_ratio": 0.3,
+        "price": 274.04,
+        "change_pct": -0.06,
+        "volume": 20812721,
+        "avg_volume": 47083451,
+        "volume_ratio": 0.44,
         "above_trend_ma": true,
-        "trend_ma": 259.81,
+        "trend_ma": 261.11,
         "trend_ma_days": 15,
         "candles": {
-          "open": 274.66,
-          "high": 275.6,
-          "low": 273.15,
-          "close": 274.21,
-          "prev_open": 273.1,
-          "prev_close": 273.24
+          "open": 272.15,
+          "high": 274.95,
+          "low": 271.91,
+          "close": 274.04,
+          "prev_open": 274.66,
+          "prev_close": 274.21
         }
       },
       "call": {
-        "call": "buy",
-        "positive_signals": 2,
+        "call": "hold",
+        "positive_signals": 1,
         "negative_signals": 0,
         "total_signals": 5,
         "displayed_call": "buy"
@@ -281,9 +260,9 @@
       "call_history": [
         "buy",
         "buy",
-        "buy"
+        "hold"
       ],
-      "signal_changed_this_run": false,
+      "signal_changed_this_run": true,
       "checklist": [
         {
           "label": "News catalyst",
@@ -292,17 +271,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "5 positive keyword hits vs 0 negative.",
-          "signal": "pos"
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $274.21 is above its 15-day average ($259.81).",
+          "detail": "Price $274.04 is above its 15-day average ($261.11).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.3x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.44x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -313,55 +292,55 @@
       ],
       "headlines": [
         {
-          "title": "Split Rock 2026 720p AMZN WEB-DL H264-CHORTLE",
+          "title": "Hometown Killer 2018 1080p AMZN WEB-DL H264-KHEZU",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/split-rock-2026-720p-amzn-web-dl-h264-chortle/"
+          "url": "https://post.rlsbb.cc/hometown-killer-2018-1080p-amzn-web-dl-h264-khezu/"
         },
         {
-          "title": "$10,000 in Amazon Stock vs. $10,000 in MELI: Which Could Be Worth More by 2030?",
+          "title": "Stony Island 1978 1080p AMZN WEB-DL H264-SNAKE",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/stony-island-1978-1080p-amzn-web-dl-h264-snake/"
+        },
+        {
+          "title": "Even Lambs Have Teeth 2015 1080p AMZN WEB-DL H264-BiOMA",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/even-lambs-have-teeth-2015-1080p-amzn-web-dl-h264-bioma/"
+        },
+        {
+          "title": "JPMorgan Maps a $595 Billion Hole in Big Tech\u2019s Cash Flow. Bond Buyers Will Have to Help Fill It",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/79d32118b553b293"
+          "url": "https://biztoc.com/x/9c00d6f19d94b0d5"
         },
         {
-          "title": "After Dark 2026 1080p AMZN WEB-DL H264-BobDobbs",
+          "title": "Bridge To Nowhere 1986 1080p AMZN WEB-DL H265-SNAKE",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/after-dark-2026-1080p-amzn-web-dl-h264-bobdobbs/"
-        },
-        {
-          "title": "Wheel Of Fortune S44E073 1080p AMZN WEB-DL H264-Kitsune",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/wheel-of-fortune-s44e073-1080p-amzn-web-dl-h264-kitsune/"
-        },
-        {
-          "title": "Wheel Of Fortune S44E072 1080p AMZN WEB-DL H264-Kitsune",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/wheel-of-fortune-s44e072-1080p-amzn-web-dl-h264-kitsune/"
+          "url": "https://post.rlsbb.cc/bridge-to-nowhere-1986-1080p-amzn-web-dl-h265-snake/"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 289.2,
-        "change_pct": 1.3,
-        "volume": 7330200,
-        "avg_volume": 26125253,
-        "volume_ratio": 0.28,
+        "price": 285.76,
+        "change_pct": -1.19,
+        "volume": 12716171,
+        "avg_volume": 25999277,
+        "volume_ratio": 0.49,
         "above_trend_ma": true,
-        "trend_ma": 276.11,
+        "trend_ma": 276.4,
         "trend_ma_days": 15,
         "candles": {
-          "open": 287.22,
-          "high": 289.39,
-          "low": 286.97,
-          "close": 289.2,
-          "prev_open": 285.85,
-          "prev_close": 285.5
+          "open": 285.3,
+          "high": 287.0,
+          "low": 283.04,
+          "close": 285.76,
+          "prev_open": 287.22,
+          "prev_close": 289.2
         }
       },
       "call": {
-        "call": "buy",
-        "positive_signals": 2,
+        "call": "hold",
+        "positive_signals": 1,
         "negative_signals": 0,
         "total_signals": 5,
         "displayed_call": "buy"
@@ -369,28 +348,28 @@
       "call_history": [
         "buy",
         "buy",
-        "buy"
+        "hold"
       ],
-      "signal_changed_this_run": false,
+      "signal_changed_this_run": true,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "5 articles in the last 2 days.",
+          "detail": "4 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "1 positive keyword hits vs 0 negative.",
-          "signal": "pos"
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $289.2 is above its 15-day average ($276.11).",
+          "detail": "Price $285.76 is above its 15-day average ($276.4).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.28x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.49x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -401,29 +380,24 @@
       ],
       "headlines": [
         {
-          "title": "Nvidia bet big on the future. Apple's business is winning in the present.",
+          "title": "JPMorgan Maps a $595 Billion Hole in Big Tech\u2019s Cash Flow. Bond Buyers Will Have to Help Fill It",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/9c00d6f19d94b0d5"
+        },
+        {
+          "title": "An investment bank flags 9 tech stocks to buy in a \u2018make-or-break year\u2019 for the AI trade",
+          "source": "Business Insider",
+          "url": "https://www.businessinsider.com/ai-tech-stocks-to-buy-in-2027-rbrk-amzn-2026-12"
+        },
+        {
+          "title": "\u201cMultiple sources\u201d give superb news on Chelsea striker after injury",
+          "source": "Talk Chelsea",
+          "url": "https://www.talkchelsea.net/injury-news/superb-news-striker-injury-multiple-sources/"
+        },
+        {
+          "title": "Google Gemini\u7684Gems\u6539\u6210Skills\uff01\u3000\u514d\u8cbb\u5e33\u865f\u4e5f\u80fd\u4f7f\u7528",
           "source": "Yahoo Entertainment",
-          "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html"
-        },
-        {
-          "title": "patchtrail added to PyPI",
-          "source": "Pypi.org",
-          "url": "https://pypi.org/project/patchtrail/"
-        },
-        {
-          "title": "Netflix, Disney+, and HBO Max are chasing TikTok \u2014 but YouTube remains the real threat",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/b3e4b51a48214d96"
-        },
-        {
-          "title": "The Tragedy of WebRTC",
-          "source": "Pion.ly",
-          "url": "https://pion.ly/blog/the-tragedy-of-webrtc/"
-        },
-        {
-          "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/42fa8b130cc97ea2"
+          "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_373c4cc7-5906-4504-a6b7-c0b4892fa069"
         }
       ]
     }
