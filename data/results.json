@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-28T22:51:31.813667+00:00",
+  "generated_at": "2026-12-29T20:17:10.743767+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 738.58,
-        "change_pct": -0.22,
-        "volume": 37379774,
-        "avg_volume": 58135309,
-        "volume_ratio": 0.64,
+        "price": 736.18,
+        "change_pct": -0.32,
+        "volume": 21367661,
+        "avg_volume": 57279596,
+        "volume_ratio": 0.37,
         "above_trend_ma": true,
-        "trend_ma": 717.36,
+        "trend_ma": 718.52,
         "trend_ma_days": 15,
         "candles": {
-          "open": 736.55,
-          "high": 739.12,
-          "low": 734.78,
-          "close": 738.58,
-          "prev_open": 736.62,
-          "prev_close": 740.23
+          "open": 737.67,
+          "high": 738.67,
+          "low": 734.55,
+          "close": 736.18,
+          "prev_open": 736.55,
+          "prev_close": 738.58
         }
       },
       "call": {
         "call": "hold",
         "positive_signals": 1,
-        "negative_signals": 0,
-        "total_signals": 5,
+        "negative_signals": 2,
+        "total_signals": 6,
         "displayed_call": "hold"
       },
       "call_history": [
@@ -38,7 +38,100 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "19 articles in the last 2 days.",
+          "detail": "20 articles in the last 2 days.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Sentiment",
+          "detail": "1 negative keyword hits vs 0 positive.",
+          "signal": "neg"
+        },
+        {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $736.18 is above its 15-day average ($718.52).",
+          "signal": "pos"
+        },
+        {
+          "label": "Volume",
+          "detail": "Volume is 0.37x the recent average -- unusually light conviction.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Conflicting signals",
+          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
+          "signal": "neg"
+        }
+      ],
+      "headlines": [
+        {
+          "title": "Here's What Happened Today: Monday",
+          "source": "TheJournal.ie",
+          "url": "https://www.thejournal.ie/heres-what-happened-today-monday-96-7270587-Dec2026/"
+        },
+        {
+          "title": "Kit Harington Thinks the Bond Finalists Were Too White",
+          "source": "Vulture",
+          "url": "https://www.vulture.com/article/kit-harington-thinks-the-bond-finalists-were-too-white.html"
+        },
+        {
+          "title": "Suitcase crammed with court files rips lid off Trump's ruthless deportation machine",
+          "source": "Raw Story",
+          "url": "https://www.rawstory.com/deportations/"
+        },
+        {
+          "title": "The US and Cuba's fraught diplomacy stretches back more than a century",
+          "source": "ABC News (AU)",
+          "url": "https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540"
+        },
+        {
+          "title": "Liam Neeson's New CIA Thriller Sets Hulu Release Date",
+          "source": "Screen Rant",
+          "url": "https://screenrant.com/liam-neeson-the-fix-hulu-streaming-release-january-2027/"
+        }
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "price": {
+        "price": 674.48,
+        "change_pct": -0.62,
+        "volume": 16836132,
+        "avg_volume": 52448407,
+        "volume_ratio": 0.32,
+        "above_trend_ma": true,
+        "trend_ma": 657.83,
+        "trend_ma_days": 15,
+        "candles": {
+          "open": 676.47,
+          "high": 679.33,
+          "low": 673.29,
+          "close": 674.48,
+          "prev_open": 676.19,
+          "prev_close": 678.67
+        }
+      },
+      "call": {
+        "call": "hold",
+        "positive_signals": 1,
+        "negative_signals": 0,
+        "total_signals": 5,
+        "displayed_call": "buy"
+      },
+      "call_history": [
+        "buy",
+        "buy",
+        "hold"
+      ],
+      "signal_changed_this_run": true,
+      "checklist": [
+        {
+          "label": "News catalyst",
+          "detail": "3 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -48,12 +141,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $738.58 is above its 15-day average ($717.36).",
+          "detail": "Price $674.48 is above its 15-day average ($657.83).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.64x the recent average -- roughly normal.",
+          "detail": "Volume is 0.32x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -64,93 +157,10 @@
       ],
       "headlines": [
         {
-          "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
+          "title": "Chip Exports Bill In Focus As Attention Shifts To CES, Anthropic Lockup Expiry In January",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/f7c1c680b2143a31"
+          "url": "https://biztoc.com/x/e542136f44d9b378"
         },
-        {
-          "title": "Mario Cristobal Labels Utah\u2019s Dampier A Different Level",
-          "source": "Sportswiremiami.com",
-          "url": "https://sportswiremiami.com/mario-cristobal-labels-utahs-dampier-a-different-level/"
-        },
-        {
-          "title": "EXCLUSIVE: Radar Reveals the Richard Burton Affair That Left Elizabeth Taylor 'Devastated'",
-          "source": "Radaronline.com",
-          "url": "https://radaronline.com/p/elizabeth-taylor-richard-burton-genevieve-bujold-affair-claims/"
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
-        },
-        {
-          "title": "A Tale of Two Cities: murky, slow-moving BBC costume drama of the old school",
-          "source": "The Irish Times",
-          "url": "https://www.irishtimes.com/culture/tv-radio/2026/12/27/a-tale-of-two-cities-murky-slow-moving-bbc-costume-drama-of-the-old-school/"
-        }
-      ]
-    },
-    {
-      "ticker": "QQQ",
-      "price": {
-        "price": 678.67,
-        "change_pct": -0.32,
-        "volume": 27203225,
-        "avg_volume": 53290768,
-        "volume_ratio": 0.51,
-        "above_trend_ma": true,
-        "trend_ma": 655.73,
-        "trend_ma_days": 15,
-        "candles": {
-          "open": 676.04,
-          "high": 679.38,
-          "low": 672.19,
-          "close": 678.67,
-          "prev_open": 679.05,
-          "prev_close": 680.84
-        }
-      },
-      "call": {
-        "call": "buy",
-        "positive_signals": 2,
-        "negative_signals": 0,
-        "total_signals": 5,
-        "displayed_call": "buy"
-      },
-      "call_history": [
-        "buy",
-        "buy",
-        "buy"
-      ],
-      "signal_changed_this_run": false,
-      "checklist": [
-        {
-          "label": "News catalyst",
-          "detail": "3 articles in the last 2 days.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Sentiment",
-          "detail": "2 positive keyword hits vs 1 negative.",
-          "signal": "pos"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $678.67 is above its 15-day average ($655.73).",
-          "signal": "pos"
-        },
-        {
-          "label": "Volume",
-          "detail": "Volume is 0.51x the recent average -- unusually light conviction.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Candlestick",
-          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
-          "signal": "neutral"
-        }
-      ],
-      "headlines": [
         {
           "title": "Academy Securities 2027 Outlook Part I: Geopolitics, Trade, & Cyber",
           "source": "Zerohedge.com",
@@ -160,32 +170,27 @@
           "title": "tapewatch added to PyPI",
           "source": "Pypi.org",
           "url": "https://pypi.org/project/tapewatch/"
-        },
-        {
-          "title": "Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight",
-          "source": "Observer",
-          "url": "https://observer.com/2026/12/coinbase-ceo-brian-armstrong-takes-on-stock-exchanges-with-trades-that-stay-open-overnight/"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 78.11,
-        "change_pct": -0.5,
-        "volume": 8827979,
-        "avg_volume": 7931728,
-        "volume_ratio": 1.11,
+        "price": 77.96,
+        "change_pct": -0.19,
+        "volume": 6867169,
+        "avg_volume": 7906599,
+        "volume_ratio": 0.87,
         "above_trend_ma": true,
-        "trend_ma": 77.32,
+        "trend_ma": 77.28,
         "trend_ma_days": 15,
         "candles": {
-          "open": 77.71,
-          "high": 78.14,
-          "low": 77.62,
-          "close": 78.11,
-          "prev_open": 78.22,
-          "prev_close": 78.5
+          "open": 78.12,
+          "high": 78.21,
+          "low": 77.88,
+          "close": 77.96,
+          "prev_open": 77.66,
+          "prev_close": 78.11
         }
       },
       "call": {
@@ -214,12 +219,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $78.11 is above its 15-day average ($77.32).",
+          "detail": "Price $77.96 is above its 15-day average ($77.28).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.11x the recent average -- roughly normal.",
+          "detail": "Volume is 0.87x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -233,36 +238,36 @@
     {
       "ticker": "AMZN",
       "price": {
-        "price": 274.04,
-        "change_pct": -0.06,
-        "volume": 20812721,
-        "avg_volume": 47083451,
-        "volume_ratio": 0.44,
+        "price": 273.69,
+        "change_pct": -0.13,
+        "volume": 12179175,
+        "avg_volume": 46264389,
+        "volume_ratio": 0.26,
         "above_trend_ma": true,
-        "trend_ma": 261.11,
+        "trend_ma": 262.34,
         "trend_ma_days": 15,
         "candles": {
-          "open": 272.15,
-          "high": 274.95,
-          "low": 271.91,
-          "close": 274.04,
-          "prev_open": 274.66,
-          "prev_close": 274.21
+          "open": 273.25,
+          "high": 274.63,
+          "low": 272.37,
+          "close": 273.69,
+          "prev_open": 272.14,
+          "prev_close": 274.04
         }
       },
       "call": {
-        "call": "hold",
-        "positive_signals": 1,
+        "call": "buy",
+        "positive_signals": 2,
         "negative_signals": 0,
         "total_signals": 5,
         "displayed_call": "buy"
       },
       "call_history": [
         "buy",
-        "buy",
-        "hold"
+        "hold",
+        "buy"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
@@ -271,17 +276,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
-          "signal": "neutral"
+          "detail": "2 positive keyword hits vs 1 negative.",
+          "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $274.04 is above its 15-day average ($261.11).",
+          "detail": "Price $273.69 is above its 15-day average ($262.34).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.44x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.26x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -292,50 +297,50 @@
       ],
       "headlines": [
         {
-          "title": "Hometown Killer 2018 1080p AMZN WEB-DL H264-KHEZU",
+          "title": "The Suspicions Of Mr Whicher S01 1080p AMZN WEB-DL H 265-SNAKE",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/hometown-killer-2018-1080p-amzn-web-dl-h264-khezu/"
+          "url": "https://post.rlsbb.cc/the-suspicions-of-mr-whicher-s01-1080p-amzn-web-dl-h-265-snake/"
         },
         {
-          "title": "Stony Island 1978 1080p AMZN WEB-DL H264-SNAKE",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/stony-island-1978-1080p-amzn-web-dl-h264-snake/"
+          "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+          "source": "InfoQ.com",
+          "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/"
         },
         {
-          "title": "Even Lambs Have Teeth 2015 1080p AMZN WEB-DL H264-BiOMA",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/even-lambs-have-teeth-2015-1080p-amzn-web-dl-h264-bioma/"
-        },
-        {
-          "title": "JPMorgan Maps a $595 Billion Hole in Big Tech\u2019s Cash Flow. Bond Buyers Will Have to Help Fill It",
+          "title": "Stock Of The Year: Apple",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/9c00d6f19d94b0d5"
+          "url": "https://biztoc.com/x/542cebda9498ff4d"
         },
         {
-          "title": "Bridge To Nowhere 1986 1080p AMZN WEB-DL H265-SNAKE",
-          "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/bridge-to-nowhere-1986-1080p-amzn-web-dl-h265-snake/"
+          "title": "Even on the Worst Day to Buy Amazon in the Dot-Com Bubble, $1,000 Still Became More Than $45,000",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/d83cb56672398341"
+        },
+        {
+          "title": "AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/299b25ae17de2ad2"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 285.76,
-        "change_pct": -1.19,
-        "volume": 12716171,
-        "avg_volume": 25999277,
-        "volume_ratio": 0.49,
+        "price": 282.08,
+        "change_pct": -1.29,
+        "volume": 9199967,
+        "avg_volume": 25620175,
+        "volume_ratio": 0.36,
         "above_trend_ma": true,
-        "trend_ma": 276.4,
+        "trend_ma": 276.27,
         "trend_ma_days": 15,
         "candles": {
-          "open": 285.3,
-          "high": 287.0,
-          "low": 283.04,
-          "close": 285.76,
-          "prev_open": 287.22,
-          "prev_close": 289.2
+          "open": 284.82,
+          "high": 286.2,
+          "low": 280.74,
+          "close": 282.08,
+          "prev_open": 285.47,
+          "prev_close": 285.76
         }
       },
       "call": {
@@ -343,18 +348,18 @@
         "positive_signals": 1,
         "negative_signals": 0,
         "total_signals": 5,
-        "displayed_call": "buy"
+        "displayed_call": "hold"
       },
       "call_history": [
         "buy",
-        "buy",
+        "hold",
         "hold"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "4 articles in the last 2 days.",
+          "detail": "6 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -364,12 +369,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $285.76 is above its 15-day average ($276.4).",
+          "detail": "Price $282.08 is above its 15-day average ($276.27).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.49x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.36x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -379,6 +384,16 @@
         }
       ],
       "headlines": [
+        {
+          "title": "Alphabet Stock Has Plenty of Wall Street Support. But There\u2019s a Catch",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/c69d96418c7e2608"
+        },
+        {
+          "title": "Musk says newly claimed Trump Accounts will get free SpaceX stock soon",
+          "source": "Yahoo Entertainment",
+          "url": "https://finance.yahoo.com/technology/article/musk-says-millions-of-newly-claimed-trump-accounts-will-get-free-spacex-stock-as-soon-as-possible-133437178.html"
+        },
         {
           "title": "JPMorgan Maps a $595 Billion Hole in Big Tech\u2019s Cash Flow. Bond Buyers Will Have to Help Fill It",
           "source": "Biztoc.com",
@@ -393,11 +408,6 @@
           "title": "\u201cMultiple sources\u201d give superb news on Chelsea striker after injury",
           "source": "Talk Chelsea",
           "url": "https://www.talkchelsea.net/injury-news/superb-news-striker-injury-multiple-sources/"
-        },
-        {
-          "title": "Google Gemini\u7684Gems\u6539\u6210Skills\uff01\u3000\u514d\u8cbb\u5e33\u865f\u4e5f\u80fd\u4f7f\u7528",
-          "source": "Yahoo Entertainment",
-          "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_373c4cc7-5906-4504-a6b7-c0b4892fa069"
         }
       ]
     }
