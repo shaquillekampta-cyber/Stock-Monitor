@@ -1,25 +1,191 @@
 {
-  "generated_at": "2026-12-29T20:17:10.743767+00:00",
+  "generated_at": "2026-12-30T23:49:49.058246+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 736.18,
-        "change_pct": -0.32,
-        "volume": 21367661,
-        "avg_volume": 57279596,
-        "volume_ratio": 0.37,
+        "price": 729.61,
+        "change_pct": -0.9,
+        "volume": 49914194,
+        "avg_volume": 57293619,
+        "volume_ratio": 0.87,
         "above_trend_ma": true,
-        "trend_ma": 718.52,
+        "trend_ma": 719.03,
         "trend_ma_days": 15,
         "candles": {
-          "open": 737.67,
-          "high": 738.67,
-          "low": 734.55,
-          "close": 736.18,
-          "prev_open": 736.55,
-          "prev_close": 738.58
+          "open": 736.42,
+          "high": 736.98,
+          "low": 726.93,
+          "close": 729.61,
+          "prev_open": 737.67,
+          "prev_close": 736.27
+        }
+      },
+      "call": {
+        "call": "hold",
+        "positive_signals": 1,
+        "negative_signals": 0,
+        "total_signals": 5,
+        "displayed_call": "hold"
+      },
+      "call_history": [
+        "hold",
+        "hold",
+        "hold"
+      ],
+      "signal_changed_this_run": false,
+      "checklist": [
+        {
+          "label": "News catalyst",
+          "detail": "20 articles in the last 2 days.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Sentiment",
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $729.61 is above its 15-day average ($719.03).",
+          "signal": "pos"
+        },
+        {
+          "label": "Volume",
+          "detail": "Volume is 0.87x the recent average -- roughly normal.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        }
+      ],
+      "headlines": [
+        {
+          "title": "U.S. officials unable to find a Cuban leader willing to align with Trump",
+          "source": "Yahoo Entertainment",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-says-wants-free-cuba-232800142.html"
+        },
+        {
+          "title": "Kevin Feige Explains The MCU\u2019s New \u201cCanon Map\u201d Ahead Of Franchise Reset",
+          "source": "Screen Rant",
+          "url": "https://screenrant.com/mcu-new-canon-map-reset-kevin-feige-explained/"
+        },
+        {
+          "title": "Congressional and international reactions to US-Cuba tensions",
+          "source": "VOA News",
+          "url": "https://www.voanews.com/a/congressional-and-international-reactions-to-us-cuba-tensions/8241536.html"
+        },
+        {
+          "title": "Google says hacker stole code of two Gemini AI models",
+          "source": "iTnews",
+          "url": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291"
+        },
+        {
+          "title": "Someone just showed how an Amazon Fire TV remote can spy on you",
+          "source": "MakeUseOf",
+          "url": "https://www.makeuseof.com/someone-showed-how-amazon-fire-tv-remote-can-spy-on-you/"
+        }
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "price": {
+        "price": 669.63,
+        "change_pct": -0.75,
+        "volume": 29609309,
+        "avg_volume": 51639083,
+        "volume_ratio": 0.57,
+        "above_trend_ma": true,
+        "trend_ma": 659.25,
+        "trend_ma_days": 15,
+        "candles": {
+          "open": 676.36,
+          "high": 677.92,
+          "low": 665.42,
+          "close": 669.63,
+          "prev_open": 676.47,
+          "prev_close": 674.72
+        }
+      },
+      "call": {
+        "call": "hold",
+        "positive_signals": 1,
+        "negative_signals": 0,
+        "total_signals": 5,
+        "displayed_call": "hold"
+      },
+      "call_history": [
+        "buy",
+        "hold",
+        "hold"
+      ],
+      "signal_changed_this_run": false,
+      "checklist": [
+        {
+          "label": "News catalyst",
+          "detail": "3 articles in the last 2 days.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Sentiment",
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Trend (15-day, swing window)",
+          "detail": "Price $669.63 is above its 15-day average ($659.25).",
+          "signal": "pos"
+        },
+        {
+          "label": "Volume",
+          "detail": "Volume is 0.57x the recent average -- unusually light conviction.",
+          "signal": "neutral"
+        },
+        {
+          "label": "Candlestick",
+          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
+          "signal": "neutral"
+        }
+      ],
+      "headlines": [
+        {
+          "title": "Judge Blocks Coinbase and Kalshi Stock Perps. What Happens to Open Trades?",
+          "source": "newsBTC",
+          "url": "https://www.newsbtc.com/news/coinbase-kalshi-stock-perps-court-order/"
+        },
+        {
+          "title": "Amazon shares are doing something unusual",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
+        },
+        {
+          "title": "Chip Exports Bill In Focus As Attention Shifts To CES, Anthropic Lockup Expiry In January",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/e542136f44d9b378"
+        }
+      ]
+    },
+    {
+      "ticker": "VXUS",
+      "price": {
+        "price": 77.57,
+        "change_pct": -0.51,
+        "volume": 9163183,
+        "avg_volume": 8036999,
+        "volume_ratio": 1.14,
+        "above_trend_ma": true,
+        "trend_ma": 77.2,
+        "trend_ma_days": 15,
+        "candles": {
+          "open": 78.06,
+          "high": 78.12,
+          "low": 77.48,
+          "close": 77.57,
+          "prev_open": 78.13,
+          "prev_close": 77.97
         }
       },
       "call": {
@@ -38,7 +204,7 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "20 articles in the last 2 days.",
+          "detail": "2 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -48,12 +214,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $736.18 is above its 15-day average ($718.52).",
+          "detail": "Price $77.57 is above its 15-day average ($77.2).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.37x the recent average -- unusually light conviction.",
+          "detail": "Volume is 1.14x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -69,203 +235,48 @@
       ],
       "headlines": [
         {
-          "title": "Here's What Happened Today: Monday",
-          "source": "TheJournal.ie",
-          "url": "https://www.thejournal.ie/heres-what-happened-today-monday-96-7270587-Dec2026/"
-        },
-        {
-          "title": "Kit Harington Thinks the Bond Finalists Were Too White",
-          "source": "Vulture",
-          "url": "https://www.vulture.com/article/kit-harington-thinks-the-bond-finalists-were-too-white.html"
-        },
-        {
-          "title": "Suitcase crammed with court files rips lid off Trump's ruthless deportation machine",
-          "source": "Raw Story",
-          "url": "https://www.rawstory.com/deportations/"
-        },
-        {
-          "title": "The US and Cuba's fraught diplomacy stretches back more than a century",
-          "source": "ABC News (AU)",
-          "url": "https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540"
-        },
-        {
-          "title": "Liam Neeson's New CIA Thriller Sets Hulu Release Date",
-          "source": "Screen Rant",
-          "url": "https://screenrant.com/liam-neeson-the-fix-hulu-streaming-release-january-2027/"
-        }
-      ]
-    },
-    {
-      "ticker": "QQQ",
-      "price": {
-        "price": 674.48,
-        "change_pct": -0.62,
-        "volume": 16836132,
-        "avg_volume": 52448407,
-        "volume_ratio": 0.32,
-        "above_trend_ma": true,
-        "trend_ma": 657.83,
-        "trend_ma_days": 15,
-        "candles": {
-          "open": 676.47,
-          "high": 679.33,
-          "low": 673.29,
-          "close": 674.48,
-          "prev_open": 676.19,
-          "prev_close": 678.67
-        }
-      },
-      "call": {
-        "call": "hold",
-        "positive_signals": 1,
-        "negative_signals": 0,
-        "total_signals": 5,
-        "displayed_call": "buy"
-      },
-      "call_history": [
-        "buy",
-        "buy",
-        "hold"
-      ],
-      "signal_changed_this_run": true,
-      "checklist": [
-        {
-          "label": "News catalyst",
-          "detail": "3 articles in the last 2 days.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Sentiment",
-          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $674.48 is above its 15-day average ($657.83).",
-          "signal": "pos"
-        },
-        {
-          "label": "Volume",
-          "detail": "Volume is 0.32x the recent average -- unusually light conviction.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Candlestick",
-          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
-          "signal": "neutral"
-        }
-      ],
-      "headlines": [
-        {
-          "title": "Chip Exports Bill In Focus As Attention Shifts To CES, Anthropic Lockup Expiry In January",
+          "title": "We Asked ChatGPT How It Would Invest $10,000 in 2027. Here's What It Picked",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/e542136f44d9b378"
+          "url": "https://biztoc.com/x/936be7ee542c549e"
         },
         {
-          "title": "Academy Securities 2027 Outlook Part I: Geopolitics, Trade, & Cyber",
-          "source": "Zerohedge.com",
-          "url": "https://www.zerohedge.com/markets/academy-securities-2027-outlook-part-i-geopolitics-trade-and-cyber"
-        },
-        {
-          "title": "tapewatch added to PyPI",
-          "source": "Pypi.org",
-          "url": "https://pypi.org/project/tapewatch/"
+          "title": "We Asked ChatGPT How It Would Invest $10,000 in 2027. Here's What It Picked - Vanguard Total Bond Market ETF\u2026",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/c6557d387528d58b"
         }
       ]
     },
     {
-      "ticker": "VXUS",
+      "ticker": "AMZN",
       "price": {
-        "price": 77.96,
-        "change_pct": -0.19,
-        "volume": 6867169,
-        "avg_volume": 7906599,
-        "volume_ratio": 0.87,
+        "price": 271.84,
+        "change_pct": -0.78,
+        "volume": 24244334,
+        "avg_volume": 43507793,
+        "volume_ratio": 0.56,
         "above_trend_ma": true,
-        "trend_ma": 77.28,
+        "trend_ma": 263.19,
         "trend_ma_days": 15,
         "candles": {
-          "open": 78.12,
-          "high": 78.21,
-          "low": 77.88,
-          "close": 77.96,
-          "prev_open": 77.66,
-          "prev_close": 78.11
+          "open": 274.22,
+          "high": 275.43,
+          "low": 269.94,
+          "close": 271.84,
+          "prev_open": 273.29,
+          "prev_close": 273.99
         }
       },
       "call": {
         "call": "hold",
-        "positive_signals": 1,
-        "negative_signals": 0,
+        "positive_signals": 2,
+        "negative_signals": 1,
         "total_signals": 5,
         "displayed_call": "hold"
       },
       "call_history": [
         "hold",
-        "hold",
-        "hold"
-      ],
-      "signal_changed_this_run": false,
-      "checklist": [
-        {
-          "label": "News catalyst",
-          "detail": "No recent articles found (check API key/quota, or ticker is quiet).",
-          "signal": "neutral"
-        },
-        {
-          "label": "Sentiment",
-          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Trend (15-day, swing window)",
-          "detail": "Price $77.96 is above its 15-day average ($77.28).",
-          "signal": "pos"
-        },
-        {
-          "label": "Volume",
-          "detail": "Volume is 0.87x the recent average -- roughly normal.",
-          "signal": "neutral"
-        },
-        {
-          "label": "Candlestick",
-          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
-          "signal": "neutral"
-        }
-      ],
-      "headlines": []
-    },
-    {
-      "ticker": "AMZN",
-      "price": {
-        "price": 273.69,
-        "change_pct": -0.13,
-        "volume": 12179175,
-        "avg_volume": 46264389,
-        "volume_ratio": 0.26,
-        "above_trend_ma": true,
-        "trend_ma": 262.34,
-        "trend_ma_days": 15,
-        "candles": {
-          "open": 273.25,
-          "high": 274.63,
-          "low": 272.37,
-          "close": 273.69,
-          "prev_open": 272.14,
-          "prev_close": 274.04
-        }
-      },
-      "call": {
-        "call": "buy",
-        "positive_signals": 2,
-        "negative_signals": 0,
-        "total_signals": 5,
-        "displayed_call": "buy"
-      },
-      "call_history": [
         "buy",
-        "hold",
-        "buy"
+        "hold"
       ],
       "signal_changed_this_run": false,
       "checklist": [
@@ -276,71 +287,71 @@
         },
         {
           "label": "Sentiment",
-          "detail": "2 positive keyword hits vs 1 negative.",
+          "detail": "3 positive keyword hits vs 0 negative.",
           "signal": "pos"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $273.69 is above its 15-day average ($262.34).",
+          "detail": "Price $271.84 is above its 15-day average ($263.19).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.26x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.56x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
-          "label": "Candlestick",
-          "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
-          "signal": "neutral"
+          "label": "Candlestick: bearish engulfing",
+          "detail": "Today's decline fully engulfs yesterday's gain -- a common bearish reversal signal.",
+          "signal": "neg"
         }
       ],
       "headlines": [
         {
-          "title": "The Suspicions Of Mr Whicher S01 1080p AMZN WEB-DL H 265-SNAKE",
+          "title": "Police Hunt Sweden S01E12 1080p AMZN WEB-DL H264-NORViNE",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-suspicions-of-mr-whicher-s01-1080p-amzn-web-dl-h-265-snake/"
+          "url": "https://post.rlsbb.cc/police-hunt-sweden-s01e12-1080p-amzn-web-dl-h264-norvine/"
         },
         {
-          "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-          "source": "InfoQ.com",
-          "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/"
+          "title": "Wheel Of Fortune S44E76 1080p AMZN WEB-DL H264-Kitsune",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/wheel-of-fortune-s44e076-1080p-amzn-web-dl-h264-kitsune/"
         },
         {
-          "title": "Stock Of The Year: Apple",
+          "title": "Fixation 2022 1080p AMZN WEB-DL H264-cinepth",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/fixation-2022-1080p-amzn-web-dl-h264-cinepth/"
+        },
+        {
+          "title": "Dont Let The Devil Take Another Day 2020 720p AMZN WEB-DL H264-FLUX",
+          "source": "Rlsbb.cc",
+          "url": "https://post.rlsbb.cc/dont-let-the-devil-take-another-day-2020-720p-amzn-web-dl-h264-flux/"
+        },
+        {
+          "title": "The AI trade has swallowed the stock market. Investors are barely noticing",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/542cebda9498ff4d"
-        },
-        {
-          "title": "Even on the Worst Day to Buy Amazon in the Dot-Com Bubble, $1,000 Still Became More Than $45,000",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/d83cb56672398341"
-        },
-        {
-          "title": "AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/299b25ae17de2ad2"
+          "url": "https://biztoc.com/x/4ac5acc8d29fa5a4"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 282.08,
-        "change_pct": -1.29,
-        "volume": 9199967,
-        "avg_volume": 25620175,
-        "volume_ratio": 0.36,
+        "price": 278.39,
+        "change_pct": -1.19,
+        "volume": 13745011,
+        "avg_volume": 23321439,
+        "volume_ratio": 0.59,
         "above_trend_ma": true,
-        "trend_ma": 276.27,
+        "trend_ma": 276.14,
         "trend_ma_days": 15,
         "candles": {
-          "open": 284.82,
-          "high": 286.2,
-          "low": 280.74,
-          "close": 282.08,
-          "prev_open": 285.47,
-          "prev_close": 285.76
+          "open": 281.14,
+          "high": 281.5,
+          "low": 276.23,
+          "close": 278.39,
+          "prev_open": 284.82,
+          "prev_close": 281.75
         }
       },
       "call": {
@@ -351,7 +362,7 @@
         "displayed_call": "hold"
       },
       "call_history": [
-        "buy",
+        "hold",
         "hold",
         "hold"
       ],
@@ -359,7 +370,7 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "6 articles in the last 2 days.",
+          "detail": "9 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -369,12 +380,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $282.08 is above its 15-day average ($276.27).",
+          "detail": "Price $278.39 is above its 15-day average ($276.14).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.36x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.59x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -385,29 +396,29 @@
       ],
       "headlines": [
         {
-          "title": "Alphabet Stock Has Plenty of Wall Street Support. But There\u2019s a Catch",
+          "title": "How Google's Gemini hack is a 'double-edged sword' for AI adoption",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/c69d96418c7e2608"
+          "url": "https://biztoc.com/x/e8e65f866d19fe8b"
         },
         {
-          "title": "Musk says newly claimed Trump Accounts will get free SpaceX stock soon",
+          "title": "5 things to watch on the ASX 200 on Wednesday",
+          "source": "Motley Fool Australia",
+          "url": "https://www.fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026/"
+        },
+        {
+          "title": "Google says hacker stole code from 2 Gemini AI models",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/610654e92e6d9bab"
+        },
+        {
+          "title": "1 Stock That Could Deliver Monster Returns in 2027",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/9372455fe6f70d0a"
+        },
+        {
+          "title": "Google discloses Christmas breach that exposed code for 2 Gemini AI models",
           "source": "Yahoo Entertainment",
-          "url": "https://finance.yahoo.com/technology/article/musk-says-millions-of-newly-claimed-trump-accounts-will-get-free-spacex-stock-as-soon-as-possible-133437178.html"
-        },
-        {
-          "title": "JPMorgan Maps a $595 Billion Hole in Big Tech\u2019s Cash Flow. Bond Buyers Will Have to Help Fill It",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/9c00d6f19d94b0d5"
-        },
-        {
-          "title": "An investment bank flags 9 tech stocks to buy in a \u2018make-or-break year\u2019 for the AI trade",
-          "source": "Business Insider",
-          "url": "https://www.businessinsider.com/ai-tech-stocks-to-buy-in-2027-rbrk-amzn-2026-12"
-        },
-        {
-          "title": "\u201cMultiple sources\u201d give superb news on Chelsea striker after injury",
-          "source": "Talk Chelsea",
-          "url": "https://www.talkchelsea.net/injury-news/superb-news-striker-injury-multiple-sources/"
+          "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1503e88e-5219-4eb9-b042-aa7f4d5c50b4"
         }
       ]
     }
