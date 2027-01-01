@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31T20:04:10.301822+00:00",
+  "generated_at": "2027-01-01T20:15:37.661457+00:00",
   "swing_window": "2-6 weeks",
   "tickers": [
     {
       "ticker": "SPY",
       "price": {
-        "price": 722.18,
-        "change_pct": -1.02,
-        "volume": 29208247,
-        "avg_volume": 56637279,
-        "volume_ratio": 0.52,
+        "price": 723.41,
+        "change_pct": -0.85,
+        "volume": 65456400,
+        "avg_volume": 57500330,
+        "volume_ratio": 1.14,
         "above_trend_ma": true,
-        "trend_ma": 719.02,
+        "trend_ma": 719.1,
         "trend_ma_days": 15,
         "candles": {
           "open": 728.3,
           "high": 729.18,
           "low": 718.71,
-          "close": 722.18,
+          "close": 723.41,
           "prev_open": 736.42,
           "prev_close": 729.61
         }
@@ -27,14 +27,14 @@
         "positive_signals": 2,
         "negative_signals": 0,
         "total_signals": 5,
-        "displayed_call": "hold"
+        "displayed_call": "buy"
       },
       "call_history": [
         "hold",
-        "hold",
+        "buy",
         "buy"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
@@ -48,12 +48,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $722.18 is above its 15-day average ($719.02).",
+          "detail": "Price $723.41 is above its 15-day average ($719.1).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.52x the recent average -- unusually light conviction.",
+          "detail": "Volume is 1.14x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -64,48 +64,48 @@
       ],
       "headlines": [
         {
-          "title": "Trump Reportedly Dismissed Jensen Huang China Spy Affair as \u2018Trivial Sex Scandal\u2019 When First Warned and Asked to See a Pic of Mistress",
-          "source": "Mediaite",
-          "url": "https://www.mediaite.com/media/news/trump-reportedly-dismissed-jensen-huang-china-spy-affair-as-trivial-sex-scandal-when-first-warned-and-asked-to-see-a-pic-of-mistress/"
+          "title": "AI dreams take stage at CES exhibit but fears lurk in background",
+          "source": "Digital Journal",
+          "url": "https://www.digitaljournal.com/article/ai-dreams-take-stage-at-ces-exhibit-but-fears-lurk-in-background/"
         },
         {
-          "title": "EastEnders fans think that Sean\u2019s mystery phone call means Stacey Slater is back",
-          "source": "Thepinknews.com",
-          "url": "https://www.thepinknews.com/2026/12/30/stacey-slater-return-eastenders-sean-phone-call/"
+          "title": "Everything New on Paramount+ in January 2027",
+          "source": "TheWrap",
+          "url": "https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-paramount-january-2027/"
         },
         {
-          "title": "Four Years Ago, I Cooked Up a New Holiday Tradition. This Year, It\u2019s Saving My Life.",
-          "source": "esquire.com",
-          "url": "https://www.esquire.com/food-drink/food/a74818289/nye-tradition-beef-wellington/"
+          "title": "57-Year-Old TV Star\u2019s \u201cWeird\u201d New Scene Sparks Fierce Debate Over Hollywood Double Standards: \u201cMidlife Crisis\u201d",
+          "source": "Boredpanda.com",
+          "url": "https://www.boredpanda.com/david-boreanaz-shirtless-scene-sparks-double-standards-debate/"
         },
         {
-          "title": "Affordable gaming laptop with 20-core Intel CPU, RTX 5060 and 240 Hz QHD+ display gets $950 price cut",
-          "source": "Notebookcheck.net",
-          "url": "https://www.notebookcheck.net/Affordable-gaming-laptop-with-20-core-Intel-CPU-RTX-5060-and-240-Hz-QHD-display-gets-950-price-cut.1492345.0.html"
+          "title": "Hollywood legend Robert Wagner, 96, shares rare health update amid concern from fans",
+          "source": "Page Six",
+          "url": "https://pagesix.com/2026/12/31/celebrity-news/hollywood-legend-robert-wagner-96-shares-rare-health-update-amid-concern-from-fans/"
         },
         {
-          "title": "Maya Jama shows off her curves in a low-cut black dress as she prepares to ring in 2027 after a year which saw her quit Love Island and launch Hollywood takeover with Netflix deal",
-          "source": "Dailymail.com",
-          "url": "https://www.dailymail.com/tvshowbiz/article-16402603/Maya-Jama-curves-low-cut-black-dress-prepares-ring-2027.html"
+          "title": "To Everyone We Lost in 2026",
+          "source": "Observer",
+          "url": "https://observer.com/list/remembering-those-we-lost-in-2026-from-39-years-of-observer/"
         }
       ]
     },
     {
       "ticker": "QQQ",
       "price": {
-        "price": 661.38,
-        "change_pct": -1.23,
-        "volume": 25267652,
-        "avg_volume": 51021772,
-        "volume_ratio": 0.5,
+        "price": 662.52,
+        "change_pct": -1.06,
+        "volume": 34248100,
+        "avg_volume": 51235592,
+        "volume_ratio": 0.67,
         "above_trend_ma": true,
-        "trend_ma": 659.84,
+        "trend_ma": 659.91,
         "trend_ma_days": 15,
         "candles": {
-          "open": 668.35,
+          "open": 668.32,
           "high": 669.53,
           "low": 656.97,
-          "close": 661.38,
+          "close": 662.52,
           "prev_open": 676.37,
           "prev_close": 669.63
         }
@@ -115,18 +115,18 @@
         "positive_signals": 2,
         "negative_signals": 0,
         "total_signals": 5,
-        "displayed_call": "hold"
+        "displayed_call": "buy"
       },
       "call_history": [
         "hold",
-        "hold",
+        "buy",
         "buy"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "4 articles in the last 2 days.",
+          "detail": "5 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -136,12 +136,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $661.38 is above its 15-day average ($659.84).",
+          "detail": "Price $662.52 is above its 15-day average ($659.91).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.5x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.67x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -152,6 +152,21 @@
       ],
       "headlines": [
         {
+          "title": "crewai-flashalpha added to PyPI",
+          "source": "Pypi.org",
+          "url": "https://pypi.org/project/crewai-flashalpha/"
+        },
+        {
+          "title": "gex-explained added to PyPI",
+          "source": "Pypi.org",
+          "url": "https://pypi.org/project/gex-explained/"
+        },
+        {
+          "title": "JEPQ Investors Are Getting Paid, But Are They Actually Making Money? - JPMorgan Nasdaq Equity Premium Income\u2026",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/9a5d3eaab4b59b8b"
+        },
+        {
           "title": "SPY, QQQ, DIA Slip As Santa Claus Rally Hopes Fade, But This Asian Market Has Bucked The Global Sell-Off Trend",
           "source": "Biztoc.com",
           "url": "https://biztoc.com/x/67cab0326eb529ae"
@@ -160,35 +175,25 @@
           "title": "QQQ Is Ending 2026 Up 10% \u2014 Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years",
           "source": "Biztoc.com",
           "url": "https://biztoc.com/x/fe1f79ba405c4af0"
-        },
-        {
-          "title": "Judge Blocks Coinbase and Kalshi Stock Perps. What Happens to Open Trades?",
-          "source": "newsBTC",
-          "url": "https://www.newsbtc.com/news/coinbase-kalshi-stock-perps-court-order/"
-        },
-        {
-          "title": "Amazon shares are doing something unusual",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
         }
       ]
     },
     {
       "ticker": "VXUS",
       "price": {
-        "price": 77.22,
-        "change_pct": -0.45,
-        "volume": 8032761,
-        "avg_volume": 8039780,
-        "volume_ratio": 1.0,
+        "price": 77.28,
+        "change_pct": -0.37,
+        "volume": 9495100,
+        "avg_volume": 8074597,
+        "volume_ratio": 1.18,
         "above_trend_ma": true,
         "trend_ma": 77.08,
         "trend_ma_days": 15,
         "candles": {
-          "open": 77.92,
+          "open": 77.77,
           "high": 77.94,
           "low": 76.97,
-          "close": 77.22,
+          "close": 77.28,
           "prev_open": 78.06,
           "prev_close": 77.57
         }
@@ -196,8 +201,8 @@
       "call": {
         "call": "hold",
         "positive_signals": 1,
-        "negative_signals": 2,
-        "total_signals": 6,
+        "negative_signals": 0,
+        "total_signals": 5,
         "displayed_call": "hold"
       },
       "call_history": [
@@ -209,64 +214,48 @@
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "2 articles in the last 2 days.",
+          "detail": "No recent articles found (check API key/quota, or ticker is quiet).",
           "signal": "neutral"
         },
         {
           "label": "Sentiment",
-          "detail": "1 negative keyword hits vs 0 positive.",
-          "signal": "neg"
+          "detail": "No clear lean -- positive and negative keyword hits are balanced or absent.",
+          "signal": "neutral"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $77.22 is above its 15-day average ($77.08).",
+          "detail": "Price $77.28 is above its 15-day average ($77.08).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 1.0x the recent average -- roughly normal.",
+          "detail": "Volume is 1.18x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
           "label": "Candlestick",
           "detail": "No notable single/two-day candlestick pattern or volume-confirmed breakout today.",
           "signal": "neutral"
-        },
-        {
-          "label": "Conflicting signals",
-          "detail": "News sentiment and price trend disagree -- treat with extra caution.",
-          "signal": "neg"
         }
       ],
-      "headlines": [
-        {
-          "title": "We Asked ChatGPT How It Would Invest $10,000 in 2027. Here's What It Picked",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/936be7ee542c549e"
-        },
-        {
-          "title": "We Asked ChatGPT How It Would Invest $10,000 in 2027. Here's What It Picked - Vanguard Total Bond Market ETF\u2026",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/c6557d387528d58b"
-        }
-      ]
+      "headlines": []
     },
     {
       "ticker": "AMZN",
       "price": {
-        "price": 269.93,
-        "change_pct": -0.7,
-        "volume": 12218108,
-        "avg_volume": 42787438,
-        "volume_ratio": 0.29,
+        "price": 270.02,
+        "change_pct": -0.67,
+        "volume": 24761700,
+        "avg_volume": 43086095,
+        "volume_ratio": 0.57,
         "above_trend_ma": true,
         "trend_ma": 264.02,
         "trend_ma_days": 15,
         "candles": {
-          "open": 271.65,
+          "open": 271.66,
           "high": 271.97,
-          "low": 267.48,
-          "close": 269.93,
+          "low": 267.47,
+          "close": 270.02,
           "prev_open": 274.48,
           "prev_close": 271.84
         }
@@ -279,7 +268,7 @@
         "displayed_call": "hold"
       },
       "call_history": [
-        "buy",
+        "hold",
         "hold",
         "hold"
       ],
@@ -292,17 +281,17 @@
         },
         {
           "label": "Sentiment",
-          "detail": "3 negative keyword hits vs 2 positive.",
+          "detail": "1 negative keyword hits vs 0 positive.",
           "signal": "neg"
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $269.93 is above its 15-day average ($264.02).",
+          "detail": "Price $270.02 is above its 15-day average ($264.02).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.29x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.57x the recent average -- unusually light conviction.",
           "signal": "neutral"
         },
         {
@@ -318,48 +307,48 @@
       ],
       "headlines": [
         {
-          "title": "PAW Patrol Mighty Pups 2018 1080p AMZN WEB-DL H264-Kitsune",
+          "title": "The Christmas Writer 2025 1080p AMZN WEB-DL x264-PTP",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/paw-patrol-mighty-pups-2018-1080p-amzn-web-dl-h264-kitsune/"
+          "url": "https://post.rlsbb.cc/the-christmas-writer-2025-1080p-amzn-web-dl-x264-ptp/"
         },
         {
-          "title": "The Haunting at Jack the Rippers House 2025 1080p AMZN WEB-DL H264-SNAKE",
+          "title": "Creators The Past 2019 1080p AMZN WEB-DL H264-MADSKY",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-haunting-at-jack-the-rippers-house-2025-1080p-amzn-web-dl-h264-snake/"
+          "url": "https://post.rlsbb.cc/creators-the-past-2019-1080p-amzn-web-dl-h264-madsky/"
         },
         {
-          "title": "Wall Street Sees 40% Upside in Amazon. Here\u2019s Why",
+          "title": "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It\u2019s Not Tesla",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/8ef8d53ed7c8e1b4"
+          "url": "https://biztoc.com/x/5e7abeafbba8c60b"
         },
         {
-          "title": "The Flintstones And WWE Stone Age Smackdown 2015 1080p AMZN WEB-DL H264-icarus",
+          "title": "MDA S01-S03 AMZN WEB-DL H264-playWEB",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/the-flintstones-and-wwe-stone-age-smackdown-2015-1080p-amzn-web-dl-h264-icarus/"
+          "url": "https://post.rlsbb.cc/mda-s01-s03-amzn-web-dl-h264-playweb/"
         },
         {
-          "title": "Lost Chapters 2026 1080p AMZN WEB-DL H264-icarus",
+          "title": "Unravelled 2026 1080p AMZN WEB-DL H264-BobDobbs",
           "source": "Rlsbb.cc",
-          "url": "https://post.rlsbb.cc/lost-chapters-2026-1080p-amzn-web-dl-h264-icarus/"
+          "url": "https://post.rlsbb.cc/unravelled-2026-1080p-amzn-web-dl-h264-bobdobbs/"
         }
       ]
     },
     {
       "ticker": "GOOG",
       "price": {
-        "price": 276.92,
-        "change_pct": -0.53,
-        "volume": 7283972,
-        "avg_volume": 22955458,
-        "volume_ratio": 0.32,
+        "price": 277.68,
+        "change_pct": -0.26,
+        "volume": 15005300,
+        "avg_volume": 23139300,
+        "volume_ratio": 0.65,
         "above_trend_ma": true,
-        "trend_ma": 276.02,
+        "trend_ma": 276.08,
         "trend_ma_days": 15,
         "candles": {
-          "open": 276.89,
-          "high": 278.25,
-          "low": 274.67,
-          "close": 276.92,
+          "open": 277.0,
+          "high": 278.3,
+          "low": 274.64,
+          "close": 277.68,
           "prev_open": 281.14,
           "prev_close": 278.39
         }
@@ -369,18 +358,18 @@
         "positive_signals": 2,
         "negative_signals": 0,
         "total_signals": 5,
-        "displayed_call": "hold"
+        "displayed_call": "buy"
       },
       "call_history": [
         "hold",
-        "hold",
+        "buy",
         "buy"
       ],
-      "signal_changed_this_run": true,
+      "signal_changed_this_run": false,
       "checklist": [
         {
           "label": "News catalyst",
-          "detail": "8 articles in the last 2 days.",
+          "detail": "10 articles in the last 2 days.",
           "signal": "neutral"
         },
         {
@@ -390,12 +379,12 @@
         },
         {
           "label": "Trend (15-day, swing window)",
-          "detail": "Price $276.92 is above its 15-day average ($276.02).",
+          "detail": "Price $277.68 is above its 15-day average ($276.08).",
           "signal": "pos"
         },
         {
           "label": "Volume",
-          "detail": "Volume is 0.32x the recent average -- unusually light conviction.",
+          "detail": "Volume is 0.65x the recent average -- roughly normal.",
           "signal": "neutral"
         },
         {
@@ -406,29 +395,29 @@
       ],
       "headlines": [
         {
-          "title": "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold)",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/5f301f7bb5efe5ca"
+          "title": "Oil rises and stocks fall on final trading day of 2026 over fears of renewed Iran hostilities",
+          "source": "Yahoo Entertainment",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
         },
         {
-          "title": "GOOG 8-K & SEC Filings",
-          "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/02b06a833494d0fd"
+          "title": "Merge tag 'mailbox-v7.5' of git://git.kernel.org/pub/scm/linux/kernel/git/jassibrar/mailbox",
+          "source": "Kernel.org",
+          "url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=cf86e7a73ca92a2cb389b52d8234bac1f68aebf6"
         },
         {
-          "title": "How Google's Gemini hack is a 'double-edged sword' for AI adoption",
+          "title": "Why Google's Gemini 4 security breach matters",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/e8e65f866d19fe8b"
+          "url": "https://biztoc.com/x/e3431e17592a2ee8"
         },
         {
-          "title": "5 things to watch on the ASX 200 on Wednesday",
-          "source": "Motley Fool Australia",
-          "url": "https://www.fool.com.au/2026/12/30/5-things-to-watch-on-the-asx-200-on-wednesday-30-december-2026/"
+          "title": "The Fund Modestly Trimmed Alphabet (GOOG) Weight While Retaining Core Key Holding Status",
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/7fce0b6dfbe905bc"
         },
         {
-          "title": "Google says hacker stole code from 2 Gemini AI models",
+          "title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
           "source": "Biztoc.com",
-          "url": "https://biztoc.com/x/610654e92e6d9bab"
+          "url": "https://biztoc.com/x/8eb240c8f03d7b06"
         }
       ]
     }
